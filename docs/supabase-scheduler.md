@@ -1,5 +1,10 @@
 # Supabase-Scheduler für die AI-News-Pipeline
 
+> **Stillgelegt seit 2026-12-05 (PLAN.md E58).** Das Supabase-Projekt ist pausiert (Free-Plan-Limit);
+> Scheduling läuft wieder über `schedule:` in `ai-news-research.yml` (alle 4 h) und `deploy.yml`
+> (täglicher Rebuild). Bei Re-Aktivierung von Supabase die `schedule:`-Trigger wieder entfernen,
+> sonst Doppel-Läufe. Der Rest dieses Dokuments beschreibt den alten Aufbau.
+
 GitHub-Actions-`schedule` ist best-effort: Der 30-min-Cron (`7,37 * * * *`) lief real mit
 1–4 h Drift (z. B. 4 h 22 min Lücke am 2026-07-10). Deshalb übernimmt Supabase das Scheduling
 (Entscheidung E39): **pg_cron → Edge Function `trigger-ai-news` → GitHub `workflow_dispatch`**.

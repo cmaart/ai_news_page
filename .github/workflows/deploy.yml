@@ -9,6 +9,10 @@ on:
       - "data/**"
   pull_request:
   workflow_dispatch:
+  # Täglicher Rebuild (E46/E54): Resonanz-Decay und Alters-Archiv-Cutoff rücken nur
+  # mit einem Build nach. Früher via Supabase-Cron, seit E58 GitHub-Cron.
+  schedule:
+    - cron: "19 5 * * *"
 
 jobs:
   build:

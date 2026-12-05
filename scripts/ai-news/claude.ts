@@ -55,7 +55,62 @@ interface ClaudeCliOptions {
   timeoutMs: number;
 }
 
+/**
+ * Systemischer Claude-Ausfall (Abo-/Rate-Limit, Auth): Weitere Calls in diesem Run
+ * sind sinnlos. Statt 30–40 Fehlversuchen pro Run (Sept. 2026) bricht der erste
+ * erkannte Ausfall alle folgenden Calls sofort ab; run.ts requeued die Cluster.
+ */
+export class ClaudeUnavailableError extends Error {}
+
+let unavailableReason: string | null = null;
+
+/** Grund des ersten systemischen Ausfalls in diesem Run, sonst null. */
+export function claudeUnavailableReason(): string | null {
+  return unavailableReason;
+}
+
+const UNAVAILABLE_PATTERN =
+  /usage limit|rate.?limit|limit reached|hit your limit|quota|overloaded|credit balance|authenticat|unauthori[sz]ed|invalid api key|oauth|token.*expired/i;
+
+/**
+ * Extrahiert die eigentliche Fehlerursache aus der CLI-Ausgabe. Das JSON-Envelope
+ * enthält sie in `result`; früher wurde nur der Envelope-Anfang (Usage-Felder)
+ * geloggt und die Ursache abgeschnitten.
+ */
+function describeCliFailure(raw: string): { reason: string; apiNeverCalled: boolean } {
+  try {
+    const envelope = JSON.parse(raw) as {
+      result?: unknown;
+      subtype?: string;
+      duration_api_ms?: number;
+      usage?: { input_tokens?: number; output_tokens?: number };
+    };
+    const reason =
+      typeof envelope.result === 'string' && envelope.result.trim()
+        ? envelope.result.trim()
+        : `subtype=${envelope.subtype ?? 'unbekannt'}`;
+    const apiNeverCalled =
+      envelope.duration_api_ms === 0 && !envelope.usage?.input_tokens && !envelope.usage?.output_tokens;
+    return { reason, apiNeverCalled };
+  } catch {
+    return { reason: raw.trim(), apiNeverCalled: false };
+  }
+}
+
+function cliFailure(prefix: string, raw: string): Error {
+  const { reason, apiNeverCalled } = describeCliFailure(raw);
+  const message = `${prefix}: ${reason.slice(0, 500)}`;
+  if (UNAVAILABLE_PATTERN.test(reason) || apiNeverCalled) {
+    unavailableReason ??= message;
+    return new ClaudeUnavailableError(message);
+  }
+  return new Error(message);
+}
+
 async function runClaude(prompt: string, options: ClaudeCliOptions): Promise<string> {
+  if (unavailableReason) {
+    throw new ClaudeUnavailableError(`Claude in diesem Run nicht verfügbar: ${unavailableReason}`);
+  }
   const args = [
     '-p',
     '--output-format', 'json',
@@ -71,7 +126,7 @@ async function runClaude(prompt: string, options: ClaudeCliOptions): Promise<str
   const stdout = await execClaude(args, prompt, options.timeoutMs);
   const envelope = JSON.parse(stdout) as { result?: string; is_error?: boolean; subtype?: string };
   if (envelope.is_error || typeof envelope.result !== 'string') {
-    throw new Error(`Claude-CLI-Fehler (${envelope.subtype ?? 'unbekannt'}): ${stdout.slice(0, 300)}`);
+    throw cliFailure(`Claude-CLI-Fehler (${envelope.subtype ?? 'unbekannt'})`, stdout);
   }
   return envelope.result;
 }
@@ -98,7 +153,7 @@ function execClaude(args: string[], stdin: string, timeoutMs: number): Promise<s
     child.on('close', (code) => {
       clearTimeout(timer);
       if (code === 0) resolve(out);
-      else reject(new Error(`Claude-CLI Exit ${code}: ${(err || out).slice(0, 300)}`));
+      else reject(cliFailure(`Claude-CLI Exit ${code}`, out.trim() ? out : err));
     });
     child.stdin.write(stdin);
     child.stdin.end();

@@ -1,10 +1,10 @@
-# AI-News-Research-Pipeline (PLAN.md Entscheidungen 25–36, 39–40).
+# AI-News-Research-Pipeline (PLAN.md Entscheidungen 25–36, 39–40, 58).
 #
-# Alle 30 Minuten: RSS-Fetch → Cluster → Score → Haiku-Triage (mit Volltext-
+# Alle 4 Stunden: RSS-Fetch → Cluster → Score → Haiku-Triage (mit Volltext-
 # Auszügen + Backlog-Carry-over) → max 3 Sonnet-Drafts/Updates pro Run.
-# Scheduling kommt von außen (E39): Supabase pg_cron → Edge Function
-# trigger-ai-news → workflow_dispatch. Kein schedule:-Trigger mehr — GitHub-Cron
-# driftete 1–4 h. Siehe docs/supabase-scheduler.md.
+# Scheduling (E58): wieder GitHub-`schedule:` — der Supabase-Scheduler (E39) ist
+# stillgelegt (Projekt pausiert, Free-Plan-Limit). GitHub-Cron driftet 1–4 h; bei
+# 4-h-Takt akzeptiert. Manuell weiterhin per workflow_dispatch.
 # Auto-Publish: validate + build als Gate, dann Commit direkt auf main —
 # gilt für alle Artikel, auch sensitivity high (kein Review-PR mehr).
 # Memory (data/ai-news/memory) landet immer auf main — deploy.yml ignoriert
@@ -13,6 +13,9 @@
 name: AI News Research
 
 on:
+  schedule:
+    # :07 statt :00 — volle Stunden sind bei GitHub am stärksten überlastet.
+    - cron: "7 */4 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -31,7 +34,9 @@ concurrency:
 jobs:
   research:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # Runs dauerten zuletzt 17–29 min (3 Sonnet-Drafts à bis zu 8 min Timeout) —
+    # 30 min Limit führte zu Abbrüchen mitten im Run (verlorene Drafts).
+    timeout-minutes: 45
 
     env:
       # OAuth-Token aus `claude setup-token` — Abrechnung übers Claude-Abo.
@@ -79,6 +84,7 @@ jobs:
           M=data/ai-news/work/run-output.json
           echo "action=$(jq -r '.action // "none"' $M)" >> "$GITHUB_OUTPUT"
           echo "published_slugs=$(jq -r '[.articles[]? | .slug] | join(", ")' $M)" >> "$GITHUB_OUTPUT"
+          echo "claude_unavailable=$(jq -r '.stats.claudeUnavailable // ""' $M | tr -d '\n' | cut -c1-200)" >> "$GITHUB_OUTPUT"
 
       # Gate vor jedem Push: Cross-Checks + kompletter Astro-Build.
       - name: Validate content
@@ -133,3 +139,13 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run deploy.yml --ref main
+
+      # Systemischer Claude-Ausfall (Abo-Limit, abgelaufener OAuth-Token): Job erst
+      # NACH Commit/Deploy rot werden lassen — Failure-Mail (E35), Teilergebnisse bleiben.
+      - name: Fail on Claude outage
+        if: steps.manifest.outputs.claude_unavailable != ''
+        env:
+          REASON: ${{ steps.manifest.outputs.claude_unavailable }}
+        run: |
+          echo "::error::Claude nicht verfügbar: $REASON"
+          exit 1

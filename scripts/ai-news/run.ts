@@ -20,7 +20,7 @@ import {
   writeArticle,
 } from './article.ts';
 import type { ArticleIndexEntry } from './article.ts';
-import { draftOrUpdate, triageCluster } from './claude.ts';
+import { claudeUnavailableReason, draftOrUpdate, triageCluster } from './claude.ts';
 import { buildClusters } from './cluster.ts';
 import { fetchAllFeeds } from './fetch.ts';
 import { enrichClusterWithFulltext } from './fulltext.ts';
@@ -332,6 +332,11 @@ async function main(): Promise<void> {
   }[] = [];
 
   for (const { cluster, score } of toTriage) {
+    // Claude systemisch ausgefallen (Limit/Auth) ⇒ Rest unverbraucht in den Backlog.
+    if (claudeUnavailableReason()) {
+      requeue.push({ cluster, score });
+      continue;
+    }
     const story = matchStory(cluster, stories);
     const relatedCandidates = findRelatedStories(cluster, articleIndex, story?.slug, now);
     const fulltexts = await enrichClusterWithFulltext(cluster);
@@ -534,7 +539,7 @@ async function main(): Promise<void> {
     if (action === 'update_story' && !updateTarget) action = 'draft_article';
 
     if (action !== 'draft_article' && action !== 'update_story') continue;
-    if (written.length >= MAX_ARTICLES_PER_RUN) {
+    if (written.length >= MAX_ARTICLES_PER_RUN || claudeUnavailableReason()) {
       // Artikel-Cap erreicht: Cluster zurück in den Backlog, nächster Run
       // triagt ihn erneut — nichts fällt wegen Cap dauerhaft raus. Watch-Einträge
       // (E55) nicht: sie werden jeden Run neu aus dem Story-Memory erzeugt.
@@ -834,6 +839,13 @@ async function main(): Promise<void> {
   saveSeenItems(seen);
   saveStoryMemory(stories);
   saveSourceHealth(health);
+  const unavailable = claudeUnavailableReason();
+  if (unavailable) {
+    stats.claudeUnavailable = unavailable.slice(0, 300);
+    // Workflow-Step am Ende lässt den Job dann rot werden (Failure-Mail, E35) —
+    // erst NACH dem Commit, damit Teilergebnisse dieses Runs nicht verloren gehen.
+    console.log(`::error::Claude nicht verfügbar, Run vorzeitig beendet: ${unavailable}`);
+  }
   appendRunHistory(stats);
   manifest.stats = stats;
   writeWorkFile('run-output.json', manifest);

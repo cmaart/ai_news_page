@@ -18,7 +18,10 @@ const SOURCE_HEALTH_PATH = join(MEMORY_DIR, 'source-health.json');
 const RUN_HISTORY_PATH = join(MEMORY_DIR, 'run-history.jsonl');
 const TRIAGE_BACKLOG_PATH = join(MEMORY_DIR, 'triage-backlog.json');
 
-const SEEN_RETENTION_HOURS = 30 * 24;
+// 7 Tage reichen: Dedupe greift über lastSeenAt (wird jeden Run aufgefrischt, solange
+// das Item im Feed steht), Clustering schaut nur LOOKBACK_HOURS (48 h) zurück. 30 Tage
+// ließen die Datei auf 23 MB wachsen — bei jedem Run-Commit neu im Git-Verlauf.
+const SEEN_RETENTION_HOURS = 7 * 24;
 // E54: 180 d → 30 d. story-memory ist reines Working-Set (Dedup via matchStory,
 // Resonanz-24-h-Fenster, Redraft-/Update-Throttles, noted/monitor-Watch-List).
 // Backlinks/Delta-Bezüge kommen jetzt aus dem permanenten Artikel-Index auf der
