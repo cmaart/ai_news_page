@@ -1,0 +1,234 @@
+{
+  "cluster": {
+    "id": "cluster-20261205-ed0142ac",
+    "title": "US-Kampfjet nahe Straße von Hormuz abgestürzt",
+    "items": [
+      {
+        "itemId": "2962f552925bf5e2c5c76bb654c4e1c28e5a487de69e13768951164fc419d4ed",
+        "sourceId": "orf_news",
+        "sourceType": "media",
+        "title": "US-Kampfjet nahe Straße von Hormuz abgestürzt",
+        "url": "https://orf.at/stories/3450167",
+        "publishedAt": "2026-12-05T08:44:17.000Z",
+        "isNew": true
+      },
+      {
+        "itemId": "eb7442b4b9878d9259821e96e3fecad1ff7f74ab5c1fb29105217b983720b989",
+        "sourceId": "kleinezeitung_politik",
+        "sourceType": "media",
+        "title": "US-Kampfjet nahe Straße von Hormuz abgestürzt",
+        "url": "https://www.kleinezeitung.at/artikel/41524240/us-kampfjet-nahe-strasse-von-hormuz-abgestuerzt",
+        "summary": "Ein US-Kampfflugzeug ist vor der Küste des Omans abgestürzt. Der Pilot der F-16 rettete sich mit dem Schleudersitz und befindet sich in einem guten Zustand,...",
+        "publishedAt": "2026-12-05T08:18:11.000Z",
+        "isNew": true
+      },
+      {
+        "itemId": "54d44388edfd286b24798f4ab50e63212d9494507302fa4e973adc4b8a4cfd25",
+        "sourceId": "kleinezeitung_home",
+        "sourceType": "media",
+        "title": "US-Kampfjet nahe Straße von Hormuz abgestürzt",
+        "url": "https://www.kleinezeitung.at/artikel/41524240/us-kampfjet-nahe-strasse-von-hormuz-abgestuerzt",
+        "isNew": false
+      }
+    ]
+  },
+  "clusterScore": 0.7,
+  "triage": {
+    "action": "draft_article",
+    "reason": "Ein US-Kampfjet-Absturz nahe der Straße von Hormuz ist ein eigenständiges Kriegsereignis mit breiter Medienabdeckung (ORF, Kleine Zeitung). Die Ursache ist völlig unklar und umstritten: US-Aussagen sprechen von technischem Fehler oder noch unbekannter Ursache, iranische Quellen behaupten Freundschaftsfeuer oder gezielter feindlicher Beschuss mit Luftabwehrsystem '15 Khordad'. Dieses dramatische Ereignis rechtfertigt eine neue Schlagzeile. Obwohl es im Kontext des laufenden Iran-Konflikts steht (deshalb relatedSlug gesetzt), ist es ein neues Kriegsereignis mit eigenständigem Nachrichtenwert, nicht nur ein inkrementelles Detail oder eine Reaktion auf bekannte Fragen.",
+    "sensitivity": "high",
+    "newsworthiness": 4,
+    "resonance": 1,
+    "relatedSlug": "usa-iran-luftangriffe-strasse-von-hormus-juli-2026",
+    "possibleClaims": [
+      "Ein US-F-16-Kampfjet ist vor der Küste des Omans nahe der Straße von Hormuz abgestürzt",
+      "Der Pilot rettete sich mit dem Schleudersitz und befindet sich in gutem Zustand",
+      "Ein unbemanntes Boot vom Typ Saronic Corsair rettete den Piloten",
+      "Trump bestätigte dem Sender Fox News, dass der Pilot wohlauf ist und von US-Truppen gerettet wurde",
+      "Eine Reuters-Quelle schloss nicht aus, dass die F-16 von feindlichem Feuer getroffen wurde",
+      "Iranische Streitkräfte erklären, das Flugzeug sei versehentlich von anderer US-F-16 abgeschossen worden",
+      "Halbstaatliche iranische Nachrichtenagentur Mehr behauptet, iranische Streitkräfte hätten Jet mit Luftabwehrsystem '15 Khordad' abgeschossen",
+      "Das Saronic-Corsair-Boot war bereits im Juni bei einer Rettung eines Apache-Hubschraubers eingesetzt; danach folgte eine US-Angriffswelle gegen Iran",
+      "Im April 2026 wurde ein US-F-15E über dem Iran abgeschossen"
+    ],
+    "missingSources": [
+      "Offizielle US-Stellungnahme zur genauen Ursache des Absturzes (wird laut Quellen noch ermittelt)",
+      "Unabhängige Bestätigung des Saronic-Corsair-Einsatzes durch offizielle Stellen (nur indirekte Reuters-Quelle)",
+      "Klärung der widersprüchlichen iranischen Darstellungen (Freundschaftsfeuer vs. feindliches Feuer vs. technischer Fehler)",
+      "Offizielle US-Reaktion auf den Vorfall (Kleine Zeitung berichtet: offen, wie Washington reagiert)",
+      "Vollständiges Trump-Interview mit Fox News (nur Zitate in Sekundärquellen verfügbar)"
+    ]
+  },
+  "draft": {
+    "slugSuggestion": "us-f16-absturz-hormuz-widerspruechliche-abschussversionen-dezember-2026",
+    "title": "Iran-Krieg: US-Kampfjet nahe Straße von Hormuz abgestürzt – Pilot gerettet, Ursache zwischen Washington und Teheran weiter umstritten",
+    "description": "Ein US-Kampfjet vom Typ F-16 ist vor der Küste Omans abgestürzt, der Pilot wurde gerettet. Iran liefert zwei sich widersprechende Abschuss-Versionen, die US-Seite hält die Ursache weiter für ungeklärt – ein neuer Zwischenfall im seit Februar 2026 laufenden Krieg um die Straße von Hormuz.",
+    "topic": "politik",
+    "country": "int",
+    "confidence": "medium",
+    "confidenceNote": "Das Kernereignis – Absturz, Rettung mit Schleudersitz, guter Gesundheitszustand des Piloten – ist durch mehrere voneinander unabhängige Medien (ORF, Kleine Zeitung, CNBC, NBC News, Euronews) übereinstimmend berichtet und wird als gesichert eingestuft. Die Ursache des Absturzes ist dagegen zwischen US-Seite (keine Festlegung) und iranischer Seite (zwei einander widersprechende Versionen) strittig und nicht unabhängig verifizierbar, ebenso der genaue Rettungsablauf (nur eine anonyme Quelle). Das drückt die Gesamteinstufung auf medium.",
+    "primarySourceStrength": "weak",
+    "sourceStrengthNote": "Es liegt keine eigene Einsichtnahme in eine CENTCOM-Originalmitteilung, eine Reuters-Originalmeldung oder eine Stellungnahme des Weißen Hauses vor. Alle Angaben stammen aus Sekundärberichterstattung mehrerer reputabler Medien, die ihrerseits Zitate von US-Streitkräften, Präsident Trump sowie iranischen Stellen wiedergeben.",
+    "framingRisk": "medium",
+    "framingRiskNote": "Die Nebeneinanderstellung von US- und iranischen Darstellungen birgt das Risiko, den Eindruck gleichwertiger Versionen zu erzeugen, obwohl bereits die iranische Seite selbst zwei widersprüchliche Erklärungen liefert (Freundschaftsfeuer vs. gezielter Abschuss) und die US-Seite sich nicht festgelegt hat. Zudem Kriegskontext mit hohem Eskalationspotenzial, der zu reißerischer Zuspitzung einladen könnte.",
+    "sensitivity": "high",
+    "summary": [
+      {
+        "text": "Ein US-Kampfjet vom Typ F-16 ist nach übereinstimmenden Medienberichten am 4. Dezember 2026 vor der Küste Omans nahe der Straße von Hormuz abgestürzt beziehungsweise abgeschossen worden.",
+        "kind": "fact"
+      },
+      {
+        "text": "Der Pilot rettete sich mit dem Schleudersitz, wurde geborgen und befindet sich laut US-Streitkräften und Präsident Trump in gutem Zustand.",
+        "kind": "fact"
+      },
+      {
+        "text": "Die Ursache ist zwischen den Seiten umstritten: Irans Streitkräfte sprechen von einem versehentlichen Abschuss durch eine andere US-F-16, die halbstaatliche Agentur Mehr von einem gezielten Abschuss mit dem iranischen Luftabwehrsystem „15 Khordad“ – die US-Seite hat sich bislang nicht festgelegt.",
+        "kind": "open"
+      },
+      {
+        "text": "Einer über Reuters zitierten, anonymen Quelle zufolge rettete ein unbemanntes Boot vom Typ Saronic Corsair den Piloten; eine unabhängige Bestätigung dafür fehlt bislang.",
+        "kind": "open"
+      },
+      {
+        "text": "Laut Kleiner Zeitung unter Berufung auf das Wall Street Journal ist dies bereits der zweite Einsatz eines solchen Rettungsboots seit Kriegsbeginn im Februar 2026 – nach der Bergung einer Apache-Hubschrauberbesatzung im Juni.",
+        "kind": "fact"
+      },
+      {
+        "text": "Offen bleibt laut Berichten, wie Washington auf den jüngsten Vorfall reagieren wird.",
+        "kind": "open"
+      }
+    ],
+    "openQuestions": [
+      "Welche Ursache bestätigt die laufende US-Untersuchung letztlich – technischer Defekt, Freundschaftsfeuer durch eine andere US-F-16 oder ein iranischer Abschuss?",
+      "Lässt sich der Einsatz eines Saronic-Corsair-Rettungsboots unabhängig bestätigen, da die Angabe bislang nur auf einer anonymen, über Reuters zitierten Quelle beruht?",
+      "Wie reagiert Washington konkret auf den Vorfall, und bleibt es bei einer rein diplomatischen Reaktion oder folgen weitere Angriffswellen?",
+      "Setzt der Iran eine der beiden widersprüchlichen Abschuss-Versionen (Freundschaftsfeuer vs. „15 Khordad“) als offizielle Linie durch, oder bleiben beide Darstellungen parallel bestehen?",
+      "Gibt es eine offizielle, namentlich autorisierte Stellungnahme des US-Zentralkommandos (CENTCOM) zur Ursache, die über Medienzitate hinausgeht?",
+      "Wie fügt sich dieser Vorfall in die Zählung der seit Kriegsbeginn abgestürzten oder abgeschossenen US-Flugzeuge ein, und wird dazu eine konsolidierte offizielle Übersicht veröffentlicht?"
+    ],
+    "sources": [
+      {
+        "id": "orf",
+        "name": "ORF.at",
+        "type": "media",
+        "url": "https://orf.at/stories/3450167"
+      },
+      {
+        "id": "kleinezeitung",
+        "name": "Kleine Zeitung",
+        "type": "media",
+        "url": "https://www.kleinezeitung.at/artikel/41524240/us-kampfjet-nahe-strasse-von-hormuz-abgestuerzt"
+      },
+      {
+        "id": "cnbc",
+        "name": "CNBC",
+        "type": "media",
+        "url": "https://www.cnbc.com/2026/12/05/us-pilot-in-good-condition-after-jet-downed-near-iran-us-military.html"
+      },
+      {
+        "id": "nbcnews",
+        "name": "NBC News",
+        "type": "media",
+        "url": "https://www.nbcnews.com/news/us-news/f-16-goes-strait-hormuz-pilot-rescued-us-drone-boat-rcna612916"
+      },
+      {
+        "id": "euronews",
+        "name": "Euronews (deutsch)",
+        "type": "media",
+        "url": "https://de.euronews.com/2026/12/05/us-f-16-strasse-von-hormus-drohnenboot-oman"
+      }
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "Ein US-Kampfjet vom Typ F-16 ist am 4. Dezember 2026 vor der Küste Omans nahe der Straße von Hormuz abgestürzt beziehungsweise wurde abgeschossen.",
+        "status": "supported",
+        "note": "Von mehreren voneinander unabhängigen Medien übereinstimmend berichtet; die genaue Unterscheidung Absturz vs. Abschuss ist Teil der offenen Ursachenfrage.",
+        "sourceIds": [
+          "orf",
+          "kleinezeitung",
+          "cnbc",
+          "nbcnews",
+          "euronews"
+        ]
+      },
+      {
+        "id": "c2",
+        "text": "Der Pilot rettete sich mit dem Schleudersitz und befindet sich laut US-Streitkräften sowie laut Präsident Trump in gutem gesundheitlichen Zustand.",
+        "status": "supported",
+        "note": null,
+        "sourceIds": [
+          "orf",
+          "kleinezeitung",
+          "cnbc"
+        ]
+      },
+      {
+        "id": "c3",
+        "text": "Eine mit dem Vorgang vertraute, nicht namentlich genannte Person sagte der Nachrichtenagentur Reuters, ein unbemanntes Boot vom Typ Saronic Corsair habe den Piloten geborgen.",
+        "status": "partial",
+        "note": "Nur eine anonyme Einzelquelle über Reuters, keine unabhängige Bestätigung durch eine zweite Quelle oder offizielle Stelle.",
+        "sourceIds": [
+          "orf",
+          "kleinezeitung",
+          "nbcnews"
+        ]
+      },
+      {
+        "id": "c4",
+        "text": "Zur Ursache gibt es widersprüchliche Darstellungen: Irans Streitkräfte erklärten, das Flugzeug sei versehentlich von einer anderen amerikanischen F-16 abgeschossen worden, während die halbstaatliche Agentur Mehr behauptet, iranische Streitkräfte hätten den Jet gezielt mit dem Luftabwehrsystem „15 Khordad“ abgeschossen; die US-Seite hat sich bislang auf keine Ursache festgelegt.",
+        "status": "contradicted",
+        "note": "Zwei einander widersprechende iranische Versionen stehen einer noch laufenden, nicht abgeschlossenen US-Untersuchung gegenüber.",
+        "sourceIds": [
+          "orf",
+          "kleinezeitung"
+        ]
+      },
+      {
+        "id": "c5",
+        "text": "Laut Kleiner Zeitung unter Berufung auf das Wall Street Journal war dies seit Kriegsbeginn im Februar 2026 bereits der zweite Einsatz eines Saronic-Corsair-Bootes bei einer Piloten- bzw. Besatzungsrettung; im Juni sei auf dieselbe Weise die Besatzung eines von einer Drohne getroffenen Apache-Hubschraubers nahe der Küste Omans geborgen worden.",
+        "status": "partial",
+        "note": "Einzelquellig (Kleine Zeitung unter Berufung auf Wall Street Journal), keine Zweitbestätigung vorliegend.",
+        "sourceIds": [
+          "kleinezeitung"
+        ]
+      },
+      {
+        "id": "c6",
+        "text": "Wie Washington auf den jüngsten Vorfall reagieren wird, ist laut Regierungsvertretern noch offen.",
+        "status": "unclear",
+        "note": null,
+        "sourceIds": [
+          "kleinezeitung"
+        ]
+      }
+    ],
+    "body": [
+      {
+        "heading": "Absturz nahe Hormuz: Pilot gerettet, Ursache weiter offen",
+        "markdown": "Vor der Küste Omans, nahe der Straße von Hormuz, ist am 4. Dezember 2026 ein US-Kampfjet vom Typ F-16 abgestürzt. Der Pilot rettete sich mit dem Schleudersitz und wurde geborgen; die US-Streitkräfte sowie US-Präsident Donald Trump sprechen übereinstimmend von einem guten gesundheitlichen Zustand. Gegenüber dem Sender Fox News erklärte Trump laut ORF-Angaben wörtlich, man habe den Piloten „hundertprozentig“, und ergänzte: „Sie sind rausgefahren und haben ihn geholt. Niemand weiß genau, was mit dem Flugzeug, der F-16, passiert ist.“\n\nDamit bestätigt Trump selbst, dass die Ursache des Absturzes auch auf US-Seite als ungeklärt gilt. Eine mit dem Vorgang vertraute Person sagte der Nachrichtenagentur Reuters, ein unbemanntes Boot vom Typ Saronic Corsair habe den Piloten gerettet; diese Angabe stammt bislang von einer einzigen, nicht namentlich genannten Quelle und ist unabhängig nicht bestätigt. Dieselbe Quelle schloss laut Reuters nicht aus, dass die F-16 von feindlichem Feuer getroffen wurde."
+      },
+      {
+        "heading": "Zwei widersprüchliche Versionen aus Teheran",
+        "markdown": "Aus dem Iran kommen zur Ursache zwei einander widersprechende Darstellungen. Die iranischen Streitkräfte erklärten, das Flugzeug sei versehentlich von einer anderen amerikanischen F-16 getroffen worden – also durch Freundschaftsfeuer. Die halbstaatliche Nachrichtenagentur Mehr berichtete dagegen, iranische Einheiten hätten den Jet gezielt mit dem Luftabwehrsystem „15 Khordad“ abgeschossen. Beide Versionen schließen einander aus und stammen von iranischer Seite selbst, ohne dass bislang eine der beiden unabhängig bestätigt wäre. Die US-Seite hat sich öffentlich auf keine dieser Erklärungen festgelegt und spricht von einer laufenden Untersuchung."
+      },
+      {
+        "heading": "Zweiter Einsatz eines Rettungsboots seit Kriegsbeginn",
+        "markdown": "Nach Angaben der Kleinen Zeitung, die sich auf das Wall Street Journal beruft, handelt es sich bereits um den zweiten Einsatz eines Saronic-Corsair-Bootes bei einer Rettung seit Beginn des Kriegs mit dem Iran im Februar 2026. Im Juni soll auf dieselbe Weise die Besatzung eines von einer Drohne getroffenen Apache-Hubschraubers nahe der omanischen Küste in Sicherheit gebracht worden sein – die USA hätten daraufhin eine Angriffswelle gegen Iran gestartet. Im April war zudem ein US-Kampfjet vom Typ F-15E über dem Iran abgeschossen worden; ein Besatzungsmitglied wurde binnen Stunden gerettet, ein weiteres erst Tage später durch Spezialkräfte. Regierungsvertretern zufolge ist bislang offen, wie Washington auf den jüngsten Zwischenfall reagieren wird."
+      },
+      {
+        "heading": "Hintergrund: Eskalation seit Monaten an der Meerenge",
+        "markdown": "Der Vorfall reiht sich in den seit Ende Februar 2026 laufenden Krieg zwischen den USA, Israel und dem Iran ein, der die Straße von Hormus seit Monaten zu einem der gefährlichsten Konfliktschauplätze macht. Wie im bisherigen Bericht über die siebente US-Angriffsnacht im Juli 2026 dargestellt, kam es seither wiederholt zu Luftangriffen auf beiden Seiten, zu einer Wasserkrise in der omanisch-iranischen Küstenregion Jask sowie zu Angriffen auf Golfstaaten; viele der damals offenen Fragen zur Opferzahl und zur tatsächlichen Reichweite der Eskalation sind weiterhin nicht abschließend geklärt. Der aktuelle F-16-Absturz zeigt, dass militärische Zwischenfälle in der Meerenge auch rund vier Monate später anhalten, ohne dass sich die grundlegende Ursachenlage zwischen den Kriegsparteien geklärt hätte."
+      }
+    ],
+    "bodyKompakt": "Vor der Küste Omans, nahe der Straße von Hormuz, ist am 4. Dezember 2026 ein US-Kampfjet vom Typ F-16 abgestürzt. Der Pilot rettete sich mit dem Schleudersitz und wurde geborgen; die US-Streitkräfte und Präsident Trump sprechen von einem guten gesundheitlichen Zustand. Trump sagte dem Sender Fox News laut ORF-Angaben, man habe den Piloten „hundertprozentig“, räumte aber zugleich ein, niemand wisse genau, was mit dem Flugzeug passiert sei. Eine anonyme, über Reuters zitierte Quelle zufolge rettete ein unbemanntes Boot vom Typ Saronic Corsair den Piloten – unabhängig bestätigt ist das bislang nicht.\n\nZur Ursache gibt es zwei widersprüchliche Versionen aus dem Iran: Die Streitkräfte sprechen von einem versehentlichen Abschuss durch eine andere US-F-16, die Agentur Mehr von einem gezielten Abschuss mit dem Luftabwehrsystem „15 Khordad“. Die US-Seite hat sich auf keine dieser Erklärungen festgelegt und ermittelt weiter. Laut Kleiner Zeitung unter Berufung auf das Wall Street Journal ist dies bereits der zweite Einsatz eines solchen Rettungsboots seit Kriegsbeginn im Februar 2026, nach der Bergung einer Apache-Besatzung im Juni; wie Washington auf den jüngsten Vorfall reagiert, ist noch offen.\n\nDer Zwischenfall reiht sich in den seit Ende Februar 2026 laufenden Krieg zwischen den USA, Israel und dem Iran ein. Wie im bisherigen Bericht über die siebente US-Angriffsnacht im Juli 2026 dargestellt, bleibt die Straße von Hormus seither einer der gefährlichsten Konfliktschauplätze, mit zahlreichen bis heute nicht abschließend geklärten Vorfällen auf beiden Seiten.",
+    "updateNote": null,
+    "pendingOutcome": "Offen sind die offizielle Ursachenklärung durch die laufende US-Untersuchung, eine unabhängige Bestätigung des Rettungseinsatzes sowie eine etwaige US-Reaktion auf den Vorfall.",
+    "imageHint": {
+      "entity": "F-16 Kampfjet",
+      "scene": null
+    }
+  },
+  "webSearchUsed": 1,
+  "createdAt": "2026-12-05T08:49:20.677Z"
+}

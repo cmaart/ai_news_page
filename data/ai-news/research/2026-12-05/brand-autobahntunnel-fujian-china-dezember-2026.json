@@ -1,0 +1,207 @@
+{
+  "cluster": {
+    "id": "cluster-20261205-aa2d6dd4",
+    "title": "Viele Tote bei Brand in Autobahntunnel in China",
+    "items": [
+      {
+        "itemId": "7559d07d77b8a58ed944e0f548217c1068389e5a7256cc08dcfec42b39b5f7d4",
+        "sourceId": "orf_news",
+        "sourceType": "media",
+        "title": "Viele Tote bei Brand in Autobahntunnel in China",
+        "url": "https://orf.at/stories/3450164",
+        "publishedAt": "2026-12-05T08:28:31.000Z",
+        "isNew": true
+      },
+      {
+        "itemId": "da7556f76cfec62be87cb3cbc6eb55460381b091474f21c1b2e6931414815cbd",
+        "sourceId": "kleinezeitung_home",
+        "sourceType": "media",
+        "title": "Mehr als 25 Tote bei Brand in Autobahntunnel in China",
+        "url": "https://www.kleinezeitung.at/artikel/41524139/mehr-als-20-tote-bei-brand-in-autobahntunnel-in-china",
+        "isNew": false
+      },
+      {
+        "itemId": "6d72873d69b42f92f4b7e8e452201dd7f6f33ba972feac414b1e4edcc1d90d2c",
+        "sourceId": "derstandard_panorama",
+        "sourceType": "media",
+        "title": "26 Tote bei Lkw-Brand in chinesischem Autobahntunnel",
+        "url": "https://www.derstandard.at/story/3000000352732/brand-in-autobahntunnel-in-china-mindestens-26-tote",
+        "isNew": false
+      }
+    ]
+  },
+  "clusterScore": 0.85,
+  "triage": {
+    "action": "draft_article",
+    "reason": "Breaking News mit substanzieller Quellenlage: Ein großes internationales Unglück (26 Todesfälle in einem Autobahntunnel) wird von mindestens drei österreichischen Medienportalen parallel berichtet. Der ORF-Auszug dokumentiert Ort (Jikeng-Tunnel, Provinz Fujian, China), Ursache (Sattelzug-Brand), Opferzahl und zeitliche Einordnung hinreichend für einen Artikel. Obwohl kein direkter Österreich-/EU-Schwerpunkt, Substanz und Medienecho ausreichend zur Publikation als internationale Leitmelidung.",
+    "sensitivity": "high",
+    "newsworthiness": 3,
+    "resonance": null,
+    "relatedSlug": null,
+    "possibleClaims": [
+      "Bei einem Brand in einem Autobahntunnel im Südosten Chinas sind mindestens 26 Menschen ums Leben gekommen",
+      "Der Brand brach in einem Sattelzug im Jikeng-Tunnel in der Provinz Fujian aus",
+      "Die Gründe für den Brand waren zunächst ungeklärt",
+      "Mehreren Fahrzeugen war der Weg aus dem Tunnel versperrt; die Insassen konnten nicht rechtzeitig ins Freie flüchten",
+      "Das Feuer wurde inzwischen gelöscht"
+    ],
+    "missingSources": [
+      "Direkter Zugang zu amtlichen chinesischen Behördenerklärungen (nicht nur über Staatsmedien)",
+      "Unabhängige Augenzeugenbergichte oder fotographische Dokumentation vom Brandort",
+      "Technische Untersuchungsergebnisse zur genauen Brandursache",
+      "Identifizierung der Opfer und individuelle Daten zu Verletzten",
+      "Klärung, ob alle Fahrzeuginsassen aus dem Tunnel evakuiert wurden oder ob weitere Opfer möglich sind"
+    ]
+  },
+  "draft": {
+    "slugSuggestion": "brand-autobahntunnel-fujian-china-dezember-2026",
+    "title": "Brand in Autobahntunnel in China: Mindestens 26 Tote",
+    "description": "Bei einem Brand in einem Autobahntunnel im Südosten Chinas sind nach Behördenangaben mindestens 26 Menschen ums Leben gekommen. Ein Sattelzug geriet demnach im Jikeng-Tunnel in der Provinz Fujian aus bislang ungeklärter Ursache in Brand.",
+    "topic": "gesellschaft",
+    "country": "int",
+    "confidence": "medium",
+    "confidenceNote": "Drei voneinander unabhängige österreichische Medien berichten übereinstimmend über den Kernvorfall, doch alle stützen sich letztlich auf dieselben chinesischen Staatsmedien, und die Opferzahl war im Berichtsverlauf noch in Bewegung (von 22 auf 26 erhöht).",
+    "primarySourceStrength": "none",
+    "sourceStrengthNote": "Es wurde keine amtliche chinesische Quelle (Behördenmitteilung, Xinhua-Originalbericht) direkt eingesehen, sondern ausschließlich die Wiedergabe durch österreichische Medien ausgewertet.",
+    "framingRisk": "medium",
+    "framingRiskNote": "Die gesamte Darstellung beruht auf chinesischen Staatsmedien als einziger Informationsquelle; eine unabhängige, vor Ort recherchierte Perspektive oder Gegendarstellung liegt nicht vor.",
+    "sensitivity": "high",
+    "summary": [
+      {
+        "text": "Bei einem Brand in einem Autobahntunnel im Südosten Chinas sind nach Behördenangaben mindestens 26 Menschen ums Leben gekommen.",
+        "kind": "fact"
+      },
+      {
+        "text": "Der Brand brach demnach in einem Sattelzug im Jikeng-Tunnel in der Provinz Fujian aus; die Ursache war zunächst ungeklärt.",
+        "kind": "fact"
+      },
+      {
+        "text": "Mehreren Fahrzeugen im Tunnel war der Weg ins Freie versperrt, mehrere Verletzte wurden im Spital behandelt.",
+        "kind": "fact"
+      },
+      {
+        "text": "Unklar ist, ob die zuvor gemeldeten vier Verletzten zu den zusätzlich gemeldeten Todesopfern zählen und ob es am Unglücksort noch weitere Opfer geben könnte.",
+        "kind": "open"
+      },
+      {
+        "text": "Die genaue Brandursache ist weiterhin nicht geklärt.",
+        "kind": "open"
+      }
+    ],
+    "openQuestions": [
+      "Wodurch wurde der Brand im Sattelzug ausgelöst?",
+      "Zählen die zuvor gemeldeten vier Verletzten zu den zusätzlich gemeldeten Todesopfern, oder handelt es sich um separate Fälle?",
+      "Befinden sich am Unglücksort noch weitere, bislang nicht erfasste Opfer?",
+      "Wie viele Fahrzeuge und Personen waren insgesamt im Tunnel betroffen?",
+      "Werden chinesische Behörden einen offiziellen Untersuchungsbericht zu Brandursache und Tunnelsicherheit veröffentlichen?"
+    ],
+    "sources": [
+      {
+        "id": "src1",
+        "name": "ORF.at",
+        "type": "media",
+        "url": "https://orf.at/stories/3450164"
+      },
+      {
+        "id": "src2",
+        "name": "Kleine Zeitung",
+        "type": "media",
+        "url": "https://www.kleinezeitung.at/artikel/41524139/mehr-als-20-tote-bei-brand-in-autobahntunnel-in-china"
+      },
+      {
+        "id": "src3",
+        "name": "Der Standard",
+        "type": "media",
+        "url": "https://www.derstandard.at/story/3000000352732/brand-in-autobahntunnel-in-china-mindestens-26-tote"
+      }
+    ],
+    "claims": [
+      {
+        "id": "claim1",
+        "text": "Bei einem Brand in einem Autobahntunnel im Südosten Chinas sind mindestens 26 Menschen ums Leben gekommen.",
+        "status": "supported",
+        "note": "Von drei unabhängigen österreichischen Medien übereinstimmend berichtet, jeweils unter Berufung auf chinesische Behörden/Staatsmedien.",
+        "sourceIds": [
+          "src1",
+          "src2",
+          "src3"
+        ]
+      },
+      {
+        "id": "claim2",
+        "text": "Der Brand brach in einem Sattelzug im Jikeng-Tunnel in der Provinz Fujian aus.",
+        "status": "supported",
+        "note": "Ort und Fahrzeugtyp decken sich in den Berichten von ORF und Kleine Zeitung.",
+        "sourceIds": [
+          "src1",
+          "src2"
+        ]
+      },
+      {
+        "id": "claim3",
+        "text": "Die Ursache des Brands war zum Zeitpunkt der Berichterstattung ungeklärt.",
+        "status": "unclear",
+        "note": "Beide Quellen formulieren die Ursache ausdrücklich als offen; eine spätere amtliche Klärung ist nicht auszuschließen.",
+        "sourceIds": [
+          "src1",
+          "src2"
+        ]
+      },
+      {
+        "id": "claim4",
+        "text": "Mehreren Fahrzeugen im Tunnel war der Weg ins Freie versperrt, wodurch Insassen nicht mehr rechtzeitig flüchten konnten.",
+        "status": "supported",
+        "note": "Übereinstimmend von ORF und Kleine Zeitung berichtet.",
+        "sourceIds": [
+          "src1",
+          "src2"
+        ]
+      },
+      {
+        "id": "claim5",
+        "text": "Die zunächst gemeldete Opferzahl von 22 Toten wurde von den Behörden auf mindestens 26 erhöht, wobei unklar blieb, ob es sich bei den zusätzlichen Opfern um zuvor gemeldete Verletzte handelt.",
+        "status": "partial",
+        "note": "Nur in der ORF-Quelle im Detail dokumentiert, keine zweite Quelle bestätigt diesen Verlauf explizit.",
+        "sourceIds": [
+          "src1"
+        ]
+      },
+      {
+        "id": "claim6",
+        "text": "Das Feuer im Tunnel wurde nach Angaben des chinesischen Staatsfernsehens inzwischen gelöscht.",
+        "status": "partial",
+        "note": "Einzelquellenangabe, die sich ihrerseits auf chinesische Staatsmedien stützt.",
+        "sourceIds": [
+          "src1"
+        ]
+      }
+    ],
+    "body": [
+      {
+        "heading": "Was passiert ist",
+        "markdown": "Bei einem Brand in einem Autobahntunnel im Südosten Chinas sind nach Angaben der Behörden mindestens 26 Menschen ums Leben gekommen. Der betroffene Jikeng-Tunnel liegt in der Provinz Fujian. Ein Sattelzug geriet dort demnach am Freitagabend Ortszeit aus bislang ungeklärten Gründen in Brand. Dadurch wurde mehreren Fahrzeugen im Tunnel der Weg ins Freie versperrt, die Insassen konnten offenbar nicht mehr rechtzeitig flüchten. Neben den Todesopfern gab es laut chinesischen Staatsmedien mehrere Verletzte, die im Spital behandelt wurden. Das chinesische Staatsfernsehen meldete zudem, das Feuer sei mittlerweile gelöscht."
+      },
+      {
+        "heading": "Was die Quellen zeigen",
+        "markdown": "Drei österreichische Medien – ORF, Kleine Zeitung und Der Standard – berichteten übereinstimmend über das Unglück und stützten sich dabei erkennbar auf chinesische Staatsmedien beziehungsweise Agenturmeldungen. Die Grundfakten – Tunnelname, Provinz, Fahrzeugtyp, zunächst ungeklärte Brandursache und versperrter Fluchtweg – decken sich in den vorliegenden Berichten. Die genannte Opferzahl veränderte sich im Verlauf der Berichterstattung: Zunächst war von 22 Toten die Rede, später erhöhten die Behörden die Zahl auf mindestens 26. Eine direkt eingesehene amtliche chinesische Quelle, etwa eine Mitteilung der Provinzregierung Fujian oder ein Originalbericht der Staatsagentur Xinhua, lag für diesen Artikel nicht vor; die Darstellung stützt sich ausschließlich auf die Wiedergabe durch die drei genannten Medien."
+      },
+      {
+        "heading": "Was unklar bleibt",
+        "markdown": "Offen ist, wodurch der Brand im Sattelzug ausgelöst wurde. Unklar ist auch, ob es sich bei den zusätzlich gemeldeten vier Todesopfern um zuvor als verletzt geltende Personen handelt oder um bislang nicht erfasste Opfer. Ebenso wenig geklärt ist, ob sich am Unglücksort noch weitere Opfer befinden könnten – die vorliegenden Berichte lassen dies ausdrücklich offen. Zur Gesamtzahl der betroffenen Fahrzeuge, zum Zeitpunkt der vollständigen Räumung des Tunnels sowie zu etwaigen Konsequenzen für die Tunnelsicherheit liegen keine Angaben vor."
+      },
+      {
+        "heading": "Einordnung",
+        "markdown": "Brände in Autobahntunneln zählen durch beschränkte Fluchtwege und schnelle Rauchausbreitung zu den folgenreichsten Verkehrsunfällen weltweit; vergleichbare Vorfälle mit hohen Opferzahlen gab es in China in den vergangenen Jahren wiederholt. Die Berichterstattung zu diesem Unglück beruht, wie bei vielen Ereignissen innerhalb Chinas üblich, zunächst überwiegend auf staatlichen chinesischen Medien, deren Angaben von internationalen Nachrichtenagenturen und in der Folge von österreichischen Medien übernommen werden. Eine unabhängige Überprüfung vor Ort ist derzeit nicht möglich; amtliche Untersuchungsergebnisse zur Brandursache lagen zum Zeitpunkt der Erstellung dieses Artikels nicht vor."
+      }
+    ],
+    "bodyKompakt": "Bei einem Brand in einem Autobahntunnel im Südosten Chinas sind nach Behördenangaben mindestens 26 Menschen ums Leben gekommen. Der Jikeng-Tunnel liegt in der Provinz Fujian; ein Sattelzug geriet dort demnach am Freitagabend Ortszeit aus bislang ungeklärten Gründen in Brand. Mehreren Fahrzeugen im Tunnel war in der Folge der Weg ins Freie versperrt, die Insassen konnten offenbar nicht mehr rechtzeitig flüchten. Mehrere Verletzte wurden im Spital behandelt.\n\nDrei österreichische Medien berichteten übereinstimmend über das Unglück, gestützt auf chinesische Staatsmedien. Die Opferzahl wurde im Verlauf der Berichterstattung von zunächst 22 auf mindestens 26 erhöht; eine direkt eingesehene amtliche chinesische Quelle lag für diesen Artikel nicht vor. Das chinesische Staatsfernsehen meldete zudem, das Feuer sei inzwischen gelöscht.\n\nOffen bleibt, wodurch der Brand ausgelöst wurde, ob die zuletzt gemeldeten vier Verletzten zu den zusätzlichen Todesopfern zählen und ob sich am Unglücksort noch weitere Opfer befinden könnten.",
+    "updateNote": null,
+    "pendingOutcome": "Endgültige, amtlich bestätigte Opferzahl und Klärung der Brandursache im Jikeng-Tunnel.",
+    "imageHint": {
+      "entity": "Fujian",
+      "scene": "highway tunnel entrance"
+    }
+  },
+  "webSearchUsed": 1,
+  "createdAt": "2026-12-05T08:49:20.677Z"
+}
