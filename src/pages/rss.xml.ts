@@ -2,12 +2,12 @@ import rss from '@astrojs/rss';
 import type { APIContext } from 'astro';
 import { getCollection } from 'astro:content';
 import { SITE_CLAIM } from '../config/disclosure';
-import { byNewest, isFresh } from '../lib/articles';
+import { currentArticles } from '../lib/articles';
 import { withBase } from '../lib/url';
 
 export async function GET(context: APIContext) {
-  // Feed = aktuelle Nachrichten (E54): nur frische Artikel; Älteres über /archiv/.
-  const articles = (await getCollection('articles')).filter(isFresh).sort(byNewest);
+  // Feed = aktuelle Nachrichten (E54/E59): frische Artikel mit Mindestmenge; Älteres über /archiv/.
+  const articles = currentArticles(await getCollection('articles'));
 
   return rss({
     title: 'Neue Nachrichten',

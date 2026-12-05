@@ -1,12 +1,12 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { isFresh, TOPIC_LABELS, TOPICS } from '../../lib/articles';
+import { currentArticles, TOPIC_LABELS, TOPICS } from '../../lib/articles';
 import { withBase } from '../../lib/url';
 
-// Zählung deckt sich mit den Themen-Seiten: nur frische Artikel (E54).
-const articles = (await getCollection('articles')).filter(isFresh);
-const counts = new Map(TOPICS.map((t) => [t, articles.filter((a) => a.data.topic === t).length]));
+// Zählung deckt sich mit den Themen-Seiten (E54/E59): pro Thema dieselbe Auswahl wie dort.
+const all = await getCollection('articles');
+const counts = new Map(TOPICS.map((t) => [t, currentArticles(all.filter((a) => a.data.topic === t)).length]));
 ---
 
 <BaseLayout title="Themen · Neue Nachrichten">

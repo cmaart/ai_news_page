@@ -89,11 +89,29 @@ const FRESH_WINDOW_MS = FRESH_WINDOW_DAYS * 86_400_000;
  * Aktuell genug für die Listen-Oberflächen (E54): gelistet UND jünger als das
  * Frischefenster. Basis ist `lastUpdated` (updatedAt ?? publishedAt) — ein
  * substanzielles Update innerhalb des Fensters hält den Artikel frisch.
+ *
+ * Bewusst KEIN optionaler `now`-Parameter (E59): `.filter(isFresh)` reichte den
+ * Array-Index als `now` durch — jeder Artikel galt als frisch, der Filter war
+ * seit E54 wirkungslos. Externe Aufrufer nutzen `currentArticles`.
  */
-export function isFresh(article: Article, now: number = BUILD_NOW): boolean {
+function isFresh(article: Article): boolean {
   if (!isListed(article)) return false;
   const ref = lastUpdated(article.data);
-  return !!ref && now - ref.getTime() < FRESH_WINDOW_MS;
+  return !!ref && BUILD_NOW - ref.getTime() < FRESH_WINDOW_MS;
+}
+
+/**
+ * Mindestmenge für Listen (E59): Nach einem Pipeline-Ausfall wäre das Fenster leer
+ * und die Startseite bestünde aus 1–3 Artikeln. Fallen weniger als
+ * CURRENT_MIN_COUNT frische Artikel an, füllen die neuesten gelisteten auf.
+ */
+const CURRENT_MIN_COUNT = 30;
+
+/** Artikel für Startseite, Themen und RSS: frische, mindestens CURRENT_MIN_COUNT, neueste zuerst. */
+export function currentArticles(all: Article[]): Article[] {
+  const listed = all.filter((a) => isListed(a)).sort(byNewest);
+  const fresh = listed.filter((a) => isFresh(a));
+  return fresh.length >= CURRENT_MIN_COUNT ? fresh : listed.slice(0, CURRENT_MIN_COUNT);
 }
 
 export function byNewest(a: Article, b: Article): number {

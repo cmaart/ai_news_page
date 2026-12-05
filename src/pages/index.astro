@@ -4,13 +4,12 @@ import { Image } from 'astro:assets';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Aufmacher from '../components/Aufmacher.astro';
 import {
-  byNewest,
   byRelevance,
   claimStats,
   COUNTRY_LABELS,
   formatDate,
   hasBroadEcho,
-  isFresh,
+  currentArticles,
   isPrimarySource,
   LEVEL_METER,
   RISK_LABELS,
@@ -22,9 +21,9 @@ import {
 import type { Article } from '../lib/articles';
 import { withBase } from '../lib/url';
 
-// Alters-Archiv (E54): Startseite zeigt nur frische Artikel (harter Cap, kein Floor);
+// Alters-Archiv (E54/E59): Startseite zeigt frische Artikel, mindestens aber die neuesten 30;
 // Älteres bleibt indexiert und über /archiv/, Themen-Direktlinks + Suche erreichbar.
-const articles = (await getCollection('articles')).filter(isFresh).sort(byNewest);
+const articles = currentArticles(await getCollection('articles'));
 // Aufmacher + „Weitere Nachrichten" nach Relevanz (E38); Ressort-Sektionen bleiben chronologisch.
 const ranked = [...articles].sort(byRelevance);
 const [lead, ...topList] = ranked;
