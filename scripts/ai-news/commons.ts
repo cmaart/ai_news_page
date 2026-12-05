@@ -97,13 +97,14 @@ export async function selectCommonsImage(
       }
     }
     if (hint.entity) {
-      // Kein taugliches Hauptbild (Karte/Logo/Lizenz) ⇒ Commons-Suche nach dem Namen;
-      // der Name muss im Dateititel stehen.
+      // Kein taugliches Hauptbild (Karte/Logo/Lizenz) ⇒ Commons-Suche nach dem Namen.
       const name = hint.entity.toLowerCase();
       for (const filter of [' incategory:Quality_images', '']) {
         const pages = sortByRelevance(await searchCommons(`"${hint.entity}" filetype:bitmap${filter}`));
         for (const page of pages) {
-          if (!(page.title ?? '').toLowerCase().includes(name)) continue;
+          // Dateititel muss mit dem Namen BEGINNEN — „enthält" zog für Institutionen
+          // beliebige Personenfotos („Mag. X, Leiter … im Bundesministerium für Inneres").
+          if (!(page.title ?? '').toLowerCase().replace(/^file:/, '').startsWith(name)) continue;
           const candidate = buildCandidate(page, draft, 'entity', ENTITY_MIN_RATIO, hint.entity);
           if (candidate) return candidate;
         }
