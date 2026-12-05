@@ -1,0 +1,335 @@
+{
+  "cluster": {
+    "id": "cluster-20261205-1432d863",
+    "title": "Nvidia-Chef Huang versagte vor US-Kongress 138 Mal die Erinnerung",
+    "items": [
+      {
+        "itemId": "2e4f9b019883814a3665e4cab3c361463ae7ec5fc18a3693e6b76990b61f8cf9",
+        "sourceId": "kurier_wirtschaft",
+        "sourceType": "media",
+        "title": "Nvidia-Chef Huang versagte vor US-Kongress 138 Mal die Erinnerung",
+        "url": "https://kurier.at/wirtschaft/chips-nvidia-jensen-huang-anhoerung-kongress/403210812",
+        "summary": "„Ich weiß nicht“ fiel ebenfalls über 100 Mal. Interessant, was er alles nicht wusste. Nvidia verschiebt Quartalsbilanz.",
+        "publishedAt": "2026-12-05T10:03:45.000Z",
+        "isNew": true
+      },
+      {
+        "itemId": "9b03f44d33c47266a6daad1c5d439ef95095d8260be41f0868ffbeb8dc412b8d",
+        "sourceId": "derstandard_international",
+        "sourceType": "media",
+        "title": "Trump rückt von Nvidia-Chef Huang ab",
+        "url": "https://www.derstandard.at/story/3000000352558/fokus-1-trump-r252ckt-von-nvidia-chef-ab-china-konzerne-redeten-offenbar-bei-chip-exporten-mit",
+        "isNew": false
+      },
+      {
+        "itemId": "7da4adbc433b4f4fe58b988c5998d6ed83d17a03c0105661188cb8395df02a44",
+        "sourceId": "diepresse_wirtschaft",
+        "sourceType": "media",
+        "title": "Kreuzverhör im US-Senat: Die Entzauberung des Nvidia-Chefs Jensen Huang [premium]",
+        "url": "https://www.diepresse.com/41520995/kreuzverhoer-im-us-senat-die-entzauberung-des-nvidia-chefs-jensen-huang",
+        "isNew": false
+      },
+      {
+        "itemId": "3c5af3e0c6ff87800b6925236b1e895328836e771aa1cbcc3953d7c9b3aefcbe",
+        "sourceId": "arstechnica",
+        "sourceType": "media",
+        "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+        "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing",
+        "isNew": false
+      },
+      {
+        "itemId": "53b97cd17990f2e1f000ae7036425fe51282256f268c78b62d83b4307c502291",
+        "sourceId": "techcrunch",
+        "sourceType": "media",
+        "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
+        "isNew": false
+      },
+      {
+        "itemId": "095917bae72253895c898fd274fc2ee854b424ea33e62b93fe27cc8ee0c80946",
+        "sourceId": "derstandard_newsroom",
+        "sourceType": "media",
+        "title": "Nvidia-Chef Huang versagte vor US-Kongress 138 Mal die Erinnerung",
+        "url": "https://www.derstandard.at/story/3000000352734/nvidia-chef-huang-versagte-vor-us-kongress-138-mal-die-erinnerung",
+        "isNew": false
+      },
+      {
+        "itemId": "7e601bace9ca3241f18ead93b0f6d41499e0fe9040290bcfaf8e6a0c581ba58f",
+        "sourceId": "derstandard_web",
+        "sourceType": "media",
+        "title": "Nvidia-Chef Huang versagte vor US-Kongress 138 Mal die Erinnerung",
+        "url": "https://www.derstandard.at/story/3000000352734/nvidia-chef-huang-versagte-vor-us-kongress-138-mal-die-erinnerung",
+        "isNew": false
+      }
+    ]
+  },
+  "clusterScore": 0.75,
+  "triage": {
+    "action": "update_story",
+    "reason": "Das veröffentlichte Kongressprotokoll (253 Seiten) mit spezifischen Aussagezahlen (138x 'Ich kann mich nicht erinnern', 122x 'Ich weiß es nicht') und Details zu Huangs Alice-Huang-Affäre mit Device-Zugriff 2024 liefert substanzielle Dokumentation. Dies beantwortet zentrale offene Fragen der bestehenden Story zur Nvidia-Untersuchung (Was genau sagte Huang? Wie konkret ist die Kompromittierung?), ist aber eine inkrementelle Dokumentation derselben Untersuchung, nicht ein eigenständiges neues Ereignis. Trump's Rückzieher verstärkt das Echo, rechtfertigt aber keine parallele Story.",
+    "sensitivity": "high",
+    "newsworthiness": 4,
+    "resonance": 5,
+    "relatedSlug": "nvidia-quartalsbericht-verschoben-huang-untersuchung-dezember-2026",
+    "possibleClaims": [
+      "Jensen Huang sagte bei einer nicht-öffentlichen Kongressanhörung 138 Mal 'Ich kann mich nicht erinnern'",
+      "Huang antwortete 122 Mal mit 'Ich weiß es nicht'",
+      "Alice Huang wird 113x im 253-Seiten-Protokoll erwähnt",
+      "Huang räumte eine dreijährige sexuelle Affäre mit Alice Huang (Manager von Megaspeed, Singapur) zwischen 2023 und 2026 ein",
+      "Alice Huang hatte 2024 in Shanghai Zugang zu Huangs Computer und Smartphone mit vertraulichen Nvidia-Geschäftsinformationen",
+      "Megaspeed kaufte Nvidia-Chips im Wert von Milliarden Dollar; Behörden ermitteln gegen Chip-Schmuggel nach China"
+    ],
+    "missingSources": [
+      "Direkter Link zum veröffentlichten Kongressprotokoll (nur via Mast/Moolenaar erwähnt)",
+      "Trump-Originalzitat aus New York Times (erwähnt, aber nicht verlinkt)",
+      "Konkrete offizielle chinesische Stellungnahme zu Alice Huang (nur allgemeine Peking-Zurückweisung genannt)"
+    ]
+  },
+  "draft": {
+    "slugSuggestion": "nvidia-quartalsbericht-verschoben-huang-untersuchung-dezember-2026",
+    "title": "Nvidia verschiebt SEC-Quartalsbericht wegen Untersuchung gegen Firmenchef Huang",
+    "description": "Ein von Ausschussvorsitzenden vorgelegtes Kongressprotokoll zeigt Jensen Huang bei einer nicht öffentlichen Befragung 138 Mal mit „kann mich nicht erinnern“ und Details zu seiner Affäre mit Alice Huang – während Nvidia die SEC-Einreichung wegen der laufenden Untersuchung verschiebt und Trump sich weiter von seinem Chef distanziert.",
+    "topic": "wirtschaft",
+    "country": "int",
+    "confidence": "medium",
+    "confidenceNote": "Der Kernvorgang – Nvidia verschiebt die SEC-Einreichung wegen der Huang-Untersuchung – stammt aus einer eigenen Unternehmensmitteilung und wurde als Agenturmeldung (APA/Reuters) verbreitet, gilt damit als bestätigt. Die neuen Protokoll-Details (Häufigkeit von „kann mich nicht erinnern“, Zahl der Alice-Huang-Erwähnungen) stammen aus Angaben der Ausschussvorsitzenden Mast und Moolenaar zu einem von ihnen vorgelegten, teilweise geschwärzten Protokoll – breit von Medien übernommen, aber von uns nicht am Originaldokument geprüft. Detailvorwürfe wie die mutmaßliche China-Geheimdienstverbindung Alice Huangs bleiben nur über Medienberichte bekannt.",
+    "primarySourceStrength": "weak",
+    "sourceStrengthNote": "Es liegen Presseartikel mit Volltext-Auszügen vor (teils APA/Reuters-gestützt), außerdem die öffentlichen Aussagen der Ausschussvorsitzenden Mast und Moolenaar zum Anhörungsprotokoll. Das Protokoll selbst, eine SEC-Einreichung oder ein offizielles Nvidia-Statement zu den Anhörungsdetails wurden nicht direkt eingesehen.",
+    "framingRisk": "medium",
+    "framingRiskNote": "Huangs eigene Zurückweisung der Kernvorwürfe ist dokumentiert, doch die Berichterstattung konzentriert sich stark auf einprägsame Zahlen („138 Mal“) und private Details der Affäre, was das Risiko einer reißerischen Zuspitzung gegenüber den ungeklärten Kernfragen (Exportkontrollen, Geheimdienstvorwürfe) birgt. Pekings Position und eine ausführliche Nvidia-Stellungnahme zu den Anhörungsdetails fehlen weiterhin.",
+    "sensitivity": "high",
+    "summary": [
+      {
+        "text": "Nvidia verschiebt die Einreichung seines Quartalsberichts bei der SEC wegen der laufenden internen Untersuchung gegen Konzernchef Jensen Huang.",
+        "kind": "fact"
+      },
+      {
+        "text": "Laut einem von den Ausschussvorsitzenden Brian Mast und John Moolenaar vorgelegten, teilweise geschwärzten Protokoll einer nicht öffentlichen Kongressbefragung sagte Huang 138 Mal „ich kann mich nicht erinnern“ und 122 Mal „ich weiß es nicht“.",
+        "kind": "fact"
+      },
+      {
+        "text": "Im 253 Seiten langen Protokoll wird die frühere Megaspeed-Managerin Alice Huang 113 Mal erwähnt; Huang räumte laut Protokoll eine rund dreijährige sexuelle Beziehung mit ihr ein und bestätigte einen Vorfall 2024 in Shanghai, bei dem sie Zugang zu seinem Computer und Smartphone mit vertraulichen Nvidia-Informationen gehabt habe.",
+        "kind": "fact"
+      },
+      {
+        "text": "Die Nvidia-Aktie brach im US-Handel um rund acht Prozent ein und gab nachbörslich weitere rund zwei Prozent nach; Präsident Trump rückte laut Medienberichten zunehmend von Huang ab.",
+        "kind": "fact"
+      },
+      {
+        "text": "Ob die gegen Alice Huang erhobenen Vorwürfe einer China-Geheimdienstverbindung zutreffen, ist durch kein öffentliches Dokument belegt.",
+        "kind": "open"
+      },
+      {
+        "text": "Ob Nvidia den Quartalsbericht fristgerecht nachreicht, ob S&P die Bonitätsnote senkt und ob es zu einer Senats-Vorladung von Handelsminister Lutnick kommt, ist offen.",
+        "kind": "open"
+      }
+    ],
+    "openQuestions": [
+      "Reicht Nvidia den Quartalsbericht tatsächlich innerhalb der angekündigten Fünf-Tage-Frist nach, und welche zusätzlichen Risikofaktoren enthält er?",
+      "Wird das vollständige, ungeschwärzte Anhörungsprotokoll veröffentlicht, und bestätigt es die von Mast und Moolenaar genannten Zahlen?",
+      "Wie stützen FBI und Justizministerium den Verdacht gegen Alice Huang konkret, und kommt es zu einer Anklage?",
+      "Stuft S&P die Bonitätsnote von Nvidia tatsächlich herab?",
+      "Bleibt Jensen Huang im Amt, oder folgt ein weiterer Führungswechsel?",
+      "Wie fällt die Prüfung der Taiwan-Chiplieferungen auf Exportkontroll-Konformität aus?",
+      "Welche Haltung nimmt Präsident Trump nach den widersprüchlichen Signalen endgültig ein, und kommt es tatsächlich zu einer Vorladung von Handelsminister Lutnick?"
+    ],
+    "sources": [
+      {
+        "id": "src1",
+        "name": "Die Presse",
+        "type": "media",
+        "url": "https://www.diepresse.com/41524184/nvidia-verschiebt-quartalsbericht-wegen-untersuchung-gegen-chef-huang"
+      },
+      {
+        "id": "src2",
+        "name": "Der Standard",
+        "type": "media",
+        "url": "https://www.derstandard.at/story/3000000352558/fokus-1-trump-r252ckt-von-nvidia-chef-ab-china-konzerne-redeten-offenbar-bei-chip-exporten-mit"
+      },
+      {
+        "id": "src3",
+        "name": "Die Presse",
+        "type": "media",
+        "url": "https://www.diepresse.com/41520995/kreuzverhoer-im-us-senat-die-entzauberung-des-nvidia-chefs-jensen-huang"
+      },
+      {
+        "id": "src4",
+        "name": "Die Presse",
+        "type": "media",
+        "url": "https://www.diepresse.com/41520775/trump-rueckt-in-spionageaffaere-von-nvidia-boss-huang-ab"
+      },
+      {
+        "id": "src5",
+        "name": "Golem",
+        "type": "media",
+        "url": "https://www.golem.de/news/nvidia-skandal-trump-gibt-huang-nur-noch-bedingt-rueckendeckung-2612-216024.html"
+      },
+      {
+        "id": "src6",
+        "name": "Ars Technica",
+        "type": "media",
+        "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing"
+      },
+      {
+        "id": "src7",
+        "name": "TechCrunch",
+        "type": "media",
+        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues"
+      },
+      {
+        "id": "src8",
+        "name": "Kurier",
+        "type": "media",
+        "url": "https://kurier.at/wirtschaft/chips-nvidia-jensen-huang-anhoerung-kongress/403210812"
+      },
+      {
+        "id": "src9",
+        "name": "TechCrunch",
+        "type": "media",
+        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate"
+      },
+      {
+        "id": "src10",
+        "name": "Der Standard",
+        "type": "media",
+        "url": "https://www.derstandard.at/story/3000000352734/nvidia-chef-huang-versagte-vor-us-kongress-138-mal-die-erinnerung"
+      }
+    ],
+    "claims": [
+      {
+        "id": "claim1",
+        "text": "Nvidia verschiebt die Einreichung seines Quartalsberichts bei der SEC wegen der laufenden internen Untersuchung gegen CEO Jensen Huang.",
+        "status": "supported",
+        "note": "Eigene Unternehmensmitteilung, als Agenturmeldung (APA/Reuters) verbreitet und durch eine separate SEC-Einreichung laut TechCrunch gestützt.",
+        "sourceIds": [
+          "src1",
+          "src7"
+        ]
+      },
+      {
+        "id": "claim2",
+        "text": "Als einen Grund für die Verschiebung nennt Nvidia, dass das Management persönliche Beziehungen nicht wie vorgeschrieben gemeldet habe.",
+        "status": "supported",
+        "note": "Zitiert aus der eigenen Nvidia-Mitteilung.",
+        "sourceIds": [
+          "src1"
+        ]
+      },
+      {
+        "id": "claim3",
+        "text": "Nvidia überprüft, ob Chiplieferungen nach Taiwan den US-Exportbestimmungen entsprochen haben.",
+        "status": "supported",
+        "note": "Eigene Angabe Nvidias laut Unternehmensmitteilung.",
+        "sourceIds": [
+          "src1"
+        ]
+      },
+      {
+        "id": "claim4",
+        "text": "US-Regierungsvertreter werfen Alice Huang Verbindungen zum chinesischen Geheimdienst vor; Peking weist dies zurück.",
+        "status": "partial",
+        "note": "Nur über Medienberichte bekannt, kein öffentlich einsehbares Ermittlungsdokument; konservativ als teilweise belegt eingestuft.",
+        "sourceIds": [
+          "src1",
+          "src2",
+          "src8"
+        ]
+      },
+      {
+        "id": "claim5",
+        "text": "Die Nvidia-Aktie brach im regulären US-Handel um rund acht Prozent ein und gab nachbörslich weitere rund zwei Prozent nach.",
+        "status": "supported",
+        "note": "Zahlen stammen aus der APA/Reuters-gestützten Meldung.",
+        "sourceIds": [
+          "src1"
+        ]
+      },
+      {
+        "id": "claim6",
+        "text": "Die Ratingagentur S&P warnte vor einer möglichen Herabstufung der Bonitätsnote Nvidias wegen Schwächen in Unternehmensführung und Aufsicht.",
+        "status": "supported",
+        "note": "S&P-Warnung laut Presseagentur-Bericht; S&P-Originaldokument nicht eingesehen.",
+        "sourceIds": [
+          "src1"
+        ]
+      },
+      {
+        "id": "claim7",
+        "text": "Bei einer nicht öffentlichen Kongressbefragung sagte Huang laut einem von den Ausschussvorsitzenden Brian Mast und John Moolenaar vorgelegten, teilweise geschwärzten Protokoll 138 Mal „ich kann mich nicht erinnern“ und 122 Mal „ich weiß es nicht“.",
+        "status": "supported",
+        "note": "Angaben stammen von den Ausschussvorsitzenden selbst, die das Protokoll vorlegten, und wurden breit übernommen; eine eigene Einsichtnahme in das Volldokument liegt nicht vor.",
+        "sourceIds": [
+          "src8",
+          "src10"
+        ]
+      },
+      {
+        "id": "claim8",
+        "text": "Im 253 Seiten langen Protokoll wird die frühere Megaspeed-Managerin Alice Huang 113 Mal erwähnt.",
+        "status": "supported",
+        "note": "Angabe laut Kurier-Bericht unter Berufung auf das vorgelegte Protokoll.",
+        "sourceIds": [
+          "src8"
+        ]
+      },
+      {
+        "id": "claim9",
+        "text": "Huang räumte laut Protokoll eine rund dreijährige sexuelle Beziehung zu Alice Huang mit drei bis vier Begegnungen zwischen 2023 und 2026 ein.",
+        "status": "partial",
+        "note": "Beruht auf Huangs eigener, im Protokoll wiedergegebener Aussage; keine unabhängige Bestätigung jenseits der Anhörung.",
+        "sourceIds": [
+          "src8"
+        ]
+      },
+      {
+        "id": "claim10",
+        "text": "Huang bestätigte, dass Alice Huang 2024 in Shanghai während eines Vorfalls – er sei eingeschlafen oder habe den Raum verlassen – Zugang zu seinem Computer und Smartphone mit vertraulichen Nvidia-Geschäftsinformationen hatte.",
+        "status": "partial",
+        "note": "Selbstauskunft Huangs laut Protokoll; Ausmaß eines tatsächlichen Datenzugriffs durch Alice Huang ist nicht unabhängig belegt.",
+        "sourceIds": [
+          "src8"
+        ]
+      },
+      {
+        "id": "claim11",
+        "text": "Huang konnte laut Protokoll nicht angeben, ob er vom Interesse chinesischer Geheimdienste an Nvidia-Chips wusste oder noch eine gültige US-Sicherheitsfreigabe besaß, bezeichnete den Verkauf von Blackwell-Chips nach China jedoch als „gut für die USA“.",
+        "status": "partial",
+        "note": "Wiedergabe der Aussagen laut Protokoll über die Ausschussvorsitzenden; keine eigene Einsicht in den Originaltext.",
+        "sourceIds": [
+          "src8"
+        ]
+      }
+    ],
+    "body": [
+      {
+        "heading": "Was passiert ist",
+        "markdown": "Der US-Chiphersteller Nvidia verschiebt die Einreichung seines Quartalsberichts bei der Börsenaufsicht SEC. Das Unternehmen bestätigte am Freitag einen zuvor vom Nachrichtenportal Semafor veröffentlichten Bericht und nannte als Grund die laufende interne Untersuchung gegen Konzernchef Jensen Huang sowie eine Prüfung möglicher Verstöße gegen US-Exportkontrollen. Laut Nvidia könne der Bericht wegen der Umstände der Untersuchung nicht ohne unzumutbaren Aufwand fristgerecht eingereicht werden; das Unternehmen plant, die Unterlagen innerhalb einer Nachfrist von fünf Tagen nachzureichen. Das deckt sich mit einer separaten SEC-Einreichung, über die TechCrunch berichtete und wonach Nvidia darin auf Versäumnisse der eigenen Führungsebene verweist. Finanzchefin Colette Kress hatte zuvor erklärt, der Bericht sei fast fertig und werde planmäßig vorgelegt – die Kehrtwende kam damit überraschend. An der Börse reagierten Anleger nervös: Die Nvidia-Aktie war im regulären US-Handel am Donnerstag um rund acht Prozent eingebrochen, nachbörslich gab sie nach Bekanntwerden der Verschiebung laut Agenturbericht (APA/Reuters) zusätzlich rund zwei Prozent nach."
+      },
+      {
+        "heading": "Hintergrund zur Untersuchung",
+        "markdown": "Nvidia erklärte laut eigener Mitteilung, das Management habe es versäumt, mit gutem Beispiel voranzugehen und persönliche Beziehungen wie vorgeschrieben zu melden – ein Verweis auf die Affäre Huangs mit Alice Huang, einer früheren Managerin des Cloud-Anbieters Megaspeed aus Singapur. US-Regierungsvertreter werfen ihr laut Presseberichten Verbindungen zum chinesischen Geheimdienst vor; Peking weist dies zurück. Diese Vorwürfe sind bislang nur über Medien bekannt, ein öffentlich einsehbares Ermittlungsdokument oder eine Anklage liegt nicht vor. Parallel überprüft der Konzern eigenen Angaben zufolge, ob einige Chiplieferungen nach Taiwan den US-Exportbestimmungen entsprochen haben. Huang selbst wies die Vorwürfe zurück: Nvidia habe nicht wissentlich exportbeschränkte Chips an Kunden verkauft, bei denen eine Weiterleitung nach China vermutet worden sei; auch glaube er nicht, dass Alice Huang sensible Informationen weitergegeben habe. Megaspeed, das laut Berichten Nvidia-Chips im Wert von Milliarden Dollar gekauft hat, erklärte, es habe „rechtmäßige Geschäfte“ betrieben; US- und Singapurer Behörden ermitteln dennoch, ob ein Teil dieser Chips nach China geschmuggelt wurde. US-Abgeordnete nehmen Nvidias Umgang mit Exportkontrollen schon länger verstärkt unter die Lupe – auch weil der Konzern nach eigenen Angaben 33 Jahre lang ohne eigenen Compliance-Beauftragten für Exportrichtlinien agierte und diese Position erst im vergangenen Monat schuf."
+      },
+      {
+        "heading": "Details aus dem Kongressprotokoll",
+        "markdown": "Neue Details liefert ein Protokoll zu einer nicht öffentlichen Befragung Huangs im Kongress, das die Vorsitzenden des Auswärtigen Ausschusses und des China-Sonderausschusses im Repräsentantenhaus, Brian Mast und John Moolenaar, nach der Anhörung in teilweise geschwärzter Form vorlegten. Laut ihren Angaben sagte Huang darin 138 Mal „ich kann mich nicht erinnern“ und 122 Mal „ich weiß es nicht“ – unter anderem auf die Frage, ob er vom Interesse chinesischer Geheimdienste an Nvidia-Chips gewusst oder noch eine gültige US-Sicherheitsfreigabe besessen habe. Zum Verkauf der leistungsstarken Blackwell-Chips nach China sagte Huang laut Protokoll hingegen, das sei „gut für die USA“ – eine Aussage, die die Abgeordneten laut Kurier verärgerte. Im 253 Seiten langen Protokoll wird Alice Huang den Angaben zufolge 113 Mal erwähnt: Huang bestätigte darin eine rund dreijährige sexuelle Beziehung mit ihr, mit drei bis vier Begegnungen zwischen 2023 und 2026, sowie einen Vorfall 2024 in Shanghai, bei dem sie – während er schlief oder den Raum verlassen hatte – Zugang zu seinem Computer und Smartphone mit vertraulichen Nvidia-Geschäftsinformationen gehabt habe. Nvidia äußerte sich zu diesen Protokolldetails zunächst nicht; das vollständige, ungeschwärzte Dokument liegt bislang nicht öffentlich vor, sodass die Zahlen bisher nur über die Darstellung der Ausschussvorsitzenden bekannt sind."
+      },
+      {
+        "heading": "Politischer Druck und Marktreaktion",
+        "markdown": "Bei der Anhörung im US-Kongress kritisierten sowohl republikanische als auch demokratische Abgeordnete Huang scharf; US-Medien wie Ars Technica und TechCrunch beschrieben seinen Auftritt als sichtlich unter Druck und seine Glaubwürdigkeit als beschädigt. Trumps Haltung zu Huang schwankte binnen weniger Stunden und verschob sich danach laut Standard weiter in Richtung Distanz: Nach einer zunächst unterstützenden Wortmeldung auf Truth Social erklärte er gegenüber der „New York Times“, es stehe den Republikanern frei, gegen den Nvidia-Chef zu ermitteln – während er zugleich öffentlich sagte, es gebe bislang nichts, was einen Abgang Huangs rechtfertige, und „bei Nvidia dreht sich alles um Jensen“. Führende Senatoren drohten laut Standard zudem Handelsminister Howard Lutnick mit einer Vorladung. Die Ratingagentur S&P hatte bereits zuvor vor einer möglichen Herabstufung der Nvidia-Bonitätsnote gewarnt und dabei Schwächen in Unternehmensführung und Aufsicht angeführt, die durch Huangs kurzen Rücktritt und seine rasche Wiedereinsetzung auf Drängen Trumps sichtbar geworden seien. Wie berichtet hatte Huang erst Ende September 2026 bei einem Treffen im Weißen Haus neben Trump gesessen, als dieser zahlreiche KI-Konzernchefs empfing."
+      },
+      {
+        "heading": "Was unklar bleibt",
+        "markdown": "Offen ist, ob Nvidia den Bericht tatsächlich innerhalb der angekündigten Fünf-Tage-Frist nachreicht und welche zusätzlichen Risikofaktoren er enthalten wird. Auch das vollständige, ungeschwärzte Anhörungsprotokoll liegt bislang nicht öffentlich vor – ob es die von Mast und Moolenaar genannten Zahlen bestätigt, lässt sich derzeit nicht unabhängig prüfen. Die Spionagevorwürfe gegen Alice Huang sind weiterhin nicht durch ein öffentlich zugängliches Ermittlungsdokument belegt; wie FBI und Justizministerium den Verdacht konkret stützen, ist unbekannt. Ebenso unklar bleibt, ob S&P die Bonitätsnote tatsächlich senkt, ob Huang im Amt bleibt, wie die Prüfung der Taiwan-Lieferungen ausgeht und ob es tatsächlich zu einer Senats-Vorladung von Handelsminister Lutnick kommt."
+      }
+    ],
+    "bodyKompakt": "Nvidia verschiebt die Einreichung seines Quartalsberichts bei der US-Börsenaufsicht SEC. Als Grund nannte der Chiphersteller die laufende interne Untersuchung gegen Konzernchef Jensen Huang sowie eine Prüfung möglicher Verstöße gegen US-Exportkontrollen bei Lieferungen nach Taiwan; die Unterlagen sollen innerhalb einer Nachfrist von fünf Tagen nachgereicht werden. Die Aktie war zuvor im US-Handel um rund acht Prozent eingebrochen und gab nachbörslich weitere rund zwei Prozent nach.\n\nEin von den Ausschussvorsitzenden Brian Mast und John Moolenaar nach einer nicht öffentlichen Kongressbefragung vorgelegtes, teilweise geschwärztes Protokoll zeigt Huang unter Druck: Laut ihren Angaben sagte er darin 138 Mal „ich kann mich nicht erinnern“ und 122 Mal „ich weiß es nicht“ – auch zu Fragen, ob er vom Interesse chinesischer Geheimdienste an Nvidia-Chips wusste. Den Verkauf von Blackwell-Chips nach China nannte er dagegen „gut für die USA“. Im 253 Seiten langen Protokoll wird die frühere Megaspeed-Managerin Alice Huang 113 Mal erwähnt: Huang räumte eine rund dreijährige Affäre mit ihr ein und bestätigte einen Vorfall 2024 in Shanghai, bei dem sie Zugang zu seinem Computer und Smartphone mit vertraulichen Nvidia-Informationen gehabt habe. US-Regierungsvertreter werfen ihr Verbindungen zum chinesischen Geheimdienst vor, was Peking zurückweist; belegt ist dies bislang nicht.\n\nBei einer Senatsanhörung wurde Huang parteiübergreifend scharf kritisiert, Trump rückte laut Medienberichten zunehmend von ihm ab, während führende Senatoren Handelsminister Lutnick mit einer Vorladung drohen. S&P warnte zudem vor einer möglichen Herabstufung von Nvidias Bonität wegen sichtbar gewordener Governance-Schwächen. Wie der Quartalsbericht ausfällt, ob das vollständige Protokoll veröffentlicht wird und wie sich die Vorwürfe gegen Alice Huang erhärten, ist offen.",
+    "updateNote": "Ein von Ausschussvorsitzenden vorgelegtes Kongressprotokoll liefert neue Details zur nicht öffentlichen Befragung Huangs (138 Mal „kann mich nicht erinnern“, Details zur Affäre mit Alice Huang und einem Gerätezugriff 2024 in Shanghai), während sich Trump laut Berichten weiter von Huang distanziert.",
+    "pendingOutcome": "Offen, ob Nvidia den Quartalsbericht fristgerecht nachreicht, ob das vollständige Anhörungsprotokoll veröffentlicht wird, ob S&P die Bonitätsnote senkt und ob es zu einer Senats-Vorladung von Handelsminister Lutnick sowie zu einer Anklage im Megaspeed-Komplex kommt.",
+    "imageHint": {
+      "entity": "Jensen Huang",
+      "scene": "Anhörung im US-Kongress"
+    }
+  },
+  "webSearchUsed": 1,
+  "createdAt": "2026-12-05T17:06:33.847Z"
+}
