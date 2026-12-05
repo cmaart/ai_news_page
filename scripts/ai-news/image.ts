@@ -170,7 +170,11 @@ function isHttpsUrl(value: unknown): value is string {
  * zur Artikeldatei. Wirft bei jedem Problem — Aufrufer fängt und lässt den
  * Artikel ohne Bild erscheinen.
  */
-export async function downloadAndProcessImage(slug: string, downloadUrl: string): Promise<string> {
+export async function downloadAndProcessImage(
+  slug: string,
+  downloadUrl: string,
+  options: { crop?: boolean } = {},
+): Promise<string> {
   const response = await fetch(downloadUrl, {
     signal: AbortSignal.timeout(DOWNLOAD_TIMEOUT_MS),
     // UA rein ASCII halten — Nicht-ASCII-Header (früher „für") lösen bei
@@ -190,12 +194,43 @@ export async function downloadAndProcessImage(slug: string, downloadUrl: string)
     throw new Error(`Bild zu groß: ${Math.round(buffer.byteLength / 1024 / 1024)} MB`);
   }
 
-  // rotate() wendet die EXIF-Orientierung an; resize ohne Crop.
-  const { data: webp, info } = await sharp(buffer)
-    .rotate()
-    .resize({ width: MAX_WIDTH, withoutEnlargement: true })
-    .webp({ quality: WEBP_QUALITY })
-    .toBuffer({ resolveWithObject: true });
+  // rotate() wendet die EXIF-Orientierung an. Pressefotos (Whitelist): resize
+  // ohne Crop (Bearbeitungsverbote). CC-/PD-Bilder (E60) dürfen bearbeitet werden,
+  // Kennzeichnung „(Ausschnitt)" in der Caption:
+  //  - Hochformat/fast quadratisch (< 4:3): ganzes Bild zentriert auf 16:9 vor einem
+  //    unscharfen Hintergrund aus demselben Bild — ein 16:9-Band schnitt bei Porträts
+  //    Kinn oder Stirn ab (sharp-attention traf sogar die Krawatte).
+  //  - breiter: Zuschnitt auf 16:9, vertikal etwas über der Mitte.
+  const rotated = await sharp(buffer).rotate().toBuffer({ resolveWithObject: true });
+  let resized: ReturnType<typeof sharp>;
+  if (options.crop) {
+    const { width: w, height: h } = rotated.info;
+    const outW = Math.min(MAX_WIDTH, Math.max(w, Math.round((h * 16) / 9)));
+    const outH = Math.round((outW * 9) / 16);
+    if (w / h < 4 / 3) {
+      const background = await sharp(rotated.data)
+        .resize({ width: outW, height: outH, fit: 'cover' })
+        .blur(40)
+        .modulate({ brightness: 0.8 })
+        .toBuffer();
+      const foreground = await sharp(rotated.data).resize({ height: outH, withoutEnlargement: false }).toBuffer();
+      resized = sharp(background).composite([{ input: foreground, gravity: 'centre' }]);
+    } else if (h > (w * 9) / 16) {
+      const ch = Math.round((w * 9) / 16);
+      const top = Math.round(Math.max(0, Math.min(h - ch, h * 0.4 - ch / 2)));
+      resized = sharp(rotated.data)
+        .extract({ left: 0, top, width: w, height: ch })
+        .resize({ width: MAX_WIDTH, withoutEnlargement: true });
+    } else {
+      const cw = Math.round((h * 16) / 9);
+      resized = sharp(rotated.data)
+        .extract({ left: Math.round((w - cw) / 2), top: 0, width: cw, height: h })
+        .resize({ width: MAX_WIDTH, withoutEnlargement: true });
+    }
+  } else {
+    resized = sharp(rotated.data).resize({ width: MAX_WIDTH, withoutEnlargement: true });
+  }
+  const { data: webp, info } = await resized.webp({ quality: WEBP_QUALITY }).toBuffer({ resolveWithObject: true });
 
   // Eignungs-Guard nach EXIF-Rotation/Resize (Ratio bleibt beim Resize gleich).
   if (info.width < MIN_SOURCE_WIDTH) {

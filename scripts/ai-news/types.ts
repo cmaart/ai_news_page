@@ -275,6 +275,14 @@ export interface DraftResult {
   updateNote?: string;
   /** E55: erwartetes Folgeereignis bei laufendem Ereignis mit offenem Ausgang, sonst null. */
   pendingOutcome?: string | null;
+  /** E60: Suchbegriffe für die regelbasierte Bildsuche (kein eigener LLM-Call). */
+  imageHint?: ImageHint | null;
+}
+
+/** E60: vom Draft geliefert — Wikipedia-Titel (Hauptbild) bzw. englische Symbolfoto-Szene. */
+export interface ImageHint {
+  entity: string | null;
+  scene: string | null;
 }
 
 export interface ManifestArticle {

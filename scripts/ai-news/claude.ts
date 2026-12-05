@@ -335,7 +335,8 @@ JSON-Format (alle Felder Pflicht; "note" und "updateNote" dürfen null sein):
   "body": [{ "heading": string, "markdown": string }],
   "bodyKompakt": string,
   "updateNote": string | null,
-  "pendingOutcome": string | null
+  "pendingOutcome": string | null,
+  "imageHint": { "entity": string | null, "scene": string | null }
 }
 `.trim();
 
@@ -378,6 +379,15 @@ Vorgaben:
   Spiel, laufende Wahl/Auszählung, angekündigte Entscheidung), benenne in einem Satz das erwartete
   Folgeereignis (z. B. „Endergebnis des laufenden WM-Finales") — die Pipeline recherchiert dann aktiv
   nach. Sonst null.
+- imageHint (Bildsuche, E60): entity = exakter Titel des deutschsprachigen Wikipedia-Artikels der
+  zentralen, öffentlich bekannten Person, Institution oder des Orts der Meldung (z. B. "Michael Ludwig",
+  "Österreichische Gesundheitskasse", "Kiew"; Wiener Stadtpolitik → "Wiener Rathaus"), sonst null. NIE Opfer, Tatverdächtige, Kinder oder
+  Privatpersonen — bei solchen Meldungen den Ort oder die Institution nehmen. Bei Namen, die
+  mehrdeutig sind (z. B. weniger bekannte Person mit dem Namen eines Prominenten), null. scene = 2–3 englische
+  Wörter für ein konkretes, fotografierbares Motiv (Gegenstand oder Ort, keine abstrakten Wörter wie
+  "increase", "debate", "investigation") als Symbolfoto des Kernthemas (z. B. "pregnancy ultrasound", "fire truck",
+  "parliament plenary hall", "police car"), OHNE Länder-, Städte- oder Regionsnamen (Orte gehören
+  in entity); bei sensitivity "high" nur Gegenstände/Orte ohne erkennbare Menschen.
 
 Metrik-Regeln (E41) — confidence, primarySourceStrength und framingRisk nach diesen Rubriken vergeben,
 jeweils mit einem Begründungssatz (confidenceNote/sourceStrengthNote/framingRiskNote, Pflicht,
@@ -574,4 +584,36 @@ function assertDraftShape(draft: DraftResult): void {
     if (!CLAIM_STATUS.has(c.status)) problems.push(`claim status ungültig: ${c.status}`);
   }
   if (problems.length > 0) throw new Error(`Draft außerhalb des Schemas: ${problems.join('; ')}`);
+}
+
+// ---------------------------------------------------------------------------
+// Bild-Hints für Bestandsartikel (E60-Backfill, Haiku, EIN Call für alle)
+// ---------------------------------------------------------------------------
+
+const IMAGE_HINT_SYSTEM = `
+Du lieferst Suchbegriffe für Artikelbilder einer österreichischen Nachrichtenseite.
+Für jeden Artikel: entity = exakter Titel des deutschsprachigen Wikipedia-Artikels der zentralen,
+öffentlich bekannten Person, Institution oder des Orts (Wiener Stadtpolitik → "Wiener Rathaus"; sonst null) — NIE Opfer, Tatverdächtige,
+Kinder oder Privatpersonen, dann den Ort oder die Institution. Bei mehrdeutigen Namen
+(weniger bekannte Person mit dem Namen eines Prominenten) null. scene = 2–3 englische Wörter für ein
+konkretes, fotografierbares Motiv (Gegenstand oder Ort, keine abstrakten Wörter wie "increase", "debate",
+"investigation") als Symbolfoto des Kernthemas, OHNE Länder-, Städte- oder Regionsnamen (Orte gehören in entity);
+bei Verbrechen/Unglücken nur Gegenstände/Orte ohne erkennbare Menschen.
+Antworte AUSSCHLIESSLICH mit JSON: { "hints": [{ "slug": string, "entity": string | null, "scene": string | null }] }
+`.trim();
+
+export async function suggestImageHints(
+  articles: { slug: string; title: string; description: string }[],
+): Promise<{ slug: string; entity: string | null; scene: string | null }[]> {
+  if (articles.length === 0) return [];
+  const result = await runClaudeJson<{ hints?: { slug: string; entity: string | null; scene: string | null }[] }>(
+    // Anweisung im Prompt statt im System-Prompt: unter Windows (spawn mit shell)
+    // zerlegt cmd mehrzeilige Argumente — das Backfill läuft auch lokal.
+    `${IMAGE_HINT_SYSTEM}
+
+Artikel:
+${JSON.stringify(articles)}`,
+    { model: TRIAGE_MODEL, systemPrompt: 'Antworte nur mit JSON.', allowWebSearch: false, timeoutMs: TRIAGE_TIMEOUT_MS * 2 },
+  );
+  return Array.isArray(result.hints) ? result.hints : [];
 }

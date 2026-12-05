@@ -19,6 +19,13 @@
  *     high-sensitivity/high-framing Stories (Verbrechen/Opfer/Kinder)
  *   - `kind` IMMER 'symbol' ⇒ Layout kennzeichnet „(Symbolbild)"
  * Jeder Fehler/Zweifel ⇒ Rückgabe null = Artikel ohne Bild (nie Abbruch).
+ *
+ * E60 (Neuaufbau): Suchbegriffe kommen aus dem Draft (`imageHint`, kein eigener
+ * LLM-Call) statt aus großgeschriebenen deutschen Titelwörtern:
+ *   1. entity → Hauptbild des Wikipedia-Artikels (de, dann en) — kuratiert und
+ *      passend für Personen/Orte/Institutionen; Hochformat wird auf 16:9 zugeschnitten.
+ *   2. scene  → englische Commons-Volltextsuche nach einem Symbolfoto.
+ * Die Ressort-Ersatzbilder (immer „Parlament Wien" für Politik) sind entfallen.
  */
 import { commonsLicenseToAllowlist, LICENSE_URLS } from '../../src/config/images.ts';
 import { AGENCY_MARKERS, sanitizeDraftImage } from './image.ts';
@@ -36,14 +43,6 @@ const MIN_ASPECT_RATIO = 1.2;
 const ALLOWED_MIME = new Set(['image/jpeg', 'image/png', 'image/webp']);
 const USER_AGENT =
   'NeueNachrichten/1.0 (+https://neuenachrichten.at; Commons-Bildsuche fuer Artikel)';
-
-/** Häufige deutsche Stoppwörter — aus der Suchanfrage entfernt (rein heuristisch). */
-const STOPWORDS = new Set([
-  'und', 'oder', 'aber', 'der', 'die', 'das', 'den', 'dem', 'des', 'ein', 'eine', 'einen',
-  'einem', 'einer', 'eines', 'für', 'mit', 'von', 'vom', 'zum', 'zur', 'auf', 'aus', 'bei',
-  'nach', 'über', 'unter', 'vor', 'nicht', 'auch', 'noch', 'wird', 'wurde', 'werden', 'sind',
-  'wegen', 'gegen', 'mehr', 'sich', 'ihre', 'sein', 'seine', 'dass', 'wie', 'als', 'ist',
-]);
 
 interface CommonsImageInfo {
   url?: string;
@@ -65,61 +64,69 @@ export interface CommonsSelection {
   image: DraftImage;
   /** Commons-Dateititel (für Log/Audit). */
   fileTitle: string;
-  /** 'event' = Titel-Nomen matchten das Bild; 'ressort' = generisches Topic-Symbol. */
-  match: 'event' | 'ressort';
+  /** 'entity' = Wikipedia-Hauptbild; 'scene' = Symbolfoto-Suche. */
+  match: 'entity' | 'scene';
+  /** Auf 16:9 zuschneiden (Hochformat-Porträts); Caption trägt dann „(Ausschnitt)". */
+  crop: boolean;
 }
 
-// Event-Match verlangt Übereinstimmung von mindestens so vielen distinkten
-// Titel-Nomen im Kandidaten-Text — verhindert Homonym-Fehltreffer (E49-Hybrid:
-// „Andalusien" allein dürfte keine Rosensorte ziehen).
-const EVENT_MIN_COVERAGE = 2;
+// Wikipedia-Hauptbilder sind oft Hochformat-Porträts — zugelassen, weil sie per
+// Smart-Crop (sharp attention) auf 16:9 kommen. Breite muss das hergeben.
+const ENTITY_MIN_RATIO = 0.6;
+const NON_PHOTO_PATTERN =
+  /(?<!\p{L})(map|karte|location|locator|lagekarte|logo|wappen|coat of arms|flag|flagge|diagram|diagramm|chart|signature|unterschrift|seal|emblem)(?!\p{L})/iu;
+const WIKIPEDIA_LANGS = ['de', 'en'];
 
 /**
- * Kuratierte Ressort-Symbolbild-Suchbegriffe (E49-Hybrid). Greifen NUR, wenn
- * kein Event-Match ≥ EVENT_MIN_COVERAGE gefunden wird — dann lieber ein würdiges
- * generisches Symbol als ein absurder Einzelwort-Treffer. Begriffe bewusst breit
- * + neutral gewählt (liefern verlässlich Querformat-CC-Bilder); Reihenfolge =
- * Fallback-Kaskade. `kind` bleibt 'symbol' (Layout kennzeichnet „(Symbolbild)").
+ * Bild für einen Draft anhand seines imageHint: erst Wikipedia-Hauptbild der
+ * Entität, dann Commons-Symbolfoto zur Szene. Wirft NIE — Fehler ⇒ null.
  */
-const RESSORT_QUERIES: Record<string, string[]> = {
-  politik: ['Parlament Wien', 'Parlamentsgebäude'],
-  wirtschaft: ['Wiener Börse', 'Euro Banknoten'],
-  technologie: ['Rechenzentrum', 'Serverraum'],
-  wissenschaft: ['Labor Forschung', 'Laboratorium'],
-  gesellschaft: ['Fußgängerzone Wien', 'Wien Straße'],
-};
-
-/**
- * Sucht ein passendes Symbolbild auf Commons für einen Draft und gibt einen
- * geprüften DraftImage-Kandidaten zurück (bereits durch sanitizeDraftImage),
- * oder null. Wirft NIE — jeder Netz-/Parse-/Regel-Fehler ⇒ null.
- */
-export async function selectCommonsImage(draft: {
-  title: string;
-  description: string;
-  topic: string;
-}): Promise<CommonsSelection | null> {
+export async function selectCommonsImage(
+  draft: { title: string; description: string },
+  hint: { entity: string | null; scene: string | null } | null | undefined,
+): Promise<CommonsSelection | null> {
+  if (!hint) return null;
   try {
-    const nouns = extractNouns(draft.title);
-
-    // Phase 1 — Event-Match: OR-Suche über die Titel-Nomen, dann nur Kandidaten
-    // akzeptieren, deren Text ≥ EVENT_MIN_COVERAGE der Nomen enthält (Relevanz).
-    if (nouns.length >= EVENT_MIN_COVERAGE) {
-      const pages = sortByRelevance(await searchCommons(nouns.slice(0, 4).join(' OR ')));
-      for (const page of pages) {
-        const candidate = buildCandidate(page, draft, 'event');
-        if (!candidate) continue;
-        const haystack = `${candidate.fileTitle} ${candidate.image.alt} ${candidate.image.caption}`;
-        if (countNounMatches(nouns, haystack) >= EVENT_MIN_COVERAGE) return candidate;
+    if (hint.entity) {
+      for (const lang of WIKIPEDIA_LANGS) {
+        const file = await wikipediaLeadImage(lang, hint.entity);
+        if (!file) continue;
+        const [page] = await commonsFileInfo(file);
+        const candidate = page && buildCandidate(page, draft, 'entity', ENTITY_MIN_RATIO, hint.entity);
+        if (candidate) return candidate;
       }
     }
-
-    // Phase 2 — Ressort-Symbolbild: kuratierte, breite Suchbegriffe je Topic.
-    for (const query of RESSORT_QUERIES[draft.topic] ?? []) {
-      const pages = sortByRelevance(await searchCommons(query));
-      for (const page of pages) {
-        const candidate = buildCandidate(page, draft, 'ressort');
-        if (candidate) return candidate;
+    if (hint.entity) {
+      // Kein taugliches Hauptbild (Karte/Logo/Lizenz) ⇒ Commons-Suche nach dem Namen;
+      // der Name muss im Dateititel stehen.
+      const name = hint.entity.toLowerCase();
+      for (const filter of [' incategory:Quality_images', '']) {
+        const pages = sortByRelevance(await searchCommons(`"${hint.entity}" filetype:bitmap${filter}`));
+        for (const page of pages) {
+          if (!(page.title ?? '').toLowerCase().includes(name)) continue;
+          const candidate = buildCandidate(page, draft, 'entity', ENTITY_MIN_RATIO, hint.entity);
+          if (candidate) return candidate;
+        }
+      }
+    }
+    if (hint.scene) {
+      const words = hint.scene.toLowerCase().split(/\s+/).filter((w) => w.length >= 3);
+      // Nur Commons-„Quality images" (geprüfte Fotoqualität, saubere Titel) — die offene
+      // Suche lieferte „Austrian School economists" für „austrian school". Findet die volle
+      // Szene nichts, die ersten zwei Wörter (Commons-Suche verknüpft per UND).
+      const queries = [hint.scene, ...(words.length > 2 ? [words.slice(0, 2).join(' ')] : [])];
+      for (const query of queries) {
+        const queryWords = query.toLowerCase().split(/\s+/).filter((w) => w.length >= 3);
+        const pages = sortByRelevance(await searchCommons(`${query} filetype:bitmap incategory:Quality_images`));
+        for (const page of pages) {
+          const candidate = buildCandidate(page, draft, 'scene', MIN_ASPECT_RATIO);
+          if (!candidate) continue;
+          // ALLE Wörter der Anfrage im DATEITITEL — die Beschreibung ist zu geschwätzig
+          // („left bank" traf „west bank village").
+          const haystack = candidate.fileTitle.toLowerCase();
+          // Ganze Wörter (Unicode-Grenzen) — „car" darf nicht in „Carinthia" treffen.
+          if (queryWords.every((w) => wholeWord(w).test(haystack))) return candidate;
+        }
       }
     }
     return null;
@@ -129,52 +136,74 @@ export async function selectCommonsImage(draft: {
   }
 }
 
+/** Ganzes Wort (optional Plural-s), Unicode-Grenzen statt \b (Umlaute). */
+function wholeWord(word: string): RegExp {
+  const escaped = word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return new RegExp(`(?<!\\p{L})${escaped}s?(?!\\p{L})`, 'iu');
+}
+
+/** Dateiname des Hauptbilds (pageimage) eines Wikipedia-Artikels, sonst null. */
+async function wikipediaLeadImage(lang: string, title: string): Promise<string | null> {
+  const params = new URLSearchParams({
+    action: 'query',
+    format: 'json',
+    formatversion: '2',
+    prop: 'pageimages',
+    piprop: 'name',
+    redirects: '1',
+    titles: title,
+  });
+  const data = (await apiGet(`https://${lang}.wikipedia.org/w/api.php?${params}`)) as {
+    query?: { pages?: { pageimage?: string; missing?: boolean }[] };
+  };
+  return data.query?.pages?.[0]?.pageimage ?? null;
+}
+
+/** imageinfo einer konkreten Datei auf Commons (lokale, unfreie Wikipedia-Dateien fehlen dort ⇒ []). */
+async function commonsFileInfo(fileName: string): Promise<CommonsPage[]> {
+  const params = new URLSearchParams({ ...IMAGEINFO_PARAMS, titles: `File:${fileName}` });
+  const data = (await apiGet(`${API_ENDPOINT}?${params}`)) as {
+    query?: { pages?: (CommonsPage & { missing?: boolean })[] };
+  };
+  return (data.query?.pages ?? []).filter((p) => !p.missing);
+}
+
+async function apiGet(url: string): Promise<unknown> {
+  const response = await fetch(url, {
+    signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
+    headers: { 'user-agent': USER_AGENT, accept: 'application/json' },
+    redirect: 'follow',
+  });
+  if (!response.ok) throw new Error(`Wikimedia-API HTTP ${response.status}`);
+  return response.json();
+}
+
 /** generator=search liefert Seiten unsortiert — `index` = Relevanz-Reihenfolge. */
 function sortByRelevance(pages: CommonsPage[]): CommonsPage[] {
   return pages.sort((a, b) => (a.index ?? 1e9) - (b.index ?? 1e9));
 }
 
-/**
- * Großgeschriebene Titel-Tokens = Substantive/Eigennamen im Deutschen (Verben/
- * Artikel/Adjektive fallen weg). Deterministische Heuristik für die Bildsuche.
- */
-function extractNouns(title: string): string[] {
-  return title
-    .replace(/[^\p{L}\p{N}\s-]/gu, ' ')
-    .split(/\s+/)
-    .map((w) => w.trim())
-    .filter((w) => w.length >= 3 && /\p{Lu}/u.test(w) && !STOPWORDS.has(w.toLowerCase()));
-}
-
-/** Anzahl distinkter Nomen, die (case-insensitiv) im Kandidaten-Text vorkommen. */
-function countNounMatches(nouns: string[], haystack: string): number {
-  const h = haystack.toLowerCase();
-  return new Set(nouns.map((n) => n.toLowerCase()).filter((n) => h.includes(n))).size;
-}
+const IMAGEINFO_PARAMS = {
+  action: 'query',
+  format: 'json',
+  formatversion: '2',
+  prop: 'imageinfo',
+  iiprop: 'url|size|mime|extmetadata',
+  iiurlwidth: String(THUMB_WIDTH),
+  iiextmetadatafilter: 'License|LicenseShortName|LicenseUrl|Artist|Restrictions|ImageDescription',
+  // Beschreibung deutsch, falls vorhanden (sonst liefert Commons die Default-Sprache).
+  iiextmetadatalanguage: 'de',
+};
 
 async function searchCommons(query: string): Promise<CommonsPage[]> {
   const params = new URLSearchParams({
-    action: 'query',
-    format: 'json',
-    formatversion: '2',
+    ...IMAGEINFO_PARAMS,
     generator: 'search',
     gsrsearch: query,
     gsrnamespace: '6', // File:
     gsrlimit: String(SEARCH_LIMIT),
-    prop: 'imageinfo',
-    iiprop: 'url|size|mime|extmetadata',
-    iiurlwidth: String(THUMB_WIDTH),
-    iiextmetadatafilter: 'License|LicenseShortName|LicenseUrl|Artist|Restrictions|ImageDescription',
   });
-
-  const response = await fetch(`${API_ENDPOINT}?${params.toString()}`, {
-    signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
-    headers: { 'user-agent': USER_AGENT, accept: 'application/json' },
-    redirect: 'follow',
-  });
-  if (!response.ok) throw new Error(`Commons-API HTTP ${response.status}`);
-
-  const data = (await response.json()) as { query?: { pages?: CommonsPage[] } };
+  const data = (await apiGet(`${API_ENDPOINT}?${params}`)) as { query?: { pages?: CommonsPage[] } };
   return data.query?.pages ?? [];
 }
 
@@ -185,14 +214,21 @@ async function searchCommons(query: string): Promise<CommonsPage[]> {
 function buildCandidate(
   page: CommonsPage,
   draft: { title: string; description: string },
-  match: 'event' | 'ressort',
+  match: 'entity' | 'scene',
+  minRatio: number,
+  /** Bei Entity-Bildern: Name als Bildunterschrift — die Commons-Beschreibung nennt oft
+   * den Anlass der Aufnahme (andere Personen, Termine) und führt in die Irre. */
+  entityLabel?: string,
 ): CommonsSelection | null {
   const info = page.imageinfo?.[0];
   if (!info) return null;
+  // Karten, Logos, Wappen, Flaggen, Diagramme taugen nicht als Artikelbild (Wikipedia-
+  // Hauptbilder von Städten/Institutionen sind oft genau das).
+  if (NON_PHOTO_PATTERN.test(page.title ?? '')) return null;
 
   const { width, height, mime } = info;
   if (!mime || !ALLOWED_MIME.has(mime)) return null;
-  if (!width || !height || width < MIN_WIDTH || width / height < MIN_ASPECT_RATIO) return null;
+  if (!width || !height || width < MIN_WIDTH || width / height < minRatio) return null;
 
   const downloadUrl = info.thumburl ?? info.url;
   const sourceUrl = info.descriptionurl;
@@ -210,13 +246,18 @@ function buildCandidate(
   if (AGENCY_MARKERS.test(author)) return null;
 
   const licenseUrl = emv(meta, 'LicenseUrl');
-  const termsUrl = isHttps(licenseUrl) ? licenseUrl! : LICENSE_URLS[license];
+  // Public Domain hat keine Lizenz-URL — dann belegt die Dateibeschreibungsseite
+  // den Status (vorher wurden dadurch alle PD-Bilder, z. B. US-Regierungsfotos, verworfen).
+  const termsUrl = isHttps(licenseUrl) ? licenseUrl! : (LICENSE_URLS[license] ?? sourceUrl!);
   if (!isHttps(termsUrl)) return null;
 
   const description = stripTags(emv(meta, 'ImageDescription'));
   const shortName = emv(meta, 'LicenseShortName') ?? license;
-  const alt = truncate(description || draft.title, 150);
-  const caption = truncate(description || draft.title, 120);
+  const crop = width / height < 16 / 9 - 0.05;
+  const label = entityLabel || description || draft.title;
+  const alt = truncate(label, 150);
+  // CC verlangt Kennzeichnung von Bearbeitungen — Zuschnitt sichtbar in der Caption.
+  const caption = crop ? `${truncate(label, 108)} (Ausschnitt)` : truncate(label, 120);
 
   // termsQuote: wahrheitsgemäße Herkunftsangabe der Lizenz (≥15 Zeichen für
   // sanitizeDraftImage). Der eigentliche Beleg ist sourceUrl = Dateiseite.
@@ -233,6 +274,7 @@ function buildCandidate(
     },
     page.title ?? '(unbekannt)',
     match,
+    crop,
   );
 }
 
@@ -240,10 +282,11 @@ function buildCandidate(
 function finalize(
   image: DraftImage,
   fileTitle: string,
-  match: 'event' | 'ressort',
+  match: 'entity' | 'scene',
+  crop: boolean,
 ): CommonsSelection | null {
   const sanitized = sanitizeDraftImage(image);
-  return sanitized ? { image: sanitized, fileTitle, match } : null;
+  return sanitized ? { image: sanitized, fileTitle, match, crop } : null;
 }
 
 /**

@@ -45,8 +45,9 @@ jobs:
       AI_NEWS_MAX_ARTICLES_PER_RUN: "3"
       AI_NEWS_MAX_WEB_SEARCH_PER_DAY: "40"
       AI_NEWS_LOOKBACK_HOURS: "48"
-      # Bildsuche nur für hochrelevante Stories (Cluster-Score, PLAN.md E44).
-      AI_NEWS_IMAGE_MIN_SCORE: "0.85"
+      # Quellseiten-Scan nach Bild-Kandidaten (E48) aus — kostete Laufzeit, die
+      # Kandidaten wurden nie manuell übernommen. Bildsuche: imageHint (E60).
+      AI_NEWS_IMAGE_SCAN: "0"
 
     steps:
       - uses: actions/checkout@v4

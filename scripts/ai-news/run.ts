@@ -50,6 +50,7 @@ import type {
   ClusterItem,
   ClusterScore,
   DraftResult,
+  ImageHint,
   ManifestArticle,
   RelatedCandidate,
   RunManifest,
@@ -96,7 +97,6 @@ const FRESH_WINDOW_MS = FRESH_WINDOW_DAYS * 86_400_000;
 const ESCALATE_SCORE = envFloat('AI_NEWS_ESCALATE_SCORE', 0.75);
 // Bilder nur für hochrelevante Stories (E44): Bildsuche kostet Web-Turns und
 // trägt das Rechtsrisiko — unterhalb der Schwelle bleibt der Artikel bildlos.
-const IMAGE_MIN_SCORE = envFloat('AI_NEWS_IMAGE_MIN_SCORE', 0.85);
 const BACKLOG_MAX_ENTRIES = envInt('AI_NEWS_BACKLOG_MAX', 24);
 // Resonanz (E46): Messfenster der Publisher-Zählung; Haiku-Override-TTL ist
 // bewusst identisch — Syndikations-Items fallen zeitgleich aus dem Fenster.
@@ -578,7 +578,6 @@ async function main(): Promise<void> {
     // Ein Watch-Update ohne Web-Suche ist zwecklos (kein neuer RSS-Input) —
     // Budget erschöpft ⇒ nächster Run versucht es wieder.
     if (entry.isWatch && !useWebSearch) continue;
-    const allowImage = entry.score.score >= IMAGE_MIN_SCORE;
 
     try {
       const { draft, webSearchUsed } = await draftOrUpdate({
@@ -630,13 +629,13 @@ async function main(): Promise<void> {
         | { publishedAt?: string | Date; newsworthiness?: number; corrections?: { date: string | Date; type: 'correction' | 'update'; text: string }[]; image?: Record<string, unknown>; resonance?: Record<string, unknown>; relatedSlugs?: string[] }
         | undefined;
 
-      // Bild: Updates behalten das bestehende Bild; sonst zuerst deterministisch
-      // aus der kuratierten Whitelist (E44), bei Miss als Fallback ein Commons-
-      // Symbolbild (E49). Beides nur für hochrelevante Stories. Jeder Fehler ⇒
-      // Artikel ohne Bild.
+      // Bild: Updates behalten ein bestehendes Bild (bildlose Artikel bekommen beim
+      // Update eins); sonst zuerst Whitelist (E44), dann Wikipedia-Hauptbild bzw.
+      // Commons-Symbolfoto aus dem imageHint des Drafts (E60). Keine Relevanz-
+      // Schwelle mehr. Jeder Fehler ⇒ Artikel ohne Bild.
       let imageFrontmatter = existingFm?.image;
       let imagePath: string | undefined;
-      if (!imageFrontmatter && allowImage) {
+      if (!imageFrontmatter) {
         const selection = selectWhitelistImage(sanitized);
         if (selection) {
           try {
@@ -656,18 +655,14 @@ async function main(): Promise<void> {
         }
       }
 
-      // Commons-Fallback (E49): nur wenn kein Whitelist-Bild gefunden wurde.
-      // Sensitivity-/Framing-Gate: bei heiklen Stories (Verbrechen/Opfer/Kinder,
-      // § 78 UrhG) KEIN automatisches Symbolbild — Restrisiko dort zu hoch.
-      const commonsOk =
-        process.env.AI_NEWS_COMMONS !== '0' &&
-        sanitized.sensitivity !== 'high' &&
-        sanitized.framingRisk !== 'high';
-      if (!imageFrontmatter && allowImage && commonsOk) {
-        const commons = await selectCommonsImage(sanitized);
+      // Commons-Fallback (E49/E60): nur wenn kein Whitelist-Bild gefunden wurde.
+      // Heikle Stories sind nicht mehr gesperrt — der Prompt schließt dort Opfer/
+      // Verdächtige als entity und Menschen in der scene aus (§ 78 UrhG).
+      if (!imageFrontmatter && process.env.AI_NEWS_COMMONS !== '0') {
+        const commons = await selectCommonsImage(sanitized, sanitized.imageHint);
         if (commons) {
           try {
-            const file = await downloadAndProcessImage(slug, commons.image.downloadUrl);
+            const file = await downloadAndProcessImage(slug, commons.image.downloadUrl, { crop: commons.crop });
             imageFrontmatter = {
               file,
               alt: commons.image.alt,
@@ -1057,7 +1052,18 @@ function sanitizeDraft(draft: DraftResult): DraftResult | null {
     .slice(0, 3)
     .join('\n\n');
   if (draft.sources.length === 0 || summary.length === 0 || body.length === 0 || !bodyKompakt) return null;
-  return { ...draft, claims, summary, body, bodyKompakt };
+  return { ...draft, claims, summary, body, bodyKompakt, imageHint: sanitizeImageHint(draft.imageHint) };
+}
+
+/** E60: imageHint weich absichern — Unbrauchbares wird null, nie Abbruch. */
+function sanitizeImageHint(hint: unknown): ImageHint | null {
+  if (!hint || typeof hint !== 'object') return null;
+  const h = hint as Record<string, unknown>;
+  const clean = (v: unknown, max: number) =>
+    typeof v === 'string' && v.trim() && v.trim().length <= max ? v.trim() : null;
+  const entity = clean(h.entity, 80);
+  const scene = clean(h.scene, 60);
+  return entity || scene ? { entity, scene } : null;
 }
 
 main()
