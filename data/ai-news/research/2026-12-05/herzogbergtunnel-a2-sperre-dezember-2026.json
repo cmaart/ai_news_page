@@ -1,0 +1,188 @@
+{
+  "cluster": {
+    "id": "cluster-20261205-d5151dbb",
+    "title": "Herzogbergtunnel wird erneut gesperrt",
+    "items": [
+      {
+        "itemId": "75c1ce9911405918c1468c91eaca0f0b15bf0d2b5c86b65e308a1960c06ed884",
+        "sourceId": "orf_oesterreich",
+        "sourceType": "media",
+        "title": "Herzogbergtunnel wird erneut gesperrt",
+        "url": "https://steiermark.orf.at/stories/3382448",
+        "summary": "Nachdem sich Mitte der Woche Teile der Tunnelbeschichtung abgelöst haben, wird Samstagnachmittag der Herzogbergtunnel im Packabschnitt auf der Südautobahn (A2) gesperrt.",
+        "publishedAt": "2026-12-05T07:28:00.000Z",
+        "isNew": true
+      },
+      {
+        "itemId": "b8ad5c3a8ab79ac94f84f06b23eea9b0dae33b6555efd25609fa5f428fd3179c",
+        "sourceId": "orf_steiermark",
+        "sourceType": "media",
+        "title": "Herzogbergtunnel wird erneut gesperrt",
+        "url": "https://steiermark.orf.at/stories/3382448",
+        "summary": "Nachdem sich Mitte der Woche Teile der Tunnelbeschichtung abgelöst haben, wird Samstagnachmittag der Herzogbergtunnel im Packabschnitt auf der Südautobahn (A2) gesperrt.",
+        "publishedAt": "2026-12-05T07:28:00.000Z",
+        "isNew": true
+      },
+      {
+        "itemId": "a10011bd2ec486c6a32d4bce28a07b5a80c1370c9915539438599d958136ea56",
+        "sourceId": "derstandard_panorama",
+        "sourceType": "media",
+        "title": "Herzogbergtunnel auf der A2 für Reparatur am Wochenende gesperrt",
+        "url": "https://www.derstandard.at/story/3000000352492/herzogbergtunnel-auf-der-a2-fuer-reparatur-am-wochenende-gesperrt",
+        "isNew": false
+      }
+    ]
+  },
+  "clusterScore": 0.7,
+  "triage": {
+    "action": "draft_article",
+    "reason": "Konkrete, zeitgebundene Verkehrsmeldung mit unmittelbarer Infrastruktur-Relevanz für Österreich; Sperrung einer Hauptverkehrsroute (A2 Südautobahn nach Italien) mit präzisen Zeitangaben (Sa 15:00–So 24:00), dokumentiertem Grund (abgelöste Tunnelbeschichtung) und Umleitungsrouten; mehrere unabhängige Quellen (ORF Österreich/Steiermark, Der Standard) mit Volltext-Excerpts; ASFINAG-Sprecher zitiert.",
+    "sensitivity": "low",
+    "newsworthiness": 3,
+    "resonance": null,
+    "relatedSlug": null,
+    "possibleClaims": [
+      "Herzogbergtunnel im Packabschnitt der A2 wird Samstag 15:00 bis Sonntag 24:00 Uhr in beiden Fahrtrichtungen gesperrt",
+      "Grund: Teile der Tunnelbeschichtung haben sich abgelöst",
+      "Südröhre wurde bis Oktober 2026 umfassend saniert",
+      "Reparatur mit Hochdruck-Wasserstrahlgeräten geplant",
+      "Verkehr wird über B70 und je nach Fahrtrichtung über Mooskirchen beziehungsweise Packsattel umgeleitet",
+      "Sperrung nutzt Lkw-Fahrverbot am Wochenende"
+    ],
+    "missingSources": [
+      "Ursache der Beschichtungsablösungen (Untersuchungen laufen parallel, noch unklar)",
+      "Reparaturkosten",
+      "Prognose für die Dauer der Ursachenforschung",
+      "Verkehrsvolumina normalerweise auf dieser Strecke",
+      "Abstimmung mit italienischen Behörden wegen Transit-Verkehr"
+    ]
+  },
+  "draft": {
+    "slugSuggestion": "herzogbergtunnel-a2-sperre-dezember-2026",
+    "title": "Herzogbergtunnel auf der A2 wird wegen abgelöster Tunnelbeschichtung erneut gesperrt",
+    "description": "Nach Ablösungen an der Tunnelverkleidung sperrt die ASFINAG den Herzogbergtunnel im Packabschnitt der Südautobahn von Samstagnachmittag bis Sonntagmitternacht in beide Richtungen.",
+    "topic": "gesellschaft",
+    "country": "at",
+    "confidence": "high",
+    "confidenceNote": "ORF Steiermark und Der Standard berichten unabhängig voneinander übereinstimmend über Termin, Grund und Umleitung, zudem wird ein ASFINAG-Sprecher direkt zu den Ablösungen zitiert.",
+    "primarySourceStrength": "weak",
+    "sourceStrengthNote": "Es liegt keine selbst eingesehene ASFINAG-Original-Mitteilung vor, nur die Wiedergabe und ein Sprecherzitat in zwei Medienberichten.",
+    "framingRisk": "low",
+    "framingRiskNote": "Reine Sachmeldung zu einer technischen Verkehrssperre ohne gegensätzliche Interessen oder Streitparteien.",
+    "sensitivity": "low",
+    "summary": [
+      {
+        "text": "Der Herzogbergtunnel auf der A2 im Packabschnitt wird von Samstag, 15.00 Uhr, bis Sonntag, 24.00 Uhr, in beiden Fahrtrichtungen gesperrt.",
+        "kind": "fact"
+      },
+      {
+        "text": "Grund sind Teile der Tunnelbeschichtung, die sich abgelöst haben – betroffen ist vor allem die erst im Oktober sanierte Südröhre Richtung Italien.",
+        "kind": "fact"
+      },
+      {
+        "text": "Die ASFINAG lässt die Beschichtung mit Hochdruckwasserstrahlgeräten entfernen und leitet den Verkehr über die B70 sowie je nach Richtung über Mooskirchen oder den Packsattel um.",
+        "kind": "fact"
+      },
+      {
+        "text": "Die Ursache der Ablösungen ist laut Der Standard noch Gegenstand laufender Untersuchungen.",
+        "kind": "open"
+      }
+    ],
+    "openQuestions": [
+      "Was genau hat die Ablösung der Tunnelbeschichtung in der erst im Oktober sanierten Südröhre verursacht?",
+      "Reicht die Wochenendsperre aus, oder sind weitere kurzfristige Sperren im Winter nötig?",
+      "Entstehen der ASFINAG durch die neuerliche Reparatur zusätzliche Kosten, und wird dafür Gewährleistung gegenüber der Baufirma geltend gemacht?"
+    ],
+    "sources": [
+      {
+        "id": "src1",
+        "name": "ORF Steiermark",
+        "type": "media",
+        "url": "https://steiermark.orf.at/stories/3382448"
+      },
+      {
+        "id": "src2",
+        "name": "Der Standard",
+        "type": "media",
+        "url": "https://www.derstandard.at/story/3000000352492/herzogbergtunnel-auf-der-a2-fuer-reparatur-am-wochenende-gesperrt"
+      }
+    ],
+    "claims": [
+      {
+        "id": "claim1",
+        "text": "Der Herzogbergtunnel im Packabschnitt der A2 wird von Samstag, 15.00 Uhr, bis Sonntag, 24.00 Uhr, in beiden Fahrtrichtungen gesperrt.",
+        "status": "supported",
+        "note": "Von beiden Medien übereinstimmend mit identischen Zeitangaben berichtet.",
+        "sourceIds": [
+          "src1",
+          "src2"
+        ]
+      },
+      {
+        "id": "claim2",
+        "text": "Grund der Sperre ist, dass sich Teile der Tunnelbeschichtung abgelöst haben; dies war sowohl dem ASFINAG-Streckendienst als auch Autofahrern aufgefallen.",
+        "status": "supported",
+        "note": "ASFINAG-Sprecher Alexander Holzedl wird dazu im ORF-Bericht direkt zitiert, Der Standard bestätigt den Grund unabhängig.",
+        "sourceIds": [
+          "src1",
+          "src2"
+        ]
+      },
+      {
+        "id": "claim3",
+        "text": "Betroffen ist vor allem die Südröhre Richtung Italien, deren Sanierung erst im Oktober 2026 abgeschlossen wurde.",
+        "status": "supported",
+        "note": "Angabe aus dem ORF-Bericht, von der zweiten Quelle nicht widersprochen.",
+        "sourceIds": [
+          "src1"
+        ]
+      },
+      {
+        "id": "claim4",
+        "text": "Die Beschichtungsreste sollen mit Hochdruckwasserstrahlgeräten entfernt werden, der Verkehr wird über die B70 sowie je nach Fahrtrichtung über Mooskirchen oder den Packsattel umgeleitet.",
+        "status": "supported",
+        "note": "Übereinstimmend in beiden Quellen genannt.",
+        "sourceIds": [
+          "src1",
+          "src2"
+        ]
+      },
+      {
+        "id": "claim5",
+        "text": "Die genaue Ursache der Ablösungen ist noch nicht geklärt, entsprechende Untersuchungen laufen parallel weiter.",
+        "status": "unclear",
+        "note": "Nur Der Standard erwähnt laufende Ursachenermittlungen, ein Ergebnis liegt noch nicht vor.",
+        "sourceIds": [
+          "src2"
+        ]
+      }
+    ],
+    "body": [
+      {
+        "heading": "Was passiert ist",
+        "markdown": "Die ASFINAG sperrt den Herzogbergtunnel auf der Südautobahn (A2) im steirischen Packabschnitt von Samstag, 15.00 Uhr, bis Sonntag, 24.00 Uhr, in beiden Fahrtrichtungen. Anlass sind Teile der Tunnelbeschichtung, die sich abgelöst haben. Betroffen ist laut ASFINAG vor allem die Südröhre in Richtung Italien, deren umfassende Sanierung erst im Oktober abgeschlossen worden war. Während der Sperre wird der Verkehr über die B70 sowie, je nach Fahrtrichtung, über Mooskirchen beziehungsweise den Packsattel umgeleitet."
+      },
+      {
+        "heading": "Wie die Ablösungen entdeckt wurden",
+        "markdown": "ASFINAG-Sprecher Alexander Holzedl erklärte gegenüber dem ORF, dass der eigene Streckendienst die Tunnelbauwerke permanent kontrolliere, die Ablösungen an der Wand aber auch einzelnen Autofahrern aufgefallen seien. Nach ersten Sicherungsmaßnahmen seien nun weitere Arbeiten notwendig, um den Tunnel sicher durch den Winter zu bringen. Geplant ist der Einsatz von Hochdruckwasserstrahlgeräten, mit denen die ASFINAG die erforderlichen Arbeiten möglichst vollständig innerhalb der kurzen Wochenendsperre abschließen will. Der Standard ergänzt, dass bewusst das an Wochenenden geltende Lkw-Fahrverbot für das Zeitfenster genutzt werde."
+      },
+      {
+        "heading": "Was unklar bleibt",
+        "markdown": "Offen ist bislang, warum sich die Beschichtung in einer Tunnelröhre gelöst hat, die erst wenige Wochen zuvor umfassend saniert worden war. Der Standard berichtet, dass die Untersuchungen zur Ursache der Ablösungen parallel zu den laufenden Reparaturarbeiten weitergeführt werden – ein Ergebnis dazu liegt nach den vorliegenden Quellen noch nicht vor. Auch zu möglichen Kosten der neuerlichen Arbeiten oder zu einer Gewährleistungsfrage gegenüber der ausführenden Baufirma äußern sich die Berichte nicht."
+      },
+      {
+        "heading": "Einordnung",
+        "markdown": "Die Sperre reiht sich in eine längere Serie von Bau- und Sanierungsarbeiten an der sogenannten Tunnelkette Pack auf der A2 ein, die laut Verkehrsmedien bereits seit längerem läuft und sich über mehrere Jahre erstrecken soll. Dass eine erst frisch fertiggestellte Röhre bereits wieder kurzfristig gesperrt werden muss, wirft Fragen zur Qualität der vorangegangenen Sanierungsarbeiten auf, die mit den vorliegenden Quellen allein nicht zu beantworten sind."
+      }
+    ],
+    "bodyKompakt": "Die ASFINAG sperrt den Herzogbergtunnel auf der Südautobahn (A2) im steirischen Packabschnitt von Samstag, 15.00 Uhr, bis Sonntag, 24.00 Uhr, in beiden Fahrtrichtungen. Grund sind Teile der Tunnelbeschichtung, die sich abgelöst haben – betroffen ist vor allem die Südröhre Richtung Italien, deren Sanierung erst im Oktober abgeschlossen wurde. Der Verkehr wird über die B70 sowie je nach Fahrtrichtung über Mooskirchen oder den Packsattel umgeleitet.\n\nASFINAG-Sprecher Alexander Holzedl sagte gegenüber dem ORF, die Ablösungen seien dem eigenen Streckendienst, aber auch einzelnen Autofahrern aufgefallen. Geplant ist der Einsatz von Hochdruckwasserstrahlgeräten, um die Arbeiten innerhalb der kurzen Sperre abzuschließen; genutzt wird dafür laut Der Standard bewusst das wochenendliche Lkw-Fahrverbot.\n\nOffen bleibt, warum sich die Beschichtung in einer erst kürzlich sanierten Röhre überhaupt gelöst hat. Die Ursache werde laut Der Standard parallel noch untersucht, ein Ergebnis liegt nach den vorliegenden Berichten bislang nicht vor.",
+    "updateNote": null,
+    "pendingOutcome": null,
+    "imageHint": {
+      "entity": "ASFINAG",
+      "scene": "highway tunnel portal"
+    }
+  },
+  "webSearchUsed": 1,
+  "createdAt": "2026-12-05T09:09:17.652Z"
+}
