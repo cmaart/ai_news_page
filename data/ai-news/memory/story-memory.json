@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T09:20:59.509Z",
+  "updatedAt": "2026-12-05T09:41:09.179Z",
   "stories": {
     "causa-ruck-keine-ermittlungen-ludwig-dezember-2026": {
       "canonicalTitle": "Causa Ruck: Staatsanwaltschaft nimmt keine Ermittlungen gegen Bürgermeister Ludwig auf",
@@ -101,7 +101,7 @@
       "pendingOutcomeUntil": "2026-12-07T07:12:22.149Z",
       "echoPublishers": {
         "orf": "2026-12-05T07:12:24.263Z",
-        "derstandard": "2026-12-05T07:12:26.782Z",
+        "derstandard": "2026-12-05T09:28:13.715Z",
         "kleinezeitung": "2026-12-05T07:12:27.529Z"
       },
       "resonanceLevel": 3,
@@ -433,11 +433,12 @@
       "echoPublishers": {
         "orf": "2026-12-05T08:49:21.772Z",
         "kleinezeitung": "2026-12-05T08:49:21.478Z",
-        "kurier": "2026-12-05T09:09:21.640Z"
+        "kurier": "2026-12-05T09:09:21.640Z",
+        "derstandard": "2026-12-05T09:28:13.014Z"
       },
-      "resonanceLevel": 3,
+      "resonanceLevel": 4,
       "resonanceSource": "triage",
-      "resonanceMeasuredAt": "2026-12-05T09:09:17.652Z"
+      "resonanceMeasuredAt": "2026-12-05T09:28:10.097Z"
     },
     "digitales-konsulat-urkunden-online-dezember-2026": {
       "canonicalTitle": "Außenministerium startet „Digitales Konsulat“ für Auslandsösterreicher",
@@ -546,6 +547,99 @@
         "Urteil oder Verhandlungsergebnis des Prozesses"
       ],
       "sensitivity": "high"
+    },
+    "toedlicher-unfall-eggersdorf-alkolenker-dezember-2026": {
+      "canonicalTitle": "15-Jährige in der Steiermark von alkoholisiertem Autolenker erfasst und getötet",
+      "slug": "toedlicher-unfall-eggersdorf-alkolenker-dezember-2026",
+      "firstSeenAt": "2026-12-05T09:28:10.097Z",
+      "lastUpdatedAt": "2026-12-05T09:28:10.097Z",
+      "status": "published",
+      "articlePath": "src/content/articles/toedlicher-unfall-eggersdorf-alkolenker-dezember-2026.mdx",
+      "researchPath": "data/ai-news/research/2026-12-05/toedlicher-unfall-eggersdorf-alkolenker-dezember-2026.json",
+      "sourceUrls": [
+        "https://steiermark.orf.at/stories/3382498",
+        "https://kurier.at/chronik/steiermark/alkolenker-15-jaehrige-steirerin-graz-eggendorf/403210756",
+        "https://www.kleinezeitung.at/artikel/41524181/15-jaehrige-in-eggersdorf-von-auto-erfasst-und-getoetet"
+      ],
+      "openQuestions": [
+        "Liegt eine vollständige, direkt einsehbare Pressemitteilung der Landespolizeidirektion Steiermark zu dem Unfall vor?",
+        "Welche exakte Promille-Angabe ergab der Alkotest beim Lenker?",
+        "Wie genau kam es zu dem Unfall – etwa zu Sichtverhältnissen, Geschwindigkeit oder Lichtverhältnissen an der Haltestelle?",
+        "Wird gegen den Lenker tatsächlich wegen grob fahrlässiger Tötung unter Alkoholeinfluss Anklage erhoben, und wie geht das Verfahren weiter?"
+      ],
+      "sensitivity": "high",
+      "doNotRedraftBefore": "2026-12-06T09:28:10.097Z",
+      "doNotUpdateBefore": "2026-12-05T15:28:10.097Z",
+      "echoPublishers": {
+        "orf": "2026-12-05T09:28:12.044Z",
+        "kurier": "2026-12-05T08:28:23.055Z",
+        "kleinezeitung": "2026-12-05T08:09:24.591Z"
+      },
+      "resonanceLevel": 3,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-05T09:28:10.097Z"
+    },
+    "tsmc-trump-investition-widerspruch-dezember-2026": {
+      "canonicalTitle": "TSMC und Trump widersprechen sich bei Milliarden-Investition in Arizona",
+      "slug": "tsmc-trump-investition-widerspruch-dezember-2026",
+      "firstSeenAt": "2026-12-05T09:28:10.097Z",
+      "lastUpdatedAt": "2026-12-05T09:28:10.097Z",
+      "status": "published",
+      "articlePath": "src/content/articles/tsmc-trump-investition-widerspruch-dezember-2026.mdx",
+      "researchPath": "data/ai-news/research/2026-12-05/tsmc-trump-investition-widerspruch-dezember-2026.json",
+      "sourceUrls": [
+        "https://www.diepresse.com/41524188/tsmc-investiert-weitere-100-milliarden-dollar-in-den-usa",
+        "https://www.derstandard.at/story/3000000352725/tsmc-investiert-weitere-100-milliarden-dollar-in-den-usa",
+        "https://www.investing.com/news/company-news/tsmc-says-arizona-investment-remains-at-265-billion-contradicting-trump-5068483",
+        "https://www.benzinga.com/markets/tech/26/12/63899865/tsmc-arizona-chips-trump-intel",
+        "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus",
+        "https://www.foxbusiness.com/politics/chip-giant-tsmc-announces-surprise-100b-us-investment-trump-visits-massive-arizona-construction-site"
+      ],
+      "openQuestions": [
+        "Wie lässt sich die Diskrepanz zwischen Trumps Angabe von 365 Milliarden Dollar und TSMCs eigener Bezifferung von 265 Milliarden Dollar auflösen?",
+        "Welche genaue Zeitlinie gilt für Bau und Inbetriebnahme der neuen Werksteile in Phoenix?",
+        "Wird TSMC tatsächlich eine Fabrik in Texas bauen, und zu welchen Konditionen?",
+        "Wie wirken sich die unterschiedlich genannten Arbeitsplatzzahlen auf die tatsächliche Beschäftigung am Standort aus?"
+      ],
+      "sensitivity": "low",
+      "doNotRedraftBefore": "2026-12-06T09:28:10.097Z",
+      "doNotUpdateBefore": "2026-12-05T15:28:10.097Z",
+      "echoPublishers": {
+        "diepresse": "2026-12-05T08:09:22.514Z",
+        "derstandard": "2026-12-05T07:12:24.862Z"
+      },
+      "resonanceLevel": 2,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-05T09:28:10.097Z"
+    },
+    "rohmilch-superfood-trend-warnung-dezember-2026": {
+      "canonicalTitle": "Experten warnen vor Rohmilch als vermeintlichem Superfood",
+      "slug": "rohmilch-superfood-trend-warnung-dezember-2026",
+      "firstSeenAt": "2026-12-05T09:28:10.097Z",
+      "lastUpdatedAt": "2026-12-05T09:28:10.097Z",
+      "status": "published",
+      "articlePath": "src/content/articles/rohmilch-superfood-trend-warnung-dezember-2026.mdx",
+      "researchPath": "data/ai-news/research/2026-12-05/rohmilch-superfood-trend-warnung-dezember-2026.json",
+      "sourceUrls": [
+        "https://www.diepresse.com/41524267/experten-warnen-vor-rohmilch-als-superfood",
+        "https://www.kleinezeitung.at/artikel/41524254/expertenwarnung-vor-rohmilch-als-superfood"
+      ],
+      "openQuestions": [
+        "Wie bewerten österreichische Stellen wie die AGES den Rohmilch-Trend und das Infektionsrisiko?",
+        "Gibt es belastbare Fallzahlen zu Rohmilch-bedingten Infektionen in Österreich oder der EU?",
+        "Wie verbreitet ist der Konsum von Rohmilch-Produkten in Österreich tatsächlich?",
+        "Welche genauen Kriterien legte die zitierte Studie bei der Bewertung der 275 Social-Media-Videos an, und wurde sie bereits unabhängig referenziert?"
+      ],
+      "sensitivity": "high",
+      "doNotRedraftBefore": "2026-12-06T09:28:10.097Z",
+      "doNotUpdateBefore": "2026-12-05T15:28:10.097Z",
+      "echoPublishers": {
+        "diepresse": "2026-12-05T09:09:22.248Z",
+        "kleinezeitung": "2026-12-05T08:49:22.459Z"
+      },
+      "resonanceLevel": 2,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-05T09:28:10.097Z"
     }
   }
 }
