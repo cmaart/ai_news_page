@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T08:13:26.290Z",
+  "updatedAt": "2026-12-07T22:05:25.929Z",
   "stories": {
     "causa-ruck-keine-ermittlungen-ludwig-dezember-2026": {
       "canonicalTitle": "Causa Ruck: Staatsanwaltschaft nimmt keine Ermittlungen gegen Bürgermeister Ludwig auf",
@@ -119,8 +119,6 @@
       "sensitivity": "high",
       "doNotRedraftBefore": "2026-12-06T08:09:18.900Z",
       "doNotUpdateBefore": "2026-12-05T14:09:18.900Z",
-      "pendingOutcome": "Obduktionsergebnis und Einvernahme des Tatverdächtigen stehen noch aus und werden das Bild zum Tathergang voraussichtlich präzisieren.",
-      "pendingOutcomeUntil": "2026-12-07T08:09:18.900Z",
       "echoPublishers": {},
       "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
@@ -148,21 +146,19 @@
       "sensitivity": "low",
       "doNotRedraftBefore": "2026-12-06T08:09:18.900Z",
       "doNotUpdateBefore": "2026-12-05T14:09:18.900Z",
-      "pendingOutcome": "Der noch ausstehende formale Beschluss der Bundesregierung zur Umwandlung der Richter-Planstellen.",
-      "pendingOutcomeUntil": "2026-12-07T08:09:18.900Z",
       "echoPublishers": {},
       "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
       "resonanceMeasuredAt": "2026-12-06T13:17:57.912Z"
     },
     "sachsen-anhalt-ministerpraesidentenwahl-8-dezember-grimm-benne-cdu-vorsitz": {
-      "canonicalTitle": "Sachsen-Anhalt: CDU wählt Müller zum Landeschef und erwägt Zieschang als eigene Kandidatin gegen AfD-Mann Siegmund",
+      "canonicalTitle": "Sachsen-Anhalt: SPD und Grüne unterstützen CDU-Kandidatin Zieschang – Grimm-Benne zieht ihre eigene Kandidatur gegen AfD-Mann Siegmund zurück",
       "slug": "sachsen-anhalt-ministerpraesidentenwahl-8-dezember-grimm-benne-cdu-vorsitz",
       "firstSeenAt": "2026-12-05T08:09:18.900Z",
-      "lastUpdatedAt": "2026-12-07T07:54:09.683Z",
+      "lastUpdatedAt": "2026-12-07T21:47:46.610Z",
       "status": "published",
       "articlePath": "src/content/articles/sachsen-anhalt-ministerpraesidentenwahl-8-dezember-grimm-benne-cdu-vorsitz.mdx",
-      "researchPath": "data/ai-news/research/2026-12-07/sachsen-anhalt-ministerpraesidentenwahl-8-dezember-grimm-benne-cdu-vorsitz-update-700.json",
+      "researchPath": "data/ai-news/research/2026-12-07/sachsen-anhalt-ministerpraesidentenwahl-8-dezember-grimm-benne-cdu-vorsitz-update-2100.json",
       "sourceUrls": [
         "https://www.derstandard.at/story/3000000352579/sachsen-anhalt-cdu-lehnt-rot-gruene-gegenkandidatin-fuer-afd-mann-siegmund-ab",
         "https://www.ots.at/presseaussendung/OTS_20261204_OTS0142/fpoe-meidling-lehnt-bezirksbudget-ab-sparen-bei-schulen-geld-fuer-rot-gruene-ngos",
@@ -181,30 +177,37 @@
         "https://www.derstandard.at/story/3000000352765/sepp-mueller-ist-neuer-cdu-landeschef-in-sachsen-anhalt",
         "https://www.derstandard.at/story/3000000352901/cdu-schl228gt-zieschang-f252r-wahl-in-sachsen-anhalt-vor",
         "https://www.derstandard.at/story/3000000352856/cdu-landesvorstand-will-eigenen-kandidaten-in-sachsen-anhalt",
-        "https://www.kleinezeitung.at/artikel/41526818/afd-greift-nach-der-macht-nervositaet-in-sachsen-anhalt"
+        "https://www.kleinezeitung.at/artikel/41526818/afd-greift-nach-der-macht-nervositaet-in-sachsen-anhalt",
+        "https://orf.at/stories/3450390",
+        "https://www.kleinezeitung.at/artikel/41532530/votum-ueber-afd-politiker-als-sachsen-anhalts-regierungschef",
+        "https://www.ad-hoc-news.de/politik/sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang/70655724",
+        "https://apollo-news.net/grimm-benne-zieht-kandidatur-zurueck-spd-und-gruene-unterstuetzen-cdu-kandidatin-zieschang/",
+        "https://www.stuttgarter-zeitung.de/politik/sachsen-anhalt-das-sind-die-optionen-der-afd-bei-der-ministerpraesidentenwahl-79799823.html"
       ],
       "openQuestions": [
-        "Bestätigt die CDU offiziell Tamara Zieschang als ihre Kandidatin für die Ministerpräsidentenwahl, und stehen tatsächlich alle 15 CDU-Abgeordneten geschlossen hinter ihr?",
-        "Ziehen SPD-Kandidatin Petra Grimm-Benne und Linke-Kandidatin Eva von Angern ihre Kandidaturen zugunsten einer gemeinsamen, überparteilichen Kandidatur zurück, wie von verschiedenen Medien als Szenario beschrieben?",
-        "Wie stimmt das BSW am 8. Dezember tatsächlich ab, und kommt es zu dem seit September diskutierten Szenario einer Enthaltung im dritten Wahlgang?",
-        "Wer gewinnt die Ministerpräsidentenwahl am 8. Dezember, und wird überhaupt ein Ministerpräsident oder eine Ministerpräsidentin gewählt?",
-        "Gibt es – wie beim Landtagspräsidenten im Oktober, als AfD-Kandidat Tobias Rausch vier Stimmen mehr als angekündigt erhielt – erneut Hinweise auf einzelne CDU-Abweichler, die für Siegmund stimmen?",
-        "Hält die CDU-Fraktion an ihrem zuvor berichteten Plan fest, bei fehlendem eigenen Kandidaten den Plenarsaal während der Abstimmung zu verlassen?"
+        "Stimmen am 8. Dezember tatsächlich genügend Abgeordnete außerhalb von CDU, SPD, Grünen und Linke für Tamara Zieschang, um die rechnerische Lücke zur AfD zu schließen?",
+        "Wie stimmt das BSW ab – Enthaltung, Unterstützung Zieschangs oder eine andere Option?",
+        "Stehen tatsächlich alle 15 CDU-Landtagsabgeordneten geschlossen hinter Zieschang, wie von CDU-Landeschef Sepp Müller zur Bedingung gemacht?",
+        "Kommt es zu einem zweiten oder gar dritten Wahlgang, und stimmt der Landtag in diesem Fall für oder gegen seine eigene Auflösung?",
+        "Wird Ulrich Siegmund am Ende zum ersten AfD-Ministerpräsidenten der deutschen Geschichte gewählt, oder gelingt die Wahl Zieschangs beziehungsweise von Angerns?",
+        "Gibt es – wie beim Landtagspräsidenten im Oktober, als AfD-Kandidat Tobias Rausch vier Stimmen mehr als angekündigt erhielt – erneut Hinweise auf unerwartete Stimmen bei der geheimen Wahl?",
+        "Wie verlaufen die für den Wahltag angekündigten Demonstrationen in Magdeburg und andernorts?"
       ],
-      "sensitivity": "medium",
-      "doNotRedraftBefore": "2026-12-08T07:54:09.683Z",
-      "doNotUpdateBefore": "2026-12-07T13:54:09.683Z",
-      "pendingOutcome": "Ausgang der Ministerpräsidentenwahl am 8. Dezember 2026 sowie Bestätigung der CDU-Kandidatur (Zieschang oder andere Person) stehen noch aus.",
-      "pendingOutcomeUntil": "2026-12-07T08:09:18.900Z",
+      "sensitivity": "high",
+      "doNotRedraftBefore": "2026-12-08T21:47:46.610Z",
+      "doNotUpdateBefore": "2026-12-08T03:47:46.610Z",
+      "pendingOutcome": "Ergebnis der Ministerpräsidentenwahl am 8. Dezember 2026: ob Zieschang die nötigen zusätzlichen Stimmen erhält, wie das BSW abstimmt, ob ein zweiter oder dritter Wahlgang nötig wird und ob Ulrich Siegmund am Ende zum ersten AfD-Ministerpräsidenten der deutschen Geschichte gewählt wird.",
+      "pendingOutcomeUntil": "2026-12-09T21:47:46.610Z",
       "echoPublishers": {
-        "derstandard": "2026-12-06T22:45:24.255Z",
-        "kleinezeitung": "2026-12-06T22:45:24.952Z",
-        "diepresse": "2026-12-07T07:54:12.625Z",
-        "kurier": "2026-12-07T07:54:12.742Z"
+        "derstandard": "2026-12-07T21:47:48.799Z",
+        "kleinezeitung": "2026-12-07T21:47:50.381Z",
+        "diepresse": "2026-12-07T21:47:49.673Z",
+        "kurier": "2026-12-07T07:54:12.742Z",
+        "orf": "2026-12-07T21:47:48.548Z"
       },
       "resonanceLevel": 4,
       "resonanceSource": "triage",
-      "resonanceMeasuredAt": "2026-12-07T07:54:09.683Z"
+      "resonanceMeasuredAt": "2026-12-07T21:47:46.610Z"
     },
     "israel-eisenkot-regierungsbildung-dezember-2026": {
       "canonicalTitle": "Israel: Eisenkot meldet Herzog geglückte Regierungsbildung – Minderheitskabinett soll sich Montag der Knesset stellen",
@@ -233,8 +236,6 @@
       "sensitivity": "medium",
       "doNotRedraftBefore": "2026-12-07T22:45:17.782Z",
       "doNotUpdateBefore": "2026-12-07T04:45:17.782Z",
-      "pendingOutcome": "Ausgang der für Montag, 7. Dezember 2026, geplanten Vertrauensabstimmung in der Knesset und der Vereidigung der neuen Regierung unter Eisenkot.",
-      "pendingOutcomeUntil": "2026-12-07T08:28:19.041Z",
       "echoPublishers": {
         "derstandard": "2026-12-06T22:45:24.255Z",
         "kurier": "2026-12-06T22:45:22.789Z"
@@ -275,8 +276,6 @@
       "sensitivity": "high",
       "doNotRedraftBefore": "2026-12-06T17:06:33.847Z",
       "doNotUpdateBefore": "2026-12-05T23:06:33.847Z",
-      "pendingOutcome": "Offen, ob Nvidia den Quartalsbericht fristgerecht nachreicht, ob das vollständige Anhörungsprotokoll veröffentlicht wird, ob S&P die Bonitätsnote senkt und ob es zu einer Senats-Vorladung von Handelsminister Lutnick sowie zu einer Anklage im Megaspeed-Komplex kommt.",
-      "pendingOutcomeUntil": "2026-12-07T08:28:19.041Z",
       "echoPublishers": {
         "techcrunch": "2026-12-06T22:45:23.939Z"
       },
@@ -311,8 +310,6 @@
       "sensitivity": "high",
       "doNotRedraftBefore": "2026-12-06T08:28:19.041Z",
       "doNotUpdateBefore": "2026-12-05T14:28:19.041Z",
-      "pendingOutcome": "Offen sind der tatsächliche Gesundheitszustand des Mannes, eine offizielle Bestätigung seiner Identität, die Ergebnisse der parallelen Ermittlungen von Homeland Security Investigations und der Polizei San Antonios sowie mögliche dienst- oder strafrechtliche Konsequenzen für den schießenden Beamten.",
-      "pendingOutcomeUntil": "2026-12-07T08:28:19.041Z",
       "echoPublishers": {},
       "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
@@ -372,8 +369,6 @@
       "sensitivity": "medium",
       "doNotRedraftBefore": "2026-12-06T17:06:33.847Z",
       "doNotUpdateBefore": "2026-12-05T23:06:33.847Z",
-      "pendingOutcome": "Ergebnis der von Chinas Staatsrat beaufsichtigten Untersuchung zu Brandursache und möglichen Konsequenzen steht noch aus.",
-      "pendingOutcomeUntil": "2026-12-07T08:49:20.677Z",
       "echoPublishers": {},
       "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
@@ -405,8 +400,6 @@
       "sensitivity": "high",
       "doNotRedraftBefore": "2026-12-06T08:49:20.677Z",
       "doNotUpdateBefore": "2026-12-05T14:49:20.677Z",
-      "pendingOutcome": "Offen sind die offizielle Ursachenklärung durch die laufende US-Untersuchung, eine unabhängige Bestätigung des Rettungseinsatzes sowie eine etwaige US-Reaktion auf den Vorfall.",
-      "pendingOutcomeUntil": "2026-12-07T08:49:20.677Z",
       "echoPublishers": {
         "diepresse": "2026-12-07T07:54:12.625Z",
         "orf": "2026-12-06T22:45:20.334Z",
@@ -414,7 +407,7 @@
       },
       "resonanceLevel": 3,
       "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-07T07:54:09.683Z"
+      "resonanceMeasuredAt": "2026-12-07T21:47:46.610Z"
     },
     "digitales-konsulat-urkunden-online-dezember-2026": {
       "canonicalTitle": "Außenministerium startet „Digitales Konsulat“ für Auslandsösterreicher",
@@ -627,12 +620,11 @@
       "pendingOutcome": "Endergebnis des Gundersen-Bewerbs (10-km-Langlauf) vom Sonntag, 6. Dezember 2026, in Trondheim – insbesondere, ob die Rettenegger-Brüder ihre Führung nach dem Springen ins Ziel retten.",
       "pendingOutcomeUntil": "2026-12-08T13:17:57.912Z",
       "echoPublishers": {
-        "orf": "2026-12-06T13:18:02.041Z",
         "derstandard": "2026-12-06T22:45:24.595Z"
       },
-      "resonanceLevel": 5,
-      "resonanceSource": "triage",
-      "resonanceMeasuredAt": "2026-12-06T13:17:57.912Z"
+      "resonanceLevel": 1,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-07T21:47:46.610Z"
     },
     "raphael-haaser-erster-weltcupsieg-beaver-creek-dezember-2026": {
       "canonicalTitle": "Raphael Haaser gewinnt ersten Weltcupsieg im Super-G von Beaver Creek",
@@ -666,9 +658,7 @@
       "doNotUpdateBefore": "2026-12-06T19:17:57.912Z",
       "pendingOutcome": "Bestätigung der Angabe zu Haasers 111. Weltcup-Start/erstem ÖSV-Saisonsieg durch eine zweite Quelle oder eine offizielle FIS-Ergebnisliste steht aus; ebenso die Ergebnisse des Riesentorlaufs in Beaver Creek (Sonntag) und des Super-G in Gröden am 18. Dezember.",
       "pendingOutcomeUntil": "2026-12-08T13:17:57.912Z",
-      "echoPublishers": {
-        "apa": "2026-12-06T13:18:01.711Z"
-      },
+      "echoPublishers": {},
       "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
       "resonanceMeasuredAt": "2026-12-07T07:54:09.683Z"
@@ -784,14 +774,11 @@
       "doNotRedraftBefore": "2026-12-07T13:17:57.912Z",
       "doNotUpdateBefore": "2026-12-06T19:17:57.912Z",
       "echoPublishers": {
-        "apa": "2026-12-06T13:18:01.727Z",
-        "diepresse": "2026-12-06T13:18:02.240Z",
-        "kurier": "2026-12-06T13:18:01.965Z",
-        "kleinezeitung": "2026-12-06T13:18:02.921Z"
+        "kurier": "2026-12-07T21:47:49.351Z"
       },
-      "resonanceLevel": 4,
+      "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-07T07:54:09.683Z"
+      "resonanceMeasuredAt": "2026-12-07T21:47:46.610Z"
     },
     "spanien-feijoo-koalition-vox-dezember-2026": {
       "canonicalTitle": "Spaniens Wahlsieger Feijóo will feste Koalition mit Rechtsaußenpartei Vox",
@@ -829,7 +816,7 @@
       },
       "resonanceLevel": 5,
       "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-06T22:45:17.782Z"
+      "resonanceMeasuredAt": "2026-12-07T21:47:46.610Z"
     },
     "eiskletterer-absturz-kuehtai-stubaier-alpen-dezember-2026": {
       "canonicalTitle": "Zwei deutsche Eiskletterer stürzen im Kühtai ab und werden schwer verletzt",
@@ -854,12 +841,12 @@
       "doNotRedraftBefore": "2026-12-07T22:45:17.782Z",
       "doNotUpdateBefore": "2026-12-07T04:45:17.782Z",
       "echoPublishers": {
-        "orf": "2026-12-06T22:45:21.477Z",
+        "orf": "2026-12-07T21:47:48.406Z",
         "kurier": "2026-12-06T22:45:23.126Z"
       },
       "resonanceLevel": 2,
       "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-06T22:45:17.782Z"
+      "resonanceMeasuredAt": "2026-12-07T21:47:46.610Z"
     },
     "nordzypern-opposition-gewinnt-wahl-dezember-2026": {
       "canonicalTitle": "Opposition gewinnt Parlamentswahl in Nordzypern",
@@ -896,7 +883,73 @@
       },
       "resonanceLevel": 5,
       "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-07T07:54:09.683Z"
+      "resonanceMeasuredAt": "2026-12-07T21:47:46.610Z"
+    },
+    "reformpartnerschaft-bildungseinigung-dezember-2026": {
+      "canonicalTitle": "Reformpartnerschaft: Erste Einigung im Bildungsbereich zwischen Bund, Ländern und Gemeinden",
+      "slug": "reformpartnerschaft-bildungseinigung-dezember-2026",
+      "firstSeenAt": "2026-12-07T21:47:46.610Z",
+      "lastUpdatedAt": "2026-12-07T21:47:46.610Z",
+      "status": "published",
+      "articlePath": "src/content/articles/reformpartnerschaft-bildungseinigung-dezember-2026.mdx",
+      "researchPath": "data/ai-news/research/2026-12-07/reformpartnerschaft-bildungseinigung-dezember-2026.json",
+      "sourceUrls": [
+        "https://www.derstandard.at/story/3000000352982/gesundheit-bildung-energie-verwaltung-bund-laender-und-gemeinden-suchen-den-strang-an-dem-sie-ziehen-sollen",
+        "https://www.diepresse.com/41528318/pflicht-kindergarten-ganztagsschule-erste-einigung-bei-reformpartnerschaft-zwischen-bund-laendern-und-gemeinden",
+        "https://www.kleinezeitung.at/artikel/41532372/reformpartner-das-planen-bund-laender-und-gemeinden"
+      ],
+      "openQuestions": [
+        "Bestätigen die Bundesregierung oder das Bildungsministerium die von der „Presse“ berichteten Details der Bildungseinigung offiziell?",
+        "Mit welchem Zeitplan und welchen gesetzlichen Schritten sollen das zweite Pflicht-Kindergartenjahr und die Ganztagsschulfinanzierung umgesetzt werden?",
+        "Zu welchem Ergebnis kommen die am 7. Dezember noch offenen Verhandlungen zu Gesundheit, Verwaltung und Energie?",
+        "Wie reagieren Oppositionsparteien, Lehrer- und Elternvertretungen sowie die Gemeinden auf die Bildungseinigung?",
+        "Welche konkreten Zahlen (betroffene Schulen, Kinder, Pädagoginnen und Pädagogen, Gesamtkosten) stehen hinter der Einigung?"
+      ],
+      "sensitivity": "low",
+      "doNotRedraftBefore": "2026-12-08T21:47:46.610Z",
+      "doNotUpdateBefore": "2026-12-08T03:47:46.610Z",
+      "pendingOutcome": "Abschluss der Verhandlungen zu den übrigen drei Reformsäulen Gesundheit, Verwaltung und Energie sowie offizielle Bestätigung und Umsetzungsdetails der Bildungseinigung.",
+      "pendingOutcomeUntil": "2026-12-09T21:47:46.610Z",
+      "echoPublishers": {
+        "derstandard": "2026-12-07T21:47:48.799Z",
+        "diepresse": "2026-12-07T21:47:49.673Z",
+        "kleinezeitung": "2026-12-07T21:47:50.859Z"
+      },
+      "resonanceLevel": 3,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-07T21:47:46.610Z"
+    },
+    "handball-em-oesterreich-niederlande-sensation-dezember-2026": {
+      "canonicalTitle": "Handball-EM: Österreich schlägt Ex-Weltmeister Niederlande sensationell 29:28",
+      "slug": "handball-em-oesterreich-niederlande-sensation-dezember-2026",
+      "firstSeenAt": "2026-12-07T21:47:46.610Z",
+      "lastUpdatedAt": "2026-12-07T21:47:46.610Z",
+      "status": "published",
+      "articlePath": "src/content/articles/handball-em-oesterreich-niederlande-sensation-dezember-2026.mdx",
+      "researchPath": "data/ai-news/research/2026-12-07/handball-em-oesterreich-niederlande-sensation-dezember-2026.json",
+      "sourceUrls": [
+        "https://www.diepresse.com/41527385/sensation-oesterreich-besiegt-ex-weltmeister-niederlande-bei-handball-em",
+        "https://kurier.at/sport/handball-em-oesterreich-niederlande-vorrunde-ziel-hauptrunde/403211202",
+        "https://www.kleinezeitung.at/artikel/41527206/oesterreich-darf-nach-em-sensation-gegen-die-niederlande-weiter"
+      ],
+      "openQuestions": [
+        "Wie geht das entscheidende Gruppenspiel gegen Tschechien am Dienstag aus, und zieht Österreich in die Hauptrunde ein?",
+        "Wie lautet die von der EHF offiziell bestätigte Tordifferenz und Tabellenstand in Pool D nach Abschluss der Vorrunde?",
+        "Wie äußert sich der niederländische Verband bzw. Teamchefin Monique Tijsterman zur Niederlage?"
+      ],
+      "sensitivity": "low",
+      "doNotRedraftBefore": "2026-12-08T21:47:46.610Z",
+      "doNotUpdateBefore": "2026-12-08T03:47:46.610Z",
+      "pendingOutcome": "Ergebnis des abschließenden Gruppenspiels am Dienstag gegen Tschechien, das über den Einzug Österreichs in die Hauptrunde der Handball-EM entscheidet.",
+      "pendingOutcomeUntil": "2026-12-09T21:47:46.610Z",
+      "echoPublishers": {
+        "diepresse": "2026-12-07T07:54:12.625Z",
+        "kurier": "2026-12-06T22:45:22.784Z",
+        "kleinezeitung": "2026-12-06T22:45:24.658Z"
+      },
+      "resonanceLevel": 3,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-07T21:47:46.610Z"
     }
   }
 }
