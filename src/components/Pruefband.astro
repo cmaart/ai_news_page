@@ -19,7 +19,8 @@ const segments = [1, 2, 3, 4, 5];
 
 const strengthFill = STRENGTH_METER[data.primarySourceStrength];
 const riskFill = LEVEL_METER[data.framingRisk];
-const confidenceFill = LEVEL_METER[data.confidence];
+// E62: Konfidenz nur als dezenter Hinweis, wenn sie nicht "hoch" ist — bei "hoch" sagt sie nichts.
+const showConfidence = data.confidence !== 'high';
 ---
 
 <div class="pruefband">
@@ -45,28 +46,25 @@ const confidenceFill = LEVEL_METER[data.confidence];
       <p>{data.framingRiskNote}</p>
     </details>
   </div>
-  <div class="pruefband__tile" title="Wie sicher die Gesamtdarstellung nach vorliegender Quellenlage ist">
-    <span class="mono-label">Konfidenz</span>
-    <span class="pruefband__value">{CONFIDENCE_LABELS[data.confidence]}</span>
-    <div class="meter">
-      {segments.map((s) => <span class:list={{ filled: s <= confidenceFill }} />)}
-    </div>
-    <details class="pruefband__why">
-      <summary>Warum?</summary>
-      <p>{data.confidenceNote}</p>
-    </details>
-  </div>
   <div class="pruefband__tile">
     <span class="mono-label">Geprüfte Aussagen</span>
     <span class="pruefband__value">{stats.supported} / {stats.total}</span>
     <a class="pruefband__link" href="#claims">davon belegt · Details</a>
   </div>
 </div>
+{
+  showConfidence && (
+    <details class="pruefband__confidence">
+      <summary>Konfidenz {CONFIDENCE_LABELS[data.confidence].toLowerCase()} · Warum?</summary>
+      <p>{data.confidenceNote}</p>
+    </details>
+  )
+}
 
 <style>
   .pruefband {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     border-top: 2px solid var(--color-ink);
     border-bottom: 1px solid var(--color-border);
   }
@@ -107,6 +105,26 @@ const confidenceFill = LEVEL_METER[data.confidence];
 
   .pruefband__why p {
     margin: 4px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: var(--color-text-muted);
+  }
+
+  .pruefband__confidence {
+    padding-top: 8px;
+  }
+
+  .pruefband__confidence summary {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.02em;
+    color: var(--color-text-faint);
+    cursor: pointer;
+  }
+
+  .pruefband__confidence p {
+    margin: 4px 0 0;
+    max-width: 60ch;
     font-size: 13px;
     line-height: 1.45;
     color: var(--color-text-muted);

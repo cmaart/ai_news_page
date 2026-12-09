@@ -5,7 +5,7 @@ KI-gestützte News-Site mit offener Quellenlage. Jeder Artikel legt seine Vertra
 ## Language
 
 **Konfidenz** (`confidence`):
-Rein epistemisches Maß: wie sicher ist die Gesamtdarstellung nach vorliegender Quellenlage. Wird NICHT durch Themen-Sensibilität gedrosselt — Sensibilität lebt in `sensitivity` und steuert Tonalität/Triage, nicht diese Anzeige.
+Rein epistemisches Maß: wie sicher ist die Gesamtdarstellung nach vorliegender Quellenlage. Wird NICHT durch Themen-Sensibilität gedrosselt — Sensibilität lebt in `sensitivity` und steuert Tonalität/Triage, nicht diese Anzeige. Stufen (E62): hoch = Kernereignis bestätigt, Kernzahlen widerspruchsfrei · mittel = Kern bestätigt, zentrale Details widersprüchlich/einzelquellig · niedrig = Kern unbestätigt. Fehlende Originaldokumente (→ Primärquellenstärke) und offene Folgefragen (→ `openQuestions`) senken sie nicht.
 _Avoid_: Sicherheit, Verlässlichkeit, Vertrauenswürdigkeit
 
 **Bestätigtes Ereignis**:

@@ -397,6 +397,16 @@ lesertauglich, ohne Fachjargon):
   (eigene Aussendung, Dokument, Urteil), oder (b) eine APA-Agenturmeldung es trägt, oder
   (c) zwei voneinander unabhängige Quellen es berichten. Mehrere Portale, die erkennbar dieselbe
   Agenturmeldung wiedergeben, zählen als EINE Quelle. Themen-Sensibilität senkt confidence nicht.
+- confidence-Stufen (E62) — bewertet wird NUR, was der Artikel als Tatsache behauptet:
+  "high" = Kernereignis bestätigt (a/b/c) und die Kernzahlen widersprechen einander nicht. Das ist
+  der Normalfall für amtliche Beschlüsse, Urteile, Wahlergebnisse, Unternehmensmeldungen, die von
+  APA/mehreren Häusern berichtet werden. · "medium" = Kernereignis bestätigt, aber zentrale Details
+  (Zahlen, Ablauf, Beteiligte) widersprechen sich zwischen Quellen oder stammen nur aus einer
+  Quelle · "low" = Kernereignis selbst nicht bestätigt (Einzelquelle, anonym, Gerücht, Widerspruch).
+  Senken NICHT die confidence: fehlendes Protokoll/Gesetzestext/Originaldokument (das misst
+  primarySourceStrength), offene Fragen zu Folgen/Reaktionen/Hintergründen (das sind openQuestions),
+  einseitige Stimmen (framingRisk). Schreibst du in der confidenceNote, der Kern gilt als belegt,
+  und nennst keinen Widerspruch bei Kerndetails, ist die Stufe "high".
 - OTS ist KEINE APA-Agenturmeldung, sondern ungeprüfte Presseaussendung des Absenders:
   Institution verkündet eigenes Handeln ⇒ zählt wie (a); Behauptung über Dritte ⇒ nur eine
   Parteistimme — treibt framingRisk nach oben, nicht confidence.

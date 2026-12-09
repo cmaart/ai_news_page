@@ -38,7 +38,7 @@ const stats = claimStats(data.claims);
   <p class="card__description">{data.description}</p>
   <div class="card__metrics">
     {data.publishedAt && <span>{formatDate(data.publishedAt)}</span>}
-    <span>Konfidenz {CONFIDENCE_LABELS[data.confidence]}</span>
+    {data.confidence !== 'high' && <span>Konfidenz {CONFIDENCE_LABELS[data.confidence].toLowerCase()}</span>}
     <span>Primärquellen {STRENGTH_LABELS[data.primarySourceStrength]}</span>
     <span>Claims {stats.supported}/{stats.total}</span>
   </div>
