@@ -197,9 +197,10 @@ export async function downloadAndProcessImage(
   // rotate() wendet die EXIF-Orientierung an. Pressefotos (Whitelist): resize
   // ohne Crop (Bearbeitungsverbote). CC-/PD-Bilder (E60) dürfen bearbeitet werden,
   // Kennzeichnung „(Ausschnitt)" in der Caption:
-  //  - Hochformat/fast quadratisch (< 4:3): ganzes Bild zentriert auf 16:9 vor einem
-  //    unscharfen Hintergrund aus demselben Bild — ein 16:9-Band schnitt bei Porträts
-  //    Kinn oder Stirn ab (sharp-attention traf sogar die Krawatte).
+  //  - Hochformat/fast quadratisch (< 1,2:1): ganzes Bild zentriert auf 16:9 vor einer
+  //    ruhigen Fläche in der mittleren Farbe der Bildränder — ein 16:9-Band schnitt bei
+  //    Porträts Kinn oder Stirn ab (sharp-attention traf sogar die Krawatte); ein
+  //    unscharfer Hintergrund aus demselben Bild zeigte riesige Gesichts-/Haar-Schemen.
   //  - breiter: Zuschnitt auf 16:9, vertikal etwas über der Mitte.
   const rotated = await sharp(buffer).rotate().toBuffer({ resolveWithObject: true });
   let resized: ReturnType<typeof sharp>;
@@ -207,14 +208,12 @@ export async function downloadAndProcessImage(
     const { width: w, height: h } = rotated.info;
     const outW = Math.min(MAX_WIDTH, Math.max(w, Math.round((h * 16) / 9)));
     const outH = Math.round((outW * 9) / 16);
-    if (w / h < 4 / 3) {
-      const background = await sharp(rotated.data)
-        .resize({ width: outW, height: outH, fit: 'cover' })
-        .blur(40)
-        .modulate({ brightness: 0.8 })
-        .toBuffer();
+    if (w / h < MIN_ASPECT_RATIO) {
+      const background = await edgeColour(rotated.data, w, h);
       const foreground = await sharp(rotated.data).resize({ height: outH, withoutEnlargement: false }).toBuffer();
-      resized = sharp(background).composite([{ input: foreground, gravity: 'centre' }]);
+      resized = sharp({ create: { width: outW, height: outH, channels: 3, background } }).composite([
+        { input: foreground, gravity: 'centre' },
+      ]);
     } else if (h > (w * 9) / 16) {
       const ch = Math.round((w * 9) / 16);
       const top = Math.round(Math.max(0, Math.min(h - ch, h * 0.4 - ch / 2)));
@@ -246,4 +245,17 @@ export async function downloadAndProcessImage(
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, 'hero.webp'), webp);
   return `../../assets/articles/${slug}/hero.webp`;
+}
+
+/** Mittlere Farbe der äußeren Bildspalten (links + rechts) — Porträt-Hintergrund. */
+async function edgeColour(data: Buffer, w: number, h: number): Promise<{ r: number; g: number; b: number }> {
+  const strip = Math.max(1, Math.round(w * 0.04));
+  const means = await Promise.all(
+    [0, w - strip].map(async (left) => {
+      const { channels } = await sharp(data).extract({ left, top: 0, width: strip, height: h }).removeAlpha().stats();
+      return channels.map((c) => c.mean);
+    }),
+  );
+  const [r, g, b] = [0, 1, 2].map((i) => Math.round((means[0][i] + means[1][i]) / 2));
+  return { r, g, b };
 }

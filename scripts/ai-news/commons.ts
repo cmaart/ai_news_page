@@ -161,7 +161,7 @@ async function wikipediaLeadImage(lang: string, title: string): Promise<string |
 }
 
 /** imageinfo einer konkreten Datei auf Commons (lokale, unfreie Wikipedia-Dateien fehlen dort ⇒ []). */
-async function commonsFileInfo(fileName: string): Promise<CommonsPage[]> {
+export async function commonsFileInfo(fileName: string): Promise<CommonsPage[]> {
   const params = new URLSearchParams({ ...IMAGEINFO_PARAMS, titles: `File:${fileName}` });
   const data = (await apiGet(`${API_ENDPOINT}?${params}`)) as {
     query?: { pages?: (CommonsPage & { missing?: boolean })[] };
@@ -245,6 +245,9 @@ function buildCandidate(
   const author = resolveAuthor(stripTags(emv(meta, 'Artist')), license);
   if (!author) return null;
   if (AGENCY_MARKERS.test(author)) return null;
+  // „Urheber" = abgebildete Person ⇒ fast immer ein hochgeladenes Pressefoto mit
+  // erfundener Lizenz (z. B. CC0-„Selbstporträt" von einer Presseseite) — ablehnen.
+  if (entityLabel && normalizeName(author) === normalizeName(entityLabel)) return null;
 
   const licenseUrl = emv(meta, 'LicenseUrl');
   // Public Domain hat keine Lizenz-URL — dann belegt die Dateibeschreibungsseite
@@ -313,6 +316,10 @@ function stripTags(html: string | undefined): string {
     .replace(/&[a-z]+;/gi, ' ')
     .replace(/\s+/g, ' ')
     .trim();
+}
+
+function normalizeName(text: string): string {
+  return text.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 }
 
 function truncate(text: string, max: number): string {

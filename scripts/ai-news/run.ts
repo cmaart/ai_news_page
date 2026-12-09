@@ -635,7 +635,22 @@ async function main(): Promise<void> {
       // Schwelle mehr. Jeder Fehler ⇒ Artikel ohne Bild.
       let imageFrontmatter = existingFm?.image;
       let imagePath: string | undefined;
-      if (!imageFrontmatter) {
+      // Commons-Bilder (nicht kuratierte Pressefotos) folgen dem Fokus der Story: nennt
+      // der Update-Draft eine andere zentrale Entität als das bestehende Bild zeigt
+      // (z. B. Kandidatin → gewählter Ministerpräsident), wird neu gesucht. Findet die
+      // Suche nichts, bleibt das alte Bild.
+      const staleCommonsImage =
+        isUpdate &&
+        imageFrontmatter !== undefined &&
+        isCommonsImage(imageFrontmatter) &&
+        !!sanitized.imageHint?.entity &&
+        String(imageFrontmatter.alt ?? '').trim().toLowerCase() !== sanitized.imageHint.entity.trim().toLowerCase();
+      const previousImage = imageFrontmatter;
+      if (staleCommonsImage) {
+        console.log(`Bild-Fokus geändert für ${slug}: „${String(imageFrontmatter!.alt)}" → „${sanitized.imageHint!.entity}"`);
+        imageFrontmatter = undefined;
+      }
+      if (!imageFrontmatter && !staleCommonsImage) {
         const selection = selectWhitelistImage(sanitized);
         if (selection) {
           try {
@@ -677,6 +692,8 @@ async function main(): Promise<void> {
           }
         }
       }
+      // Neuwahl gescheitert ⇒ altes Bild behalten (Datei wurde nicht überschrieben).
+      if (!imageFrontmatter && staleCommonsImage) imageFrontmatter = previousImage;
 
       const articlePath = writeArticle({
         slug,
@@ -1056,6 +1073,16 @@ function sanitizeDraft(draft: DraftResult): DraftResult | null {
 }
 
 /** E60: imageHint weich absichern — Unbrauchbares wird null, nie Abbruch. */
+/** Bild stammt aus der Commons-Suche (E49/E60), nicht aus der kuratierten Whitelist. */
+function isCommonsImage(image: Record<string, unknown>): boolean {
+  const sourceUrl = (image.credit as { sourceUrl?: unknown } | undefined)?.sourceUrl;
+  try {
+    return new URL(String(sourceUrl)).hostname === 'commons.wikimedia.org';
+  } catch {
+    return false;
+  }
+}
+
 function sanitizeImageHint(hint: unknown): ImageHint | null {
   if (!hint || typeof hint !== 'object') return null;
   const h = hint as Record<string, unknown>;
