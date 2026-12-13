@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T00:13:23.545Z",
+  "updatedAt": "2026-12-13T13:26:02.292Z",
   "stories": {
     "causa-ruck-keine-ermittlungen-ludwig-dezember-2026": {
       "canonicalTitle": "Causa Ruck: Staatsanwaltschaft nimmt keine Ermittlungen gegen Bürgermeister Ludwig auf",
@@ -226,9 +226,7 @@
       "sensitivity": "high",
       "doNotRedraftBefore": "2026-12-12T10:09:20.262Z",
       "doNotUpdateBefore": "2026-12-11T16:09:20.262Z",
-      "echoPublishers": {
-        "golem": "2026-12-12T05:47:20.486Z"
-      },
+      "echoPublishers": {},
       "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
       "resonanceMeasuredAt": "2026-12-12T23:59:22.722Z"
@@ -273,9 +271,9 @@
       "sensitivity": "high",
       "doNotRedraftBefore": "2026-12-12T10:09:20.262Z",
       "doNotUpdateBefore": "2026-12-11T16:09:20.262Z",
-      "pendingOutcome": "Wie verläuft der von Netanjahu für Samstagabend, 12. Dezember 2026, in Tel Aviv angekündigte Protest, wie reagieren Eisenkot und seine Koalition darauf, und wie stabil erweist sich die neue, politisch heterogene Minderheitsregierung in den kommenden Wochen – etwa beim angekündigten Start der Untersuchungskommission zum 7. Oktober?",
-      "pendingOutcomeUntil": "2026-12-13T10:09:20.262Z",
-      "echoPublishers": {},
+      "echoPublishers": {
+        "diepresse": "2026-12-13T13:15:02.927Z"
+      },
       "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
       "resonanceMeasuredAt": "2026-12-12T23:59:22.722Z"
@@ -1216,11 +1214,12 @@
       "pendingOutcome": "Ob Meiß die Geschäftsführung niederlegt oder seine Unternehmensbeteiligung aufgibt, ob Ministerium, Staatskanzlei oder Meiß sich noch äußern und ob der Vorgang parlamentarische Folgen hat, ist offen.",
       "pendingOutcomeUntil": "2026-12-14T05:47:14.269Z",
       "echoPublishers": {
-        "golem": "2026-12-12T05:47:20.486Z"
+        "golem": "2026-12-13T13:15:05.652Z",
+        "derstandard": "2026-12-13T13:15:04.356Z"
       },
-      "resonanceLevel": 1,
-      "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-12T23:59:22.722Z"
+      "resonanceLevel": 3,
+      "resonanceSource": "triage",
+      "resonanceMeasuredAt": "2026-12-13T13:15:00.120Z"
     },
     "impfen-in-apotheken-nationalrat-beschluss-2027": {
       "canonicalTitle": "Nationalrat beschließt einstimmig Impfen in Apotheken ab 2027",
@@ -1250,9 +1249,7 @@
       "sensitivity": "medium",
       "doNotRedraftBefore": "2026-12-13T05:47:14.269Z",
       "doNotUpdateBefore": "2026-12-12T11:47:14.269Z",
-      "echoPublishers": {
-        "apa": "2026-12-12T05:47:17.613Z"
-      },
+      "echoPublishers": {},
       "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
       "resonanceMeasuredAt": "2026-12-12T23:59:22.722Z"
@@ -1322,7 +1319,7 @@
       },
       "resonanceLevel": 4,
       "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-12T23:59:22.722Z"
+      "resonanceMeasuredAt": "2026-12-13T13:15:00.120Z"
     },
     "ceuta-krise-marokko-verantwortung-polizeibericht-dezember-2026": {
       "canonicalTitle": "Ceuta-Krise: Spaniens Polizei macht erstmals Teile der marokkanischen Regierung mitverantwortlich – Geheimdienst widerspricht",
@@ -1385,7 +1382,132 @@
       },
       "resonanceLevel": 3,
       "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-12T23:59:22.722Z"
+      "resonanceMeasuredAt": "2026-12-13T13:15:00.120Z"
+    },
+    "busunglueck-hagenow-mecklenburg-vorpommern-dezember-2026": {
+      "canonicalTitle": "Zwei Tote und mehr als 20 Verletzte bei Busunglück in Mecklenburg-Vorpommern",
+      "slug": "busunglueck-hagenow-mecklenburg-vorpommern-dezember-2026",
+      "firstSeenAt": "2026-12-13T13:15:00.120Z",
+      "lastUpdatedAt": "2026-12-13T13:15:00.120Z",
+      "status": "published",
+      "articlePath": "src/content/articles/busunglueck-hagenow-mecklenburg-vorpommern-dezember-2026.mdx",
+      "researchPath": "data/ai-news/research/2026-12-13/busunglueck-hagenow-mecklenburg-vorpommern-dezember-2026.json",
+      "sourceUrls": [
+        "https://orf.at/stories/3450915",
+        "https://www.derstandard.at/story/3000000353938/ein-toter-und-mehrere-schwerverletzte-bei-busungl252ck-in-deutschland",
+        "https://kurier.at/chronik/welt/flixbus-unfall-hagenow-autobahn-toter-verletzte/403212804",
+        "https://www.kleinezeitung.at/artikel/41545894/schweres-busunglueck-auf-deutscher-autobahn"
+      ],
+      "openQuestions": [
+        "Welches Busunternehmen betrieb die Verbindung tatsächlich, und welche Route hatte der Bus konkret?",
+        "Was genau führte dazu, dass der Bus von der schneebedeckten Fahrbahn abkam – Geschwindigkeit, Fahrfehler oder ausschließlich die Witterung?",
+        "Wie geht es den teils schwer verletzten Insassinnen und Insassen aktuell gesundheitlich?",
+        "Gibt es eine offizielle Stellungnahme des Busunternehmens zu dem Unglück?",
+        "Werden Ermittlungsbehörden ein Verfahren zur Unfallursache einleiten, und mit welchem Ergebnis?"
+      ],
+      "sensitivity": "high",
+      "doNotRedraftBefore": "2026-12-14T13:15:00.120Z",
+      "doNotUpdateBefore": "2026-12-13T19:15:00.120Z",
+      "echoPublishers": {
+        "orf": "2026-12-13T13:15:02.127Z",
+        "derstandard": "2026-12-13T13:15:04.924Z",
+        "kurier": "2026-12-13T13:15:04.372Z",
+        "kleinezeitung": "2026-12-13T13:15:06.076Z"
+      },
+      "resonanceLevel": 4,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-13T13:15:00.120Z"
+    },
+    "bauer-familienleistungen-valorisierung-2029": {
+      "canonicalTitle": "Familienministerin Bauer will Familienleistungen ab 2029 wieder valorisieren",
+      "slug": "bauer-familienleistungen-valorisierung-2029",
+      "firstSeenAt": "2026-12-13T13:15:00.120Z",
+      "lastUpdatedAt": "2026-12-13T13:15:00.120Z",
+      "status": "published",
+      "articlePath": "src/content/articles/bauer-familienleistungen-valorisierung-2029.mdx",
+      "researchPath": "data/ai-news/research/2026-12-13/bauer-familienleistungen-valorisierung-2029.json",
+      "sourceUrls": [
+        "https://orf.at/stories/3450913",
+        "https://www.diepresse.com/41546092/bauer-will-familienleistungen-ab-2029-wieder-an-inflation-anpassen",
+        "https://www.kleinezeitung.at/artikel/41546082/bauer-will-familienleistungen-ab-2029-wieder-valorisieren"
+      ],
+      "openQuestions": [
+        "Welche konkreten Maßnahmen gegen Kinderarmut plant die Regierung, und wann wird ein Entwurf vorgelegt?",
+        "Welche Familienleistungen genau sollen ab 2029 valorisiert werden, und in welcher Höhe?",
+        "Treffen die von Die Presse genannten Zivildienst-Monatszahlen (neun bzw. elf Monate) zu, und werden sie von weiteren Quellen bestätigt?",
+        "Wie würde der Verfassungsgerichtshof über eine mögliche erneute Prüfung des Kopftuchverbots entscheiden?"
+      ],
+      "sensitivity": "medium",
+      "doNotRedraftBefore": "2026-12-14T13:15:00.120Z",
+      "doNotUpdateBefore": "2026-12-13T19:15:00.120Z",
+      "echoPublishers": {
+        "orf": "2026-12-13T13:15:02.127Z",
+        "diepresse": "2026-12-13T13:15:03.138Z",
+        "kleinezeitung": "2026-12-13T13:15:06.377Z"
+      },
+      "resonanceLevel": 3,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-13T13:15:00.120Z"
+    },
+    "berlin-schuesse-charlottenburg-dezember-2026": {
+      "canonicalTitle": "Schüsse in Berlin: Ein Toter und ein Schwerverletzter",
+      "slug": "berlin-schuesse-charlottenburg-dezember-2026",
+      "firstSeenAt": "2026-12-13T13:15:00.120Z",
+      "lastUpdatedAt": "2026-12-13T13:15:00.120Z",
+      "status": "published",
+      "articlePath": "src/content/articles/berlin-schuesse-charlottenburg-dezember-2026.mdx",
+      "researchPath": "data/ai-news/research/2026-12-13/berlin-schuesse-charlottenburg-dezember-2026.json",
+      "sourceUrls": [
+        "https://orf.at/stories/3450893",
+        "https://www.derstandard.at/story/3000000353936/sch252sse-in-berlin-ein-toter-und-ein-schwerverletzter",
+        "https://www.diepresse.com/41545847/ein-toter-und-ein-schwerverletzter-nach-schuessen-auf-offener-strasse-in-berlin",
+        "https://kurier.at/chronik/welt/berlin-kantstrasse-schuesse-toter-schiesserei-charlottenburg/403212803",
+        "https://www.kleinezeitung.at/artikel/41545868/mann-auf-offener-strasse-in-berlin-erschossen"
+      ],
+      "openQuestions": [
+        "Wer auf die beiden Männer geschossen hat, ist unklar.",
+        "Welches Motiv der Tat zugrunde liegt, ist nicht bekannt.",
+        "Ob der getötete Mann tatsächlich Mitte 20 war, stützt sich bislang nur auf eine Quelle.",
+        "Ob es bereits Festnahmen oder konkrete Ermittlungsansätze gibt, ist offen."
+      ],
+      "sensitivity": "high",
+      "doNotRedraftBefore": "2026-12-14T13:15:00.120Z",
+      "doNotUpdateBefore": "2026-12-13T19:15:00.120Z",
+      "pendingOutcome": "Ergebnisse der laufenden Ermittlungen der Mordkommission, insbesondere zur Identität des Täters und zum Motiv der Tat.",
+      "pendingOutcomeUntil": "2026-12-15T13:15:00.120Z",
+      "echoPublishers": {
+        "orf": "2026-12-13T13:15:02.127Z",
+        "derstandard": "2026-12-13T13:15:04.924Z",
+        "diepresse": "2026-12-13T13:15:02.927Z",
+        "kurier": "2026-12-13T13:15:04.372Z",
+        "kleinezeitung": "2026-12-13T13:15:06.076Z"
+      },
+      "resonanceLevel": 5,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-13T13:15:00.120Z"
+    },
+    "cluster-20261213-dccefecd": {
+      "canonicalTitle": "Verdacht auf Tötungsdelikt: Zwei tote Kinder in Deutschland gefunden",
+      "slug": "cluster-20261213-dccefecd",
+      "firstSeenAt": "2026-12-13T13:15:00.120Z",
+      "lastUpdatedAt": "2026-12-13T13:15:00.120Z",
+      "status": "noted",
+      "sourceUrls": [
+        "https://www.derstandard.at/story/3000000353948/verdacht-auf-t246tungsdelikt-zwei-tote-kinder-in-deutschland-gefunden",
+        "https://www.diepresse.com/41546187/zwei-tote-kinder-in-deutschland-gefunden-verdacht-auf-toetungsdelikt",
+        "https://kurier.at/chronik/welt/gemmingen-2-tote-kinder-wohnung-gefunden-heilbronn/403212813",
+        "https://kurier.at/chronik/welt/gemmingen-2-tote-kinder-wohnung-gefunden-heilbronn/403212813",
+        "https://www.kleinezeitung.at/artikel/41546182/zwei-tote-kinder-in-deutscher-wohnung-gefunden-verdacht-auf"
+      ],
+      "openQuestions": [
+        "Identität und genaue Rolle des/der Tatverdächtigen",
+        "Genaue Todesursache und vorläufiges Obduktionsergebnis",
+        "Zeitpunkt und Umstände der Entdeckung",
+        "Hintergrundinformation zum familiären oder sozialen Kontext",
+        "Konkrete nächste Schritte der Ermittlungen",
+        "Statements von Staatsanwaltschaft, Polizei oder Anwälten über Details hinaus"
+      ],
+      "sensitivity": "high"
     }
   }
 }
