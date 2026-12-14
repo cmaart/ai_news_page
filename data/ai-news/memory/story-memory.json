@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T13:26:02.292Z",
+  "updatedAt": "2026-12-14T06:37:43.282Z",
   "stories": {
     "causa-ruck-keine-ermittlungen-ludwig-dezember-2026": {
       "canonicalTitle": "Causa Ruck: Staatsanwaltschaft nimmt keine Ermittlungen gegen Bürgermeister Ludwig auf",
@@ -1211,8 +1211,6 @@
       "sensitivity": "high",
       "doNotRedraftBefore": "2026-12-13T05:47:14.269Z",
       "doNotUpdateBefore": "2026-12-12T11:47:14.269Z",
-      "pendingOutcome": "Ob Meiß die Geschäftsführung niederlegt oder seine Unternehmensbeteiligung aufgibt, ob Ministerium, Staatskanzlei oder Meiß sich noch äußern und ob der Vorgang parlamentarische Folgen hat, ist offen.",
-      "pendingOutcomeUntil": "2026-12-14T05:47:14.269Z",
       "echoPublishers": {
         "golem": "2026-12-13T13:15:05.652Z",
         "derstandard": "2026-12-13T13:15:04.356Z"
@@ -1311,15 +1309,10 @@
       "doNotUpdateBefore": "2026-12-13T05:59:22.722Z",
       "pendingOutcome": "Ob sich eine neue Regierungskoalition bildet oder es zu vorgezogenen Neuwahlen in Belgien kommt.",
       "pendingOutcomeUntil": "2026-12-14T23:59:22.722Z",
-      "echoPublishers": {
-        "orf": "2026-12-12T23:59:24.847Z",
-        "derstandard": "2026-12-12T23:59:26.021Z",
-        "diepresse": "2026-12-12T23:59:25.777Z",
-        "kleinezeitung": "2026-12-12T23:59:27.555Z"
-      },
-      "resonanceLevel": 4,
+      "echoPublishers": {},
+      "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-13T13:15:00.120Z"
+      "resonanceMeasuredAt": "2026-12-14T06:22:42.030Z"
     },
     "ceuta-krise-marokko-verantwortung-polizeibericht-dezember-2026": {
       "canonicalTitle": "Ceuta-Krise: Spaniens Polizei macht erstmals Teile der marokkanischen Regierung mitverantwortlich – Geheimdienst widerspricht",
@@ -1375,14 +1368,10 @@
       "doNotUpdateBefore": "2026-12-13T05:59:22.722Z",
       "pendingOutcome": "Ob sich Kongress und Regierung bis zum 19. März auf eine längerfristige Haushaltslösung einigen oder erneut ein Shutdown droht.",
       "pendingOutcomeUntil": "2026-12-14T23:59:22.722Z",
-      "echoPublishers": {
-        "orf": "2026-12-12T23:59:24.847Z",
-        "derstandard": "2026-12-12T23:59:26.021Z",
-        "kleinezeitung": "2026-12-12T23:59:27.555Z"
-      },
-      "resonanceLevel": 3,
+      "echoPublishers": {},
+      "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-13T13:15:00.120Z"
+      "resonanceMeasuredAt": "2026-12-14T06:22:42.030Z"
     },
     "busunglueck-hagenow-mecklenburg-vorpommern-dezember-2026": {
       "canonicalTitle": "Zwei Tote und mehr als 20 Verletzte bei Busunglück in Mecklenburg-Vorpommern",
@@ -1416,38 +1405,45 @@
       },
       "resonanceLevel": 4,
       "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-13T13:15:00.120Z"
+      "resonanceMeasuredAt": "2026-12-14T06:22:42.030Z"
     },
     "bauer-familienleistungen-valorisierung-2029": {
       "canonicalTitle": "Familienministerin Bauer will Familienleistungen ab 2029 wieder valorisieren",
       "slug": "bauer-familienleistungen-valorisierung-2029",
       "firstSeenAt": "2026-12-13T13:15:00.120Z",
-      "lastUpdatedAt": "2026-12-13T13:15:00.120Z",
+      "lastUpdatedAt": "2026-12-14T06:22:42.030Z",
       "status": "published",
       "articlePath": "src/content/articles/bauer-familienleistungen-valorisierung-2029.mdx",
-      "researchPath": "data/ai-news/research/2026-12-13/bauer-familienleistungen-valorisierung-2029.json",
+      "researchPath": "data/ai-news/research/2026-12-14/bauer-familienleistungen-valorisierung-2029-update-600.json",
       "sourceUrls": [
         "https://orf.at/stories/3450913",
         "https://www.diepresse.com/41546092/bauer-will-familienleistungen-ab-2029-wieder-an-inflation-anpassen",
-        "https://www.kleinezeitung.at/artikel/41546082/bauer-will-familienleistungen-ab-2029-wieder-valorisieren"
+        "https://www.kleinezeitung.at/artikel/41546082/bauer-will-familienleistungen-ab-2029-wieder-valorisieren",
+        "https://www.derstandard.at/story/3000000353967/bauer-will-familienleistungen-2029-wieder-an-inflation-anpassen",
+        "https://kurier.at/politik/inland/bauer-will-familienleistungen-2029-wieder-valorisieren/403212820"
       ],
       "openQuestions": [
         "Welche konkreten Maßnahmen gegen Kinderarmut plant die Regierung, und wann wird ein Entwurf vorgelegt?",
         "Welche Familienleistungen genau sollen ab 2029 valorisiert werden, und in welcher Höhe?",
-        "Treffen die von Die Presse genannten Zivildienst-Monatszahlen (neun bzw. elf Monate) zu, und werden sie von weiteren Quellen bestätigt?",
-        "Wie würde der Verfassungsgerichtshof über eine mögliche erneute Prüfung des Kopftuchverbots entscheiden?"
+        "Wie würde der Verfassungsgerichtshof über eine mögliche erneute Prüfung des Kopftuchverbots entscheiden?",
+        "Ändern sich nach der von Bauer angekündigten Evaluierung der Teiltauglichkeit die Tauglichkeitskriterien für den Wehrdienst, und wenn ja, wie?",
+        "Stimmt der von Kurier genannte exakte Schwellenwert von 13.875 Wehrpflichtigen, und wird er auch von anderen Quellen oder einer offiziellen Verlautbarung bestätigt?"
       ],
       "sensitivity": "medium",
-      "doNotRedraftBefore": "2026-12-14T13:15:00.120Z",
-      "doNotUpdateBefore": "2026-12-13T19:15:00.120Z",
+      "doNotRedraftBefore": "2026-12-15T06:22:42.030Z",
+      "doNotUpdateBefore": "2026-12-14T12:22:42.030Z",
+      "pendingOutcome": "Offen bleiben die Entscheidung des Verfassungsgerichtshofs über das Kopftuchverbot für unter 14-Jährige, die Vorlage eines Regierungsentwurfs gegen Kinderarmut sowie eine unabhängige Bestätigung des genauen Zivildienst-Schwellenwerts.",
+      "pendingOutcomeUntil": "2026-12-16T06:22:42.030Z",
       "echoPublishers": {
         "orf": "2026-12-13T13:15:02.127Z",
         "diepresse": "2026-12-13T13:15:03.138Z",
-        "kleinezeitung": "2026-12-13T13:15:06.377Z"
+        "kleinezeitung": "2026-12-13T13:15:06.377Z",
+        "derstandard": "2026-12-14T06:22:48.180Z",
+        "kurier": "2026-12-14T06:22:45.676Z"
       },
-      "resonanceLevel": 3,
-      "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-13T13:15:00.120Z"
+      "resonanceLevel": 4,
+      "resonanceSource": "triage",
+      "resonanceMeasuredAt": "2026-12-14T06:22:42.030Z"
     },
     "berlin-schuesse-charlottenburg-dezember-2026": {
       "canonicalTitle": "Schüsse in Berlin: Ein Toter und ein Schwerverletzter",
@@ -1484,7 +1480,7 @@
       },
       "resonanceLevel": 5,
       "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-13T13:15:00.120Z"
+      "resonanceMeasuredAt": "2026-12-14T06:22:42.030Z"
     },
     "cluster-20261213-dccefecd": {
       "canonicalTitle": "Verdacht auf Tötungsdelikt: Zwei tote Kinder in Deutschland gefunden",
@@ -1508,6 +1504,75 @@
         "Statements von Staatsanwaltschaft, Polizei oder Anwälten über Details hinaus"
       ],
       "sensitivity": "high"
+    },
+    "ecuador-notstand-el-nino-dezember-2026": {
+      "canonicalTitle": "Ecuador ruft wegen El Niño dreimonatigen nationalen Notstand aus",
+      "slug": "ecuador-notstand-el-nino-dezember-2026",
+      "firstSeenAt": "2026-12-14T06:22:42.030Z",
+      "lastUpdatedAt": "2026-12-14T06:22:42.030Z",
+      "status": "published",
+      "articlePath": "src/content/articles/ecuador-notstand-el-nino-dezember-2026.mdx",
+      "researchPath": "data/ai-news/research/2026-12-14/ecuador-notstand-el-nino-dezember-2026.json",
+      "sourceUrls": [
+        "https://orf.at/stories/3450957",
+        "https://www.derstandard.at/story/3000000353995/ecuador-ruft-dreimonatigen-nationalen-notstand-wegen-el-ni241o-aus",
+        "https://www.diepresse.com/41546768/ecuador-ruft-dreimonatigen-nationalen-notstand-wegen-el-nino-aus",
+        "https://kurier.at/chronik/welt/ecuador-notstand-el-nino/403212860",
+        "https://www.kleinezeitung.at/artikel/41546765/ecuador-ruft-nationalen-notstand-wegen-el-nino-aus"
+      ],
+      "openQuestions": [
+        "Wie hoch ist die tatsächliche Zahl der Todesopfer – Berichte schwanken zwischen einer konkreten Zahl von 63 und der vagen Angabe 'zahlreiche'?",
+        "Welche konkreten Maßnahmen (Evakuierungen, Rettungseinsätze, Mittelfreigaben) sieht der ausgerufene Notstand im Detail vor?",
+        "Wie hoch sind die wirtschaftlichen Schäden durch Starkregen, Erdrutsche und Überschwemmungen?",
+        "Gibt es internationale Hilfsangebote oder bilaterale Unterstützung für Ecuador?"
+      ],
+      "sensitivity": "high",
+      "doNotRedraftBefore": "2026-12-15T06:22:42.030Z",
+      "doNotUpdateBefore": "2026-12-14T12:22:42.030Z",
+      "echoPublishers": {
+        "orf": "2026-12-14T06:22:44.311Z",
+        "derstandard": "2026-12-14T06:22:46.643Z",
+        "diepresse": "2026-12-14T06:22:46.112Z",
+        "kurier": "2026-12-14T06:22:45.683Z",
+        "kleinezeitung": "2026-12-14T06:22:47.568Z"
+      },
+      "resonanceLevel": 5,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-14T06:22:42.030Z"
+    },
+    "bundesstaatsanwaltschaft-verhandlungen-gescheitert-dezember-2026": {
+      "canonicalTitle": "Verhandlungen über Bundesstaatsanwaltschaft sind gescheitert",
+      "slug": "bundesstaatsanwaltschaft-verhandlungen-gescheitert-dezember-2026",
+      "firstSeenAt": "2026-12-14T06:22:42.030Z",
+      "lastUpdatedAt": "2026-12-14T06:22:42.030Z",
+      "status": "published",
+      "articlePath": "src/content/articles/bundesstaatsanwaltschaft-verhandlungen-gescheitert-dezember-2026.mdx",
+      "researchPath": "data/ai-news/research/2026-12-14/bundesstaatsanwaltschaft-verhandlungen-gescheitert-dezember-2026.json",
+      "sourceUrls": [
+        "https://orf.at/stories/3450948",
+        "https://orf.at/stories/3450946",
+        "https://www.derstandard.at/story/3000000353985/-bundesstaatsanwaltschaft-verhandlungen-f252r-214vp-gescheitert",
+        "https://www.diepresse.com/41546771/bundesstaatsanwaltschaft-verhandlungen-gescheitert-oevp-macht-gruene-verantwortlich",
+        "https://kurier.at/politik/inland/bundesstaatsanwaltschaft-verhandlungen-gescheitert-oevp-neos-spoe/403212856"
+      ],
+      "openQuestions": [
+        "Wie reagieren die Grünen offiziell auf die Darstellung der ÖVP, die Verhandlungen seien endgültig gescheitert?",
+        "Gibt es nach dem Scheitern einen neuen Anlauf oder einen Alternativvorschlag zur Reform der Weisungsspitze in der Justiz?",
+        "Wie bewerten Rechtsexpertinnen und -experten sowie die EU-Ebene, von der seit Jahren Empfehlungen zur Einrichtung einer weisungsfreien Behörde vorliegen, das Aus des Projekts?",
+        "Welche konkreten Konsequenzen hat das Scheitern für die laufende Praxis der Weisungskette zwischen Justizministerium und Staatsanwaltschaften?"
+      ],
+      "sensitivity": "low",
+      "doNotRedraftBefore": "2026-12-15T06:22:42.030Z",
+      "doNotUpdateBefore": "2026-12-14T12:22:42.030Z",
+      "echoPublishers": {
+        "orf": "2026-12-14T06:22:44.311Z",
+        "derstandard": "2026-12-14T06:22:48.180Z",
+        "diepresse": "2026-12-14T06:22:46.112Z",
+        "kurier": "2026-12-14T06:22:45.676Z"
+      },
+      "resonanceLevel": 4,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-14T06:22:42.030Z"
     }
   }
 }
