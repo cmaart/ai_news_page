@@ -1,0 +1,241 @@
+{
+  "cluster": {
+    "id": "cluster-20261216-f5802b63",
+    "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+    "items": [
+      {
+        "itemId": "be1346627e0120d277b77bc270928fe14dd9c53778cc5cc692e720e05c3e7159",
+        "sourceId": "arstechnica",
+        "sourceType": "media",
+        "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+        "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips",
+        "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+        "publishedAt": "2026-12-16T15:14:56.000Z",
+        "isNew": true
+      },
+      {
+        "itemId": "768375c40d946841040fd17b75e3edf3a95e2f0d3e1eaebdfbe75bae593d4126",
+        "sourceId": "kleinezeitung_politik",
+        "sourceType": "media",
+        "title": "G-20-Gipfel: Die nächste Bühne für einen Deal zwischen Donald Trump und Xi Jinping",
+        "url": "https://www.kleinezeitung.at/artikel/41546196/g-20-gipfel-die-naechste-buehne-fuer-einen-deal-zwischen-donald-trump",
+        "isNew": false
+      },
+      {
+        "itemId": "9a70b9d0a78a7a24d1ff080359b332bc88a677a75654a56c9f7457c035279085",
+        "sourceId": "derstandard_newsroom",
+        "sourceType": "media",
+        "title": "Trump bietet Putin beim G20-Gipfel die Bühne – Europäer halten dagegen",
+        "url": "https://www.derstandard.at/story/3000000354198/trump-bietet-putin-beim-g20-gipfel-die-buehne-europaeer-halten-dagegen",
+        "isNew": false
+      },
+      {
+        "itemId": "6e26af67257e2c2374de5ee6ec75fe23bc9fd5d228daa5547b299edf24b689d4",
+        "sourceId": "derstandard_international",
+        "sourceType": "media",
+        "title": "Trump bietet Putin beim G20-Gipfel die Bühne – Europäer halten dagegen",
+        "url": "https://www.derstandard.at/story/3000000354198/trump-bietet-putin-beim-g20-gipfel-die-buehne-europaeer-halten-dagegen",
+        "isNew": false
+      }
+    ]
+  },
+  "clusterScore": 0.95,
+  "triage": {
+    "action": "draft_article",
+    "reason": "G20-Gipfel Miami (16.12.2026): Trump und Xi einigten sich auf Chip-Kooperation (laut chinesische Staatsmedien Xinhua); Trump bot Semiconductoren-Exporte an — neue konkrete Zusage mit eigenständiger Schlagzeile zu eigenständigem Ereignis (neuer Gipfel, neuer Kontext). Österreichische Mediendeckung vorhanden (Kleine Zeitung 13.12., Der Standard, Ars Technica 16.12.). Problematische Punkte: US-Readout noch ausstehend, nur chinesische Originalquelle vorhanden. Chip-»Kooperation« bleibt vage ohne konkrete Zahlen/Produkte. Trump kritisiert taiwanesischen Präsidenten Lai auf Peking-Linie (sensibel).",
+    "sensitivity": "high",
+    "newsworthiness": 3,
+    "resonance": null,
+    "relatedSlug": null,
+    "possibleClaims": [
+      "Trump und Xi einigten sich beim G20-Gipfel in Miami auf Chip-Kooperation",
+      "Trump bot an, mehr Semiconductoren nach China zu exportieren",
+      "Das Treffen war das vierte zwischen Trump und Xi im Jahr 2026",
+      "Trump bestätigte, dass die USA Taiwans politischen Status quo bewahren",
+      "Trump kritisierte Taiwans Präsident Lai Ching-te",
+      "Nvidia-CEO Jensen Huang wurde von US-Kongress zu Chip-Exporten nach China befragt",
+      "Der Handels-Waffenstillstand zwischen USA und China könnte bis Januar 2027 verlängert werden"
+    ],
+    "missingSources": [
+      "US-Readout des Treffens (noch nicht veröffentlicht)",
+      "Spezifische Details zur Chip-Kooperation (Volumen, Produktkategorien, Laufzeit, Gültigkeitsbereich)",
+      "Offizielle Bestätigung Trumps Taiwan-Kritik durch Weißes Haus",
+      "Details zu geplanter Verlängerung des Handelswaffenstillstands",
+      "Österreichische oder EU-Reaktion auf Chip-Kooperation"
+    ]
+  },
+  "draft": {
+    "slugSuggestion": "trump-xi-g20-miami-chip-kooperation-dezember-2026",
+    "title": "China meldet Trump-Xi-Einigung auf Chip-Kooperation beim G20-Gipfel in Miami",
+    "description": "Laut chinesischen Staatsmedien haben sich US-Präsident Donald Trump und Chinas Staatschef Xi Jinping beim G20-Treffen in Miami auf eine Zusammenarbeit im Halbleiterbereich verständigt und Trump weitere Chip-Exporte nach China angeboten – ein US-Protokoll des Gesprächs liegt bislang nicht vor.",
+    "topic": "politik",
+    "country": "int",
+    "confidence": "medium",
+    "confidenceNote": "Dass sich Trump und Xi beim G20-Gipfel in Miami trafen, ist durch mehrere voneinander unabhängige Medien bestätigt; die konkrete Aussage, man habe sich auf Chip-Kooperation geeinigt, stützt sich aber bislang allein auf die Darstellung der chinesischen Staatsagentur Xinhua, da ein amerikanisches Protokoll des Treffens noch fehlt.",
+    "primarySourceStrength": "none",
+    "sourceStrengthNote": "Weder die Original-Mitteilung von Xinhua noch ein offizielles US-Dokument (Weißes Haus, Außenministerium) wurden für diesen Artikel eingesehen – die Darstellung stützt sich ausschließlich auf Medienberichte, die ihrerseits die chinesische Version wiedergeben.",
+    "framingRiskNote": "Zur zentralen Chip-Aussage liegt bislang nur die chinesische Sichtweise vor; eine eigenständige amerikanische Darstellung oder Gegenstimme aus Washington fehlt noch vollständig.",
+    "framingRisk": "high",
+    "sensitivity": "high",
+    "summary": [
+      {
+        "text": "Donald Trump und Xi Jinping trafen sich am Rande des G20-Gipfels in Miami zu einem Abendessen – ihr viertes persönliches Treffen im Jahr 2026.",
+        "kind": "fact"
+      },
+      {
+        "text": "Laut der chinesischen Staatsagentur Xinhua einigten sich beide Seiten darauf, bei Halbleitern zu kooperieren; Trump soll demnach angeboten haben, mehr Chips nach China zu exportieren.",
+        "kind": "fact"
+      },
+      {
+        "text": "Ein US-Protokoll des Treffens war zum Zeitpunkt der Berichterstattung noch nicht veröffentlicht, die Chip-Zusage lässt sich daher nicht unabhängig bestätigen.",
+        "kind": "open"
+      },
+      {
+        "text": "Die Ankündigung fällt in eine Phase verschärfter Kontrolle: Nvidia-Chef Jensen Huang wurde im Dezember mehrfach vom US-Kongress zu mutmaßlichen Chip-Umgehungen über die Firma Megaspeed befragt.",
+        "kind": "fact"
+      },
+      {
+        "text": "Laut Xinhua ging es beim Treffen auch um Taiwan und Japan – Details zu möglichen weiteren Vereinbarungen, etwa zum Handelswaffenstillstand, blieben offen.",
+        "kind": "open"
+      }
+    ],
+    "openQuestions": [
+      "Wie lautet das offizielle US-Protokoll (Readout) des Trump-Xi-Treffens, und bestätigt es die von Xinhua gemeldete Chip-Kooperation?",
+      "Welchen konkreten Umfang, welche Produktkategorien und welche Laufzeit hätte eine mögliche Lockerung der Chip-Exporte nach China?",
+      "Hat Trump die laut Xinhua wiedergegebene Formulierung zu Taiwans Präsident Lai Ching-te tatsächlich so getroffen, und wie reagiert das Weiße Haus darauf?",
+      "Wird der US-China-Handelswaffenstillstand, der am 10. Jänner 2027 ausläuft, wie von Trump bereits vor dem Gipfel angekündigt, tatsächlich verlängert – und wenn ja, um wie lange?",
+      "Wie reagieren der US-Kongress und die Chipindustrie auf eine mögliche Lockerung der Exportbeschränkungen angesichts der laufenden Megaspeed-Ermittlungen?",
+      "Was genau wurde zwischen Trump und Xi zu Japan besprochen?"
+    ],
+    "sources": [
+      {
+        "id": "src1",
+        "name": "Ars Technica: \"China says Donald Trump and Xi Jinping agreed to 'cooperate' on chips\"",
+        "type": "media",
+        "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips"
+      },
+      {
+        "id": "src2",
+        "name": "Kleine Zeitung: \"G-20-Gipfel: Die nächste Bühne für einen Deal zwischen Donald Trump und Xi Jinping\"",
+        "type": "media",
+        "url": "https://www.kleinezeitung.at/artikel/41546196/g-20-gipfel-die-naechste-buehne-fuer-einen-deal-zwischen-donald-trump"
+      },
+      {
+        "id": "src3",
+        "name": "Der Standard: \"Trump bietet Putin beim G20-Gipfel die Bühne – Europäer halten dagegen\"",
+        "type": "media",
+        "url": "https://www.derstandard.at/story/3000000354198/trump-bietet-putin-beim-g20-gipfel-die-buehne-europaeer-halten-dagegen"
+      },
+      {
+        "id": "src4",
+        "name": "South China Morning Post: \"Xi Jinping lands in Miami for G20, fourth Trump meeting takes centre stage\"",
+        "type": "media",
+        "url": "https://scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage"
+      },
+      {
+        "id": "src5",
+        "name": "Al Jazeera: \"Trump says US will extend trade truce with China\"",
+        "type": "media",
+        "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
+      },
+      {
+        "id": "src6",
+        "name": "Roll Call: \"Lawmakers want more from Huang after daylong interview\"",
+        "type": "media",
+        "url": "https://rollcall.com/2026/12/01/lawmakers-want-more-from-huang-after-daylong-interview"
+      },
+      {
+        "id": "src7",
+        "name": "TechSpot: \"Jensen Huang denies sharing Nvidia secrets, Megaspeed founder...\"",
+        "type": "media",
+        "url": "https://techspot.com/news/114781-jensen-huang-denies-sharing-nvidia-secrets-megaspeed-founder.html"
+      }
+    ],
+    "claims": [
+      {
+        "id": "claim1",
+        "text": "Trump und Xi trafen sich beim G20-Gipfel in Miami zu einem Abendessen – es war ihr viertes persönliches Treffen im Jahr 2026.",
+        "status": "supported",
+        "note": "Von mehreren voneinander unabhängigen Medien übereinstimmend berichtet.",
+        "sourceIds": [
+          "src1",
+          "src4"
+        ]
+      },
+      {
+        "id": "claim2",
+        "text": "Laut chinesischen Staatsmedien (Xinhua) einigten sich Trump und Xi beim Treffen darauf, bei Halbleitern zu kooperieren; Trump soll angeboten haben, mehr Chips nach China zu exportieren.",
+        "status": "partial",
+        "note": "Bislang nur über die chinesische Staatsagentur Xinhua bekannt, wiedergegeben von einer Medienquelle; ein US-Protokoll fehlt noch, daher nicht unabhängig bestätigt.",
+        "sourceIds": [
+          "src1"
+        ]
+      },
+      {
+        "id": "claim3",
+        "text": "Laut Xinhua bekräftigte Trump beim Treffen, die US-Taiwanpolitik habe sich nicht geändert, sagte aber zugleich, Washington unterstütze nicht die Haltung des taiwanischen Präsidenten Lai Ching-te.",
+        "status": "unclear",
+        "note": "Einzelquellen-Angabe aus chinesischer Staatsmedien-Darstellung, keine Bestätigung durch das Weiße Haus oder Taipeh vorliegend; sensibles außenpolitisches Thema, daher besonders zurückhaltend eingestuft.",
+        "sourceIds": [
+          "src1"
+        ]
+      },
+      {
+        "id": "claim4",
+        "text": "Nvidia-Chef Jensen Huang wurde im Dezember 2026 mehrfach vom US-Kongress zu seiner Verbindung zur Firma Megaspeed und zur früheren Megaspeed-Managerin Alice Huang befragt, der laut Berichten eine mögliche Nähe zu chinesischen Geheimdiensten nachgesagt wird.",
+        "status": "supported",
+        "note": "Von mehreren unabhängigen Medien übereinstimmend berichtet; der Spionage-Verdacht gegen Alice Huang ist eine bislang unbewiesene Behauptung einzelner Zeugenaussagen, keine gerichtlich festgestellte Tatsache.",
+        "sourceIds": [
+          "src1",
+          "src6",
+          "src7"
+        ]
+      },
+      {
+        "id": "claim5",
+        "text": "Der Handelswaffenstillstand zwischen den USA und China läuft am 10. Jänner 2027 aus; Trump hatte bereits vor dem Gipfel eine Verlängerung angekündigt, laut Xinhua-Bericht zum Abendessen wurde das Thema dort aber nicht erwähnt.",
+        "status": "supported",
+        "note": "Ablaufdatum und Trumps vorab angekündigte Verlängerungsabsicht sind durch mehrere unabhängige Medien bestätigt; ob und wie das Thema beim Dinner konkret behandelt wurde, bleibt offen.",
+        "sourceIds": [
+          "src1",
+          "src5"
+        ]
+      }
+    ],
+    "body": [
+      {
+        "heading": "Was passiert ist",
+        "markdown": "Am Rande des G20-Gipfels im Großraum Miami trafen Donald Trump und Xi Jinping am Dienstag zu einem Abendessen zusammen – nach übereinstimmenden Medienberichten bereits das vierte persönliche Treffen der beiden Staatschefs im Jahr 2026 und der vorläufige Höhepunkt einer Phase intensiver persönlicher Diplomatie zwischen Washington und Peking. Laut der chinesischen Staatsagentur Xinhua bot Trump bei dem Gespräch an, mehr Halbleiter nach China zu exportieren; beide Seiten hätten vereinbart, bei Chips „zum gegenseitigen Vorteil und für Win-win-Ergebnisse“ zusammenzuarbeiten. Ein eigenes amerikanisches Protokoll des Treffens war zum Zeitpunkt der Berichterstattung noch nicht veröffentlicht worden."
+      },
+      {
+        "heading": "Was die Quellen zeigen",
+        "markdown": "Die Chip-Ankündigung stammt bislang ausschließlich aus der chinesischen Darstellung des Treffens. Weder ein Weißes-Haus-Statement noch eine andere unabhängige Bestätigung der USA liegt bislang vor. Die vorliegende Medienrecherche – unter anderem von Ars Technica sowie österreichischen Titeln wie Kleine Zeitung und Der Standard – bestätigt zwar Ort, Zeitpunkt und Rahmen des Treffens sowie den allgemeinen politischen Kontext (Handelsstreit, Taiwan-Spannungen, bevorstehender Ablauf des Zollwaffenstillstands), nicht aber den konkreten Inhalt der Chip-Zusage selbst. Diese Lücke ist eine Frage der Quellenlage, nicht notwendigerweise ein Hinweis darauf, dass die Einigung nicht stattgefunden hat."
+      },
+      {
+        "heading": "Hintergrund: die Nvidia-Kontroverse",
+        "markdown": "Die Ankündigung fällt in eine Zeit verschärfter politischer Kontrolle über Chip-Exporte. Im Dezember wurde Nvidia-Chef Jensen Huang mehrfach vom US-Kongress befragt, unter anderem zu seiner Rolle im Zusammenhang mit der in Singapur ansässigen Firma Megaspeed, der vorgeworfen wird, fortschrittliche Nvidia-Chips entgegen US-Exportkontrollen an Kunden in China vermittelt zu haben. Dabei ging es auch um Alice Huang, eine frühere Megaspeed-Managerin, der in Zeugenaussagen eine mögliche Nähe zu chinesischen Geheimdiensten nachgesagt wird – ein bislang unbewiesener Verdacht, der weder gerichtlich noch von den Behörden offiziell bestätigt ist. Nvidia und Megaspeed weisen Verstöße gegen Exportkontrollen zurück."
+      },
+      {
+        "heading": "Taiwan und weitere Themen",
+        "markdown": "Neben den Chips sollen laut Xinhua auch Taiwan und Japan Thema des Gesprächs gewesen sein. Trump habe demnach bekräftigt, dass sich die grundsätzliche US-Haltung zu Taiwan nicht geändert habe, zugleich aber signalisiert, dass Washington die Position des taiwanischen Präsidenten Lai Ching-te nicht teile – China bezeichnet Lai wiederholt als „Separatisten“. Auch diese Darstellung stammt bislang nur aus chinesischer Quelle und wurde von US-Seite nicht offiziell bestätigt oder kommentiert. Zum auslaufenden Handelswaffenstillstand, den Trump bereits vor dem Gipfel verlängern wollte, enthielt der chinesische Bericht zum Abendessen keine Angaben."
+      },
+      {
+        "heading": "Was unklar bleibt",
+        "markdown": "Offen bleibt vor allem, ob und wie Washington die von China gemeldete Chip-Einigung bestätigt, welchen konkreten Umfang eine mögliche Export-Lockerung hätte und ob die laut Xinhua wiedergegebenen Trump-Äußerungen zu Taiwan tatsächlich so gefallen sind. Auch zum Verlauf der Handelswaffenstillstand-Verhandlungen und zu möglichen Reaktionen aus dem US-Kongress, der die Chip-Exportkontrollen zuletzt verschärfen wollte, liegen noch keine belastbaren Informationen vor."
+      },
+      {
+        "heading": "Einordnung",
+        "markdown": "Das Treffen reiht sich in eine bereits mehrmonatige Serie von Gipfeltreffen zwischen Trump und Xi ein – etwa den Staatsbesuch Xis im Weißen Haus im September 2026, bei dem laut eigener Berichterstattung unter anderem ein Kommunikationskanal zu KI-Zwischenfällen und eine zweimonatige Zoll-Waffenruhe vereinbart worden waren. Die nun gemeldete Chip-Ankündigung würde, sollte sie sich bestätigen, einen weiteren Schritt in Richtung wirtschaftlicher Annäherung markieren – just zu einem Zeitpunkt, an dem der US-Kongress wegen des Megaspeed-Falls eher auf schärfere statt lockerere Exportregeln drängt."
+      }
+    ],
+    "bodyKompakt": "Donald Trump und Xi Jinping haben sich am Rande des G20-Gipfels im Großraum Miami zu einem Abendessen getroffen – bereits ihr viertes persönliches Treffen im Jahr 2026. Laut der chinesischen Staatsagentur Xinhua bot Trump dabei an, mehr Halbleiter nach China zu exportieren; beide Seiten hätten vereinbart, im Chip-Bereich zu kooperieren. Ein eigenes US-Protokoll des Treffens liegt bislang nicht vor, weshalb sich die Chip-Zusage derzeit nicht unabhängig bestätigen lässt.\n\nDie Ankündigung fällt in eine Phase verschärfter Kontrolle: Im Dezember wurde Nvidia-Chef Jensen Huang mehrfach vom US-Kongress zur Firma Megaspeed befragt, der vorgeworfen wird, Chips entgegen US-Exportkontrollen nach China vermittelt zu haben. Dabei ging es auch um die frühere Megaspeed-Managerin Alice Huang, der ein bislang unbewiesener Spionageverdacht nachgesagt wird.\n\nLaut Xinhua sprachen Trump und Xi zudem über Taiwan und Japan. Trump habe die grundsätzliche US-Haltung zu Taiwan bekräftigt, zugleich aber die Position von Präsident Lai Ching-te zurückgewiesen – auch das bislang nur aus chinesischer Quelle. Zum auslaufenden Handelswaffenstillstand, den Trump schon vorab verlängern wollte, äußerte sich der chinesische Bericht nicht.",
+    "updateNote": null,
+    "pendingOutcome": "Eine offizielle US-Bestätigung (Readout des Weißen Hauses) der von China gemeldeten Chip-Einigung sowie Details zu Umfang und Ausgestaltung einer möglichen Export-Lockerung stehen noch aus.",
+    "imageHint": {
+      "entity": "Donald Trump",
+      "scene": "computer chip semiconductor"
+    }
+  },
+  "webSearchUsed": 1,
+  "createdAt": "2026-12-16T23:00:48.428Z"
+}
