@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T05:14:50.368Z",
+  "updatedAt": "2026-12-19T14:17:38.666Z",
   "stories": {
     "causa-ruck-keine-ermittlungen-ludwig-dezember-2026": {
       "canonicalTitle": "Causa Ruck: Staatsanwaltschaft nimmt keine Ermittlungen gegen Bürgermeister Ludwig auf",
@@ -1847,10 +1847,8 @@
       "sensitivity": "high",
       "doNotRedraftBefore": "2026-12-19T20:28:54.502Z",
       "doNotUpdateBefore": "2026-12-19T02:28:54.502Z",
-      "pendingOutcome": "Ob die Epstein-Akten tatsächlich wie berichtet ab 24. Dezember zugänglich werden, wie das Justizministerium rechtlich gegen das Gesetz vorgeht, und ob sich die berichteten Abstimmungszahlen (415:5, 98:1) durch weitere Medien oder offizielle Protokolle bestätigen lassen.",
-      "pendingOutcomeUntil": "2026-12-19T05:41:06.727Z",
       "echoPublishers": {
-        "derstandard": "2026-12-18T14:56:37.601Z",
+        "derstandard": "2026-12-19T14:03:12.699Z",
         "kurier": "2026-12-18T20:28:58.216Z"
       },
       "resonanceLevel": 5,
@@ -1880,8 +1878,6 @@
       "sensitivity": "medium",
       "doNotRedraftBefore": "2026-12-18T05:41:06.727Z",
       "doNotUpdateBefore": "2026-12-17T11:41:06.727Z",
-      "pendingOutcome": "Ob Sicherheitsbehörden dem Außenministerium künftig neue Anhaltspunkte liefern und damit ein Entziehungsverfahren gegen Karin Kneissl doch fortgesetzt wird.",
-      "pendingOutcomeUntil": "2026-12-19T05:41:06.727Z",
       "echoPublishers": {},
       "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
@@ -1912,15 +1908,12 @@
       "sensitivity": "medium",
       "doNotRedraftBefore": "2026-12-18T05:41:06.727Z",
       "doNotUpdateBefore": "2026-12-17T11:41:06.727Z",
-      "pendingOutcome": "Ob sich der Sicherheitsrat vor dem regulären Amtsende am 31. Dezember 2026 doch noch auf eine Nachfolge einigt oder tatsächlich eine Übergangslösung ab Jänner 2027 beschlossen wird, ist offen.",
-      "pendingOutcomeUntil": "2026-12-19T05:41:06.727Z",
       "echoPublishers": {
-        "diepresse": "2026-12-18T14:56:37.862Z",
-        "orf": "2026-12-18T05:07:50.094Z"
+        "diepresse": "2026-12-18T14:56:37.862Z"
       },
-      "resonanceLevel": 2,
+      "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-18T20:28:54.502Z"
+      "resonanceMeasuredAt": "2026-12-19T14:03:08.891Z"
     },
     "eu-rekordstrafe-tiktok-dezember-2026": {
       "canonicalTitle": "EU verhängt Rekordstrafe von 1,91 Milliarden Euro gegen TikTok",
@@ -2017,10 +2010,12 @@
       "doNotUpdateBefore": "2026-12-18T02:31:15.861Z",
       "pendingOutcome": "Ob gegen Alice Huang und Kang Wei tatsächlich Anklage erhoben wird und wie sich der Widerspruch zwischen Lutnick und Blanche auflöst.",
       "pendingOutcomeUntil": "2026-12-19T20:31:15.861Z",
-      "echoPublishers": {},
-      "resonanceLevel": 1,
-      "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-19T04:58:35.634Z"
+      "echoPublishers": {
+        "heise": "2026-12-19T14:03:14.619Z"
+      },
+      "resonanceLevel": 4,
+      "resonanceSource": "triage",
+      "resonanceMeasuredAt": "2026-12-19T14:03:08.891Z"
     },
     "spd-doppelspitze-schwesig-heil-dezember-2026": {
       "canonicalTitle": "SPD einigt sich auf Doppelspitze: Schwesig und Heil sollen Klingbeil ablösen",
@@ -2336,35 +2331,37 @@
       "canonicalTitle": "Hotel Mariandl in der Wachau im Zuge der Kika/Leiner-Ermittlungen beschlagnahmt",
       "slug": "hotel-mariandl-beschlagnahme-kika-leiner-wieser-2026",
       "firstSeenAt": "2026-12-19T04:58:35.634Z",
-      "lastUpdatedAt": "2026-12-19T04:58:35.634Z",
+      "lastUpdatedAt": "2026-12-19T14:03:08.891Z",
       "status": "published",
       "articlePath": "src/content/articles/hotel-mariandl-beschlagnahme-kika-leiner-wieser-2026.mdx",
-      "researchPath": "data/ai-news/research/2026-12-19/hotel-mariandl-beschlagnahme-kika-leiner-wieser-2026.json",
+      "researchPath": "data/ai-news/research/2026-12-19/hotel-mariandl-beschlagnahme-kika-leiner-wieser-2026-update-1400.json",
       "sourceUrls": [
         "https://www.derstandard.at/story/3000000354696/beruehmtes-hotel-mariandl-in-der-wachau-wurde-in-strafverfahren-beschlagnahmt",
         "https://kurier.at/wirtschaft/kikaleiner-ermittlung-filmhistorisches-hotel-mariandl-konfisziert/403214169",
         "https://www.kleinezeitung.at/artikel/41564387/kika-leiner-filmhistorisches-hotel-mariandl-beschlagnahmt",
-        "https://orf.at/stories/3440892/"
+        "https://orf.at/stories/3440892/",
+        "https://noe.orf.at/stories/3384407"
       ],
       "openQuestions": [
         "Wie viele Hochwasseropfer sind von der mutmaßlichen Betrugsaktion konkret betroffen, und wie hoch ist der tatsächliche Schaden?",
-        "Was geschieht mit dem leerstehenden Hotel während des laufenden Strafverfahrens?",
+        "Was geschieht mit dem leerstehenden Hotel und den weiteren beschlagnahmten Grundstücken während des laufenden Strafverfahrens?",
         "Mit welchem Ergebnis endet das Verfahren gegen Hermann Wieser, und bleibt die Beschlagnahme bestehen?",
-        "Bestätigt eine unabhängige Einsicht in den vollständigen Gerichtsbeschluss die bisher berichteten Details zu Datum und Vermögenswert?"
+        "Enthält der vollständige Gerichtsbeschluss über die bereits vom Landesgericht bestätigten Eckdaten hinaus weitere, bislang nicht berichtete Details?"
       ],
       "sensitivity": "high",
-      "doNotRedraftBefore": "2026-12-20T04:58:35.634Z",
-      "doNotUpdateBefore": "2026-12-19T10:58:35.634Z",
-      "pendingOutcome": "Ausgang des Strafverfahrens gegen Hermann Wieser und weiterer Umgang mit dem beschlagnahmten Hotel.",
+      "doNotRedraftBefore": "2026-12-20T14:03:08.891Z",
+      "doNotUpdateBefore": "2026-12-19T20:03:08.891Z",
+      "pendingOutcome": "Ausgang des Strafverfahrens gegen Hermann Wieser sowie weiterer Umgang mit dem beschlagnahmten Hotel und den zusätzlichen Grundstücken während des laufenden Verfahrens.",
       "pendingOutcomeUntil": "2026-12-21T04:58:35.634Z",
       "echoPublishers": {
         "derstandard": "2026-12-18T20:28:57.693Z",
         "kurier": "2026-12-18T20:28:58.281Z",
-        "kleinezeitung": "2026-12-18T20:28:58.915Z"
+        "kleinezeitung": "2026-12-18T20:28:58.915Z",
+        "orf": "2026-12-19T14:03:11.832Z"
       },
-      "resonanceLevel": 3,
-      "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-19T04:58:35.634Z"
+      "resonanceLevel": 4,
+      "resonanceSource": "triage",
+      "resonanceMeasuredAt": "2026-12-19T14:03:08.891Z"
     },
     "putin-verfassungsgericht-tupyzkyj-oesterreich-g20-dezember-2026": {
       "canonicalTitle": "Putin macht Ukraine-Friedensvertrag von Rückkehr eines Verfassungsrichters abhängig – der lebt in Österreich",
@@ -2399,6 +2396,76 @@
       "doNotRedraftBefore": "2026-12-20T04:58:35.634Z",
       "doNotUpdateBefore": "2026-12-19T10:58:35.634Z",
       "echoPublishers": {}
+    },
+    "berlin-islamistischer-gefaehrder-festnahme-dezember-2026": {
+      "canonicalTitle": "Berliner Polizei nimmt islamistischen Gefährder vorsorglich fest",
+      "slug": "berlin-islamistischer-gefaehrder-festnahme-dezember-2026",
+      "firstSeenAt": "2026-12-19T14:03:08.891Z",
+      "lastUpdatedAt": "2026-12-19T14:03:08.891Z",
+      "status": "published",
+      "articlePath": "src/content/articles/berlin-islamistischer-gefaehrder-festnahme-dezember-2026.mdx",
+      "researchPath": "data/ai-news/research/2026-12-19/berlin-islamistischer-gefaehrder-festnahme-dezember-2026.json",
+      "sourceUrls": [
+        "https://orf.at/stories/3451510",
+        "https://www.derstandard.at/story/3000000355148/deutsche-polizei-nimmt-islamistischen-gef228hrder-vorsorglich-fest",
+        "https://kurier.at/chronik/welt/deutschland-berlin-weihnachtsmarkt-islamistischer-gefaehrder-festgenommen/403214309",
+        "https://steiermark.orf.at/stories/3384241"
+      ],
+      "openQuestions": [
+        "Welche konkreten Auflagen wurden dem 23-Jährigen gemacht, und seit wann galten sie?",
+        "Bestätigt sich der „Zeit“-Bericht über Besuche von Adventmärkten in Wolfsburg und Spandau unabhängig von dieser einen Quelle?",
+        "Hat ein Richter das Unterbindungsgewahrsam wie angekündigt noch am 19. Dezember bestätigt?",
+        "Welchen Hintergrund und welche Vorgeschichte in der islamistischen Szene hat der Mann, und gab es frühere Auffälligkeiten?"
+      ],
+      "sensitivity": "high",
+      "doNotRedraftBefore": "2026-12-20T14:03:08.891Z",
+      "doNotUpdateBefore": "2026-12-19T20:03:08.891Z",
+      "pendingOutcome": "Richterliche Bestätigung des beantragten Unterbindungsgewahrsams gegen den 23-Jährigen.",
+      "pendingOutcomeUntil": "2026-12-21T14:03:08.891Z",
+      "echoPublishers": {
+        "orf": "2026-12-19T14:03:11.149Z",
+        "derstandard": "2026-12-19T14:03:12.699Z",
+        "kurier": "2026-12-19T14:03:13.333Z"
+      },
+      "resonanceLevel": 3,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-19T14:03:08.891Z"
+    },
+    "anthropic-claude-pretraining-forschung-sperre-dezember-2026": {
+      "canonicalTitle": "Anthropic sperrt Claude für Pretraining-Forschung an Sprachmodellen",
+      "slug": "anthropic-claude-pretraining-forschung-sperre-dezember-2026",
+      "firstSeenAt": "2026-12-19T14:03:08.891Z",
+      "lastUpdatedAt": "2026-12-19T14:03:08.891Z",
+      "status": "published",
+      "articlePath": "src/content/articles/anthropic-claude-pretraining-forschung-sperre-dezember-2026.mdx",
+      "researchPath": "data/ai-news/research/2026-12-19/anthropic-claude-pretraining-forschung-sperre-dezember-2026.json",
+      "sourceUrls": [
+        "https://orf.at/stories/3451475",
+        "https://the-decoder.de/ki-darf-keine-bessere-ki-bauen-anthropic-bremst-claude-bei-der-ki-forschung-aber-nur-fuer-kunden",
+        "https://www.heise.de/news/Anthropics-neuer-Forschungsansatz-KI-liefert-Ideen-Wissenschaftler-pruefen-sie-11566009.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+        "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+        "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help"
+      ],
+      "openQuestions": [
+        "Welchen genauen Wortlaut hat die offizielle Anthropic-Mitteilung, aus der die Medienberichte zitieren?",
+        "Welche technischen Details stecken hinter der laut the-decoder bereits seit November laufenden Trainingsdrosselung?",
+        "Wie reagieren Konkurrenten wie OpenAI, Meta, DeepSeek oder Moonshot auf die neuen Beschränkungen?",
+        "Äußert sich die KI-Forschungsgemeinschaft zu den Sperren, etwa zu möglichen Auswirkungen auf legitime Forschung außerhalb von Sprachmodellen?",
+        "Lässt sich die Sam McCandlish zugeschriebene Aussage, Spitzenmodelle fänden Rechenleistungs-Multiplikatoren inzwischen in wenigen Stunden, unabhängig überprüfen?"
+      ],
+      "sensitivity": "low",
+      "doNotRedraftBefore": "2026-12-20T14:03:08.891Z",
+      "doNotUpdateBefore": "2026-12-19T20:03:08.891Z",
+      "echoPublishers": {
+        "orf": "2026-12-19T14:03:11.149Z",
+        "thedecoder": "2026-12-19T14:03:14.797Z",
+        "heise": "2026-12-18T14:56:39.682Z",
+        "theverge": "2026-12-18T14:56:39.282Z",
+        "arstechnica": "2026-12-18T20:28:59.542Z"
+      },
+      "resonanceLevel": 5,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-19T14:03:08.891Z"
     }
   }
 }
