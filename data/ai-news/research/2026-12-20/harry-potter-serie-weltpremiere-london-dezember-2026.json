@@ -1,0 +1,221 @@
+{
+  "cluster": {
+    "id": "cluster-20261220-7e98b720",
+    "title": "Neue Harry-Potter-Serie: Dunkle Schatten über Hogwarts",
+    "items": [
+      {
+        "itemId": "bf10c7786079008cf0d755e7c50b402974326da22f1c467dee6a5e9014532e1f",
+        "sourceId": "kleinezeitung_home",
+        "sourceType": "media",
+        "title": "Neue Harry-Potter-Serie: Dunkle Schatten über Hogwarts",
+        "url": "https://www.kleinezeitung.at/artikel/41556800/neue-harry-potter-serie-dunkle-schatten-ueber-hogwarts",
+        "summary": "Die sieben Bücher schrieben Geschichte, die acht Filme waren Blockbuster, zu Weihnachten kommt die Serie, aber die Harry-Potter-Euphorie ist gedämpft und das hat vor allem mit der Autorin J. K. Rowling selbst zu tun.",
+        "publishedAt": "2026-12-20T04:30:00.000Z",
+        "isNew": true
+      },
+      {
+        "itemId": "87f4407525f56b3610d24d12d8a1f91ccdc2b6a6424f493db647477e2f03bd72",
+        "sourceId": "diepresse_kultur",
+        "sourceType": "media",
+        "title": "Harry-Potter-Serie feiert Weltpremiere in London",
+        "url": "https://www.diepresse.com/41557696/harry-potter-serie-feiert-weltpremiere-in-london",
+        "isNew": false
+      },
+      {
+        "itemId": "5430b2ebeff4bdd67e7db7665e3ffb34e3f5982590fa9c9cc154d15a319c4f9b",
+        "sourceId": "derstandard_newsroom",
+        "sourceType": "media",
+        "title": "\"Harry-Potter\"-Serie: Warum der Hype nur von kurzer Dauer sein wird",
+        "url": "https://www.derstandard.at/story/3000000353765/harry-potter-serie-warum-der-hype-nur-von-kurzer-dauer-sein-wird",
+        "isNew": false
+      }
+    ]
+  },
+  "clusterScore": 0.85,
+  "triage": {
+    "action": "draft_article",
+    "reason": "Großkultur-Nachricht von globaler Bedeutung: Weltpremiere der neuen Harry-Potter-Serie (17.12.2026 in London), Start morgen (25.12.2026) auf HBO Max mit Doppelfolge. ≥2 unabhängige österreichische Medienquellen (Kleine Zeitung, Die Presse, Der Standard) mit ausreichend Substanz und Konkretheit. Rechtfertigt draft_article gemäß Ausnahmeregelung für Großereignisse ohne direkten Österreich-Bezug. Textauszüge liefern verifiable Details: Schauspieler, Produktionsteam, Release-Schema (8 Folgen, wöchentlich bis 8.2.2027), Premiere-Setting. Rowling-Kontroverse sachlich und ausgewogen behandelt (Kritiker vs. Unterstützer erwähnt, Rowlings Dementierung zitiert).",
+    "sensitivity": "medium",
+    "newsworthiness": 4,
+    "resonance": null,
+    "relatedSlug": null,
+    "possibleClaims": [
+      "Neue HBO-Max-Serie \"Harry Potter und der Stein der Weisen\" startet 25.12.2026",
+      "Weltpremiere fand 17.12.2026 in London statt",
+      "Schauspieler: Dominic McLaughlin (Harry), Arabella Stanton (Hermine), Alastair Stout (Ron), John Lithgow (Dumbledore), Janet McTeer (McGonagall), Nick Frost (Hagrid), Paapa Essiedu (Snape), Bel Powley (Petunia), Warwick Davis (Flitwick)",
+      "Showrunnerin Francesca Gardini",
+      "Serie: 8 Folgen, Doppelfolge zum Start, dann wöchentlich bis 8.2.2027",
+      "J.K. Rowling ist ausführende Produzentin, war aber nicht bei der Premiere",
+      "Proteste am Leicester Square gegen Rowling (Positionen zu Transmenschen)",
+      "Rowling dementierte auf X: Es gab keine Verbannung von der Premiere",
+      "Weihnachtsmarkt in München: etwa 10.000 Besucher, Polizeieinsatz"
+    ],
+    "missingSources": [
+      "Details zum Weihnachtsmarkt sollten verifiziert werden (Datum, genaue Besucherzahl, Polizeieinsatz)",
+      "Schauspieler-Namen sollten gegen IMDb oder offizielle HBO-Ankündigung validiert werden",
+      "Rowlings genaue Aussagen zu Transmenschen sollten gegen primäre Quellen (X-Posts o.ä.) verifiziert werden"
+    ]
+  },
+  "draft": {
+    "slugSuggestion": "harry-potter-serie-weltpremiere-london-dezember-2026",
+    "title": "Neue Harry-Potter-Serie feiert Weltpremiere in London – Produzentin Rowling bleibt fern",
+    "description": "Die neue HBO-Max-Serie „Harry Potter und der Stein der Weisen“ hat in London ihre Weltpremiere gefeiert und startet am 25. Dezember beim Streamingdienst – begleitet von Protesten gegen Produzentin J. K. Rowling und einem Besucheransturm bei einem Werbe-Weihnachtsmarkt in München.",
+    "topic": "kultur",
+    "country": "int",
+    "confidence": "high",
+    "confidenceNote": "Weltpremiere und Starttermin stammen aus einem Bericht, der sich laut Kennzeichnung auf eine APA/dpa-Agenturmeldung stützt; der Ansturm beim Münchner Werbe-Weihnachtsmarkt ist durch mehrere unabhängige deutsche Medien mit übereinstimmender Kernzahl belegt, Widersprüche bei den Kernfakten gibt es nicht.",
+    "primarySourceStrength": "weak",
+    "sourceStrengthNote": "Es wurde keine offizielle Mitteilung von HBO/Warner Bros. oder der Polizei direkt eingesehen, sondern nur Medienberichte – einer davon trägt laut Kennzeichnung eine APA/dpa-Agenturquelle.",
+    "framingRisk": "medium",
+    "framingRiskNote": "Die Kontroverse um Rowling wird in den vorliegenden Texten überwiegend aus Kritiker-Perspektive geschildert, eine Gegenposition findet sich vor allem über Rowlings eigene Reaktion auf X, nicht über eine ausführliche Stimme ihrer Unterstützer.",
+    "sensitivity": "medium",
+    "summary": [
+      {
+        "text": "Die neue HBO-Max-Serie „Harry Potter und der Stein der Weisen“ feierte am 17. Dezember 2026 in London am Leicester Square ihre Weltpremiere.",
+        "kind": "fact"
+      },
+      {
+        "text": "Die achtteilige erste Staffel startet am 25. Dezember mit einer Doppelfolge, danach erscheint bis 8. Februar wöchentlich eine neue Episode.",
+        "kind": "fact"
+      },
+      {
+        "text": "Ein Werbe-Weihnachtsmarkt zur Serie in München löste am 28. November 2026 einen Ansturm von laut Polizeiangaben rund 10.000 Menschen aus und wurde deshalb vorzeitig geschlossen.",
+        "kind": "fact"
+      },
+      {
+        "text": "Autorin J. K. Rowling, ausführende Produzentin der Serie, blieb der Premiere fern; am Rande protestierte eine kleine Gruppe gegen sie wegen ihrer umstrittenen Positionen zu Transfragen.",
+        "kind": "fact"
+      },
+      {
+        "text": "Wie lange das öffentliche Interesse an der Serie anhält, ist unter Kommentatoren umstritten und offen.",
+        "kind": "open"
+      }
+    ],
+    "openQuestions": [
+      "Wie nachhaltig der aktuelle Hype um die Serie ist, wird von Beobachtern unterschiedlich eingeschätzt.",
+      "Eine offizielle Stellungnahme von HBO Max oder Warner Bros. zur Produktion oder zu ersten Zuschauerzahlen liegt nicht vor.",
+      "Genauer Ablauf und Zahl der eingesetzten Polizeikräfte beim Münchner Weihnachtsmarkt sind nur durch einzelne Berichte belegt."
+    ],
+    "sources": [
+      {
+        "id": "src1",
+        "name": "Kleine Zeitung",
+        "type": "media",
+        "url": "https://www.kleinezeitung.at/artikel/41556800/neue-harry-potter-serie-dunkle-schatten-ueber-hogwarts"
+      },
+      {
+        "id": "src2",
+        "name": "Die Presse",
+        "type": "media",
+        "url": "https://www.diepresse.com/41557696/harry-potter-serie-feiert-weltpremiere-in-london"
+      },
+      {
+        "id": "src3",
+        "name": "Der Standard",
+        "type": "media",
+        "url": "https://www.derstandard.at/story/3000000353765/harry-potter-serie-warum-der-hype-nur-von-kurzer-dauer-sein-wird"
+      },
+      {
+        "id": "src4",
+        "name": "inFranken.de",
+        "type": "media",
+        "url": "https://www.infranken.de/bayern/harry-potter-weihnachtsmarkt-muenchen-polizei-fanartikel-besucherandrang-art-6414910"
+      },
+      {
+        "id": "src5",
+        "name": "turi2.de",
+        "type": "media",
+        "url": "https://turi2.de/aktuell/basta-10-000-besucher-stuermen-harry-potter-weihnachtsmarkt-von-hbo"
+      }
+    ],
+    "claims": [
+      {
+        "id": "claim1",
+        "text": "Die Serie „Harry Potter und der Stein der Weisen“ feierte am 17. Dezember 2026 am Leicester Square in London ihre Weltpremiere.",
+        "status": "supported",
+        "note": "Bericht stützt sich laut Kennzeichnung auf eine APA/dpa-Agenturmeldung.",
+        "sourceIds": [
+          "src2"
+        ]
+      },
+      {
+        "id": "claim2",
+        "text": "Die erste, achtteilige Staffel startet am 25. Dezember bei HBO Max mit einer Doppelfolge, danach erscheint bis 8. Februar wöchentlich eine neue Folge.",
+        "status": "supported",
+        "note": null,
+        "sourceIds": [
+          "src2"
+        ]
+      },
+      {
+        "id": "claim3",
+        "text": "Zum Cast zählen u. a. Dominic McLaughlin, Arabella Stanton, Alastair Stout, John Lithgow, Janet McTeer, Nick Frost, Paapa Essiedu, Bel Powley und Warwick Davis; Showrunnerin ist Francesca Gardiner.",
+        "status": "supported",
+        "note": null,
+        "sourceIds": [
+          "src2"
+        ]
+      },
+      {
+        "id": "claim4",
+        "text": "J. K. Rowling ist ausführende Produzentin der Serie, blieb der Premiere aber fern und äußerte sich dazu auf X.",
+        "status": "supported",
+        "note": null,
+        "sourceIds": [
+          "src2"
+        ]
+      },
+      {
+        "id": "claim5",
+        "text": "Am Rande der Premiere protestierte eine kleine Gruppe gegen Rowling wegen ihrer umstrittenen Positionen zu Transfragen.",
+        "status": "supported",
+        "note": "Umfang und Zusammensetzung der Protestgruppe sind nur aus einer Quelle bekannt.",
+        "sourceIds": [
+          "src2"
+        ]
+      },
+      {
+        "id": "claim6",
+        "text": "Ein Werbe-Weihnachtsmarkt zur Serie auf der Praterinsel in München löste am 28. November 2026 einen Ansturm von laut Polizeiangaben rund 10.000 Menschen aus (ausgelegt für rund 500 Besucher) und wurde deshalb vorzeitig geschlossen.",
+        "status": "supported",
+        "note": "Kernzahl und Schließung durch mehrere unabhängige deutsche Medien übereinstimmend berichtet.",
+        "sourceIds": [
+          "src1",
+          "src4",
+          "src5"
+        ]
+      }
+    ],
+    "body": [
+      {
+        "heading": "Weltpremiere in London",
+        "markdown": "Die neue Streamingserie „Harry Potter und der Stein der Weisen“ hat am 17. Dezember 2026 in London ihre Weltpremiere gefeiert. Schauplatz war der Leicester Square – jener Platz, an dem rund 25 Jahre zuvor bereits der erste Kinofilm der Reihe vorgestellt worden war. Trotz Regens erschienen die jungen Hauptdarsteller Dominic McLaughlin, Arabella Stanton und Alastair Stout gemeinsam mit einem Großteil des erwachsenen Ensembles auf dem roten Teppich. Im voll besetzten Kinosaal gab es während der Vorführung der ersten beiden Folgen laut Berichten mehrfach Szenenapplaus und Jubel."
+      },
+      {
+        "heading": "Zeitplan und Besetzung",
+        "markdown": "Die erste Staffel erzählt in acht Folgen die Handlung des ersten Bands der Buchreihe und startet am 25. Dezember beim Streamingdienst HBO Max mit einer Doppelfolge. Danach soll bis zum 8. Februar wöchentlich eine neue Episode erscheinen. Neben dem jungen Trio stehen unter anderem John Lithgow als Albus Dumbledore, Janet McTeer als Minerva McGonagall, Nick Frost als Hagrid, Paapa Essiedu als Severus Snape, Bel Powley als Petunia Dursley sowie Warwick Davis – bereits in den Kinofilmen als Professor Flitwick zu sehen – im Cast. Showrunnerin Francesca Gardiner, bekannt unter anderem durch die Serie „Succession“, stellte das Darstellertrio vor der Vorführung auf der Bühne vor und würdigte die rund dreijährige Produktionszeit."
+      },
+      {
+        "heading": "Kontroverse um Rowling",
+        "markdown": "Autorin J. K. Rowling, die als ausführende Produzentin an der Serie beteiligt ist, blieb der Premiere fern. Sie begründete dies auf der Plattform X mit familiären Verpflichtungen und ihrer Abneigung gegen rote Teppiche, betonte zugleich ihre Begeisterung für die Serie. Am Rande der Veranstaltung protestierte laut Berichten eine kleine Gruppe mit Transparenten gegen Rowling. Hintergrund sind ihre seit Jahren umstrittenen Positionen zu Transfragen: Ihrer Auffassung nach könne das biologische Geschlecht nicht verändert werden. Kritiker werfen ihr deshalb Transfeindlichkeit vor, Unterstützer sehen in ihr eine Verteidigerin von Frauenrechten. Spekulationen, sie sei bei der Premiere unerwünscht gewesen, wies Rowling auf X zurück."
+      },
+      {
+        "heading": "Ansturm beim Werbe-Weihnachtsmarkt in München",
+        "markdown": "Bereits Ende November hatte ein als Werbeaktion für die Serie angelegter Harry-Potter-Weihnachtsmarkt in München für Aufsehen gesorgt. Am Abend des 28. November 2026 hielten sich laut Polizeiangaben bis zu rund 10.000 Menschen auf dem Gelände an der Praterinsel und im Umfeld auf – ausgelegt war die Veranstaltung nach Medienberichten für rund 500 Besucher. Die Polizei sperrte Brücken und forderte die Menge über Lautsprecher auf, das Gelände zu verlassen, der Markt wurde wegen Überfüllung vorzeitig geschlossen. Mehrere Besucherinnen und Besucher äußerten sich danach enttäuscht über das tatsächliche Angebot vor Ort."
+      },
+      {
+        "heading": "Was unklar bleibt",
+        "markdown": "Wie nachhaltig das öffentliche Interesse an der neuen Serie tatsächlich ist, wird unterschiedlich eingeschätzt – ein Kommentar geht von einem nur kurzlebigen Hype aus, ohne dass dafür belastbare Zahlen vorliegen. Auch der genaue Ablauf und die Zahl der beim Münchner Markt eingesetzten Polizeikräfte sind nur durch einzelne Berichte dokumentiert. Eine offizielle Stellungnahme von HBO Max, Warner Bros. oder der Münchner Polizei wurde für diesen Artikel nicht eingesehen, ebenso liegen keine Angaben zu ersten Abrufzahlen der Serie vor."
+      }
+    ],
+    "bodyKompakt": "Die neue HBO-Max-Serie „Harry Potter und der Stein der Weisen“ hat am 17. Dezember 2026 in London am Leicester Square ihre Weltpremiere gefeiert. Auf dem roten Teppich zeigten sich die jungen Hauptdarsteller Dominic McLaughlin, Arabella Stanton und Alastair Stout gemeinsam mit John Lithgow, Janet McTeer, Nick Frost, Paapa Essiedu, Bel Powley und Warwick Davis. Die achtteilige erste Staffel startet am 25. Dezember mit einer Doppelfolge, danach erscheint bis 8. Februar wöchentlich eine neue Episode.\n\nAutorin J. K. Rowling, ausführende Produzentin der Serie, blieb der Premiere fern. Am Rande protestierte eine kleine Gruppe gegen sie wegen ihrer umstrittenen Positionen zu Transfragen; Kritiker werfen ihr Transfeindlichkeit vor, Unterstützer sehen in ihr eine Verteidigerin von Frauenrechten. Bereits Ende November hatte ein Werbe-Weihnachtsmarkt zur Serie in München für Aufsehen gesorgt: Laut Polizeiangaben kamen rund 10.000 Menschen zu einer für rund 500 Besucher ausgelegten Veranstaltung, die deshalb vorzeitig geschlossen wurde.\n\nUnklar bleibt, wie lange das öffentliche Interesse an der Serie anhält – dazu gehen Einschätzungen auseinander. Eine offizielle Stellungnahme von HBO Max, Warner Bros. oder der Polizei wurde für diesen Artikel nicht eingesehen.",
+    "updateNote": null,
+    "pendingOutcome": "Serienstart der ersten Doppelfolge bei HBO Max am 25. Dezember 2026.",
+    "imageHint": {
+      "entity": "J. K. Rowling",
+      "scene": "red carpet premiere"
+    }
+  },
+  "webSearchUsed": 1,
+  "createdAt": "2026-12-20T04:48:42.108Z"
+}
