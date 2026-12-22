@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T11:40:25.906Z",
+  "updatedAt": "2026-12-22T19:32:23.740Z",
   "stories": {
     "causa-ruck-keine-ermittlungen-ludwig-dezember-2026": {
       "canonicalTitle": "Causa Ruck: Staatsanwaltschaft nimmt keine Ermittlungen gegen Bürgermeister Ludwig auf",
@@ -2226,9 +2226,7 @@
       "sensitivity": "medium",
       "doNotRedraftBefore": "2026-12-19T14:56:34.475Z",
       "doNotUpdateBefore": "2026-12-18T20:56:34.475Z",
-      "echoPublishers": {
-        "diepresse": "2026-12-21T17:52:05.766Z"
-      },
+      "echoPublishers": {},
       "resonanceLevel": 2,
       "resonanceSource": "triage",
       "resonanceMeasuredAt": "2026-12-22T02:04:12.019Z"
@@ -2294,7 +2292,9 @@
       "pendingOutcomeUntil": "2026-12-24T02:04:12.019Z",
       "echoPublishers": {
         "derstandard": "2026-12-22T11:25:14.715Z",
-        "kurier": "2026-12-21T17:52:05.217Z"
+        "diepresse": "2026-12-22T19:13:28.650Z",
+        "heise": "2026-12-22T19:13:30.112Z",
+        "golem": "2026-12-22T19:13:29.765Z"
       },
       "resonanceLevel": 1,
       "resonanceSource": "triage",
@@ -2515,10 +2515,10 @@
       "canonicalTitle": "Sobotka-Porträt bleibt im Parlament: Parlamentsdirektion lehnt Rückabwicklung ab",
       "slug": "sobotka-wurm-portraet-im-parlament-instagram-statement-dezember-2026",
       "firstSeenAt": "2026-12-19T22:57:55.066Z",
-      "lastUpdatedAt": "2026-12-22T11:25:11.718Z",
+      "lastUpdatedAt": "2026-12-22T19:13:24.116Z",
       "status": "published",
       "articlePath": "src/content/articles/sobotka-wurm-portraet-im-parlament-instagram-statement-dezember-2026.mdx",
-      "researchPath": "data/ai-news/research/2026-12-22/sobotka-wurm-portraet-im-parlament-instagram-statement-dezember-2026-update-1100.json",
+      "researchPath": "data/ai-news/research/2026-12-22/sobotka-wurm-portraet-im-parlament-instagram-statement-dezember-2026-update-1900.json",
       "sourceUrls": [
         "https://kurier.at/politik/inland/wolfgang-sobotka-erwin-wurm-portraet-foto-parlament/403214467",
         "https://wien.orf.at/stories/3384259",
@@ -2542,7 +2542,12 @@
         "https://www.derstandard.at/story/3000000354991/dfotografie-von-erwin-wurm-zeigt-wolfgang-sobotka-auf-den-knien",
         "https://www.derstandard.at/story/3000000355216/sobotka-verteidigt-wurm-portr228t",
         "https://www.diepresse.com/41571493/trotz-kanzler-ansage-sobotka-bild-bleibt-wo-es-ist",
-        "https://kurier.at/politik/inland/sobotka-portraet-wurm-bild-eigentum-republik-parlament/403214902"
+        "https://kurier.at/politik/inland/sobotka-portraet-wurm-bild-eigentum-republik-parlament/403214902",
+        "https://www.kleinezeitung.at/artikel/41572134/trotz-kanzler-ansage-sobotka-bild-bleibt-wo-es-ist",
+        "https://www.ots.at/presseaussendung/OTS_20261221_OTS0140/fpoe-schnedlitz-sobotkas-skandaloeses-bild-ist-geschichte-kanzler-soll-auch-gleich-bei-sich-und-den-regierungsausgaben-sparen",
+        "https://www.ots.at/presseaussendung/OTS_20261221_OTS0137/fpoe-schnedlitz-rosenkranz-beendet-oevp-luxus-sobotka-stocker-und-mikl-leitner-sollen-30000-euro-bild-zahlen",
+        "https://www.derstandard.at/story/3000000355445/sobotkas-portraet-ist-kein-skandal-und-der-kanzler-haette-nicht-eingreifen-muessen",
+        "https://www.diepresse.com/41571501/die-oevp-und-die-causa-sobotka-die-angst-vor-der-krone-der-fpoe-und-sich-selbst"
       ],
       "openQuestions": [
         "Tritt Erwin Wurm trotz der ablehnenden Haltung der Parlamentsdirektion doch noch offiziell an das Parlament heran, nachdem sein Studio den Rückzug bereits angekündigt hatte?",
@@ -2550,18 +2555,19 @@
         "Wer sind die Dritten, die laut Parlamentsdirektion bereits verbindliche Kaufangebote über dem ursprünglichen Preis abgegeben haben, und wie hoch sind diese Angebote konkret?",
         "Welche konkreten neuen Preisgrenzen und Auswahlkriterien für künftige Präsidentenporträts plant Nationalratspräsident Rosenkranz, und werden sie beschlossen?",
         "Bestätigt die Parlamentsdirektion offiziell und im Detail die ursprüngliche Kostenvorgabe von 30.000 Euro, wie Sobotka zuvor wiederholt behauptet hatte?",
-        "Was genau enthalten die kommentierenden Medienbeiträge zur Rolle einer möglichen „Krone“-Kampagne bzw. zur politischen Nutzung der Causa durch die Opposition?",
-        "Klärt sich die aus der ursprünglichen Berichterstattung offene Diskrepanz bei den 2024 angeschafften Wurm-Skulpturen (120.000 Euro pro Stück bzw. insgesamt 271.000 Euro)?"
+        "Was genau enthalten die kommentierenden Medienbeiträge zur Rolle einer möglichen „Krone“-Kampagne bzw. zur politischen Nutzung der Causa durch die Opposition, und was steht konkret in der Presse-Analyse zur zurückhaltenden ÖVP-Reaktion?",
+        "Klärt sich die aus der ursprünglichen Berichterstattung offene Diskrepanz bei den 2024 angeschafften Wurm-Skulpturen (120.000 Euro pro Stück bzw. insgesamt 271.000 Euro)?",
+        "Reagieren Stocker oder Mikl-Leitner auf die FPÖ-Forderung, das Porträt gemeinsam mit Sobotka privat zu bezahlen?"
       ],
       "sensitivity": "low",
-      "doNotRedraftBefore": "2026-12-23T11:25:11.718Z",
-      "doNotUpdateBefore": "2026-12-22T17:25:11.718Z",
-      "pendingOutcome": "Offen bleibt, ob Erwin Wurm sich trotz der ablehnenden Haltung der Parlamentsdirektion noch offiziell an das Parlament wendet, wie das Kanzleramt auf den Widerspruch zu seiner eigenen Ankündigung reagiert und welche konkreten neuen Vorgaben Nationalratspräsident Rosenkranz für künftige Präsidentenporträts plant.",
+      "doNotRedraftBefore": "2026-12-23T19:13:24.116Z",
+      "doNotUpdateBefore": "2026-12-23T01:13:24.116Z",
+      "pendingOutcome": "Offen bleibt, ob das Kanzleramt auf den Widerspruch der Parlamentsdirektion zu seiner eigenen, zuvor berichteten Rückabwicklungs-Ankündigung reagiert, ob Erwin Wurm sich trotz der Absage noch offiziell an die Parlamentsdirektion wendet, ob Stocker oder Mikl-Leitner auf die FPÖ-Forderung nach privater Zahlung reagieren und welche konkreten neuen Preisgrenzen Nationalratspräsident Rosenkranz für künftige Präsidentenporträts festlegt.",
       "pendingOutcomeUntil": "2026-12-24T11:25:11.718Z",
       "echoPublishers": {
-        "derstandard": "2026-12-21T17:52:07.706Z",
-        "kleinezeitung": "2026-12-21T17:52:07.496Z",
-        "orf": "2026-12-21T17:52:03.780Z",
+        "derstandard": "2026-12-22T19:13:27.792Z",
+        "kleinezeitung": "2026-12-22T19:13:29.475Z",
+        "orf": "2026-12-22T19:13:27.293Z",
         "diepresse": "2026-12-22T11:25:15.372Z",
         "kurier": "2026-12-22T11:25:15.043Z"
       },
@@ -2728,9 +2734,7 @@
       "doNotUpdateBefore": "2026-12-21T01:58:06.584Z",
       "pendingOutcome": "Ergebnis des Zweitrunden-Duells zwischen Beau Greaves und Gabriel Clemens bei der PDC-Darts-WM am Sonntag, 21. Dezember 2026.",
       "pendingOutcomeUntil": "2026-12-22T19:58:06.584Z",
-      "echoPublishers": {
-        "derstandard": "2026-12-21T17:52:05.332Z"
-      }
+      "echoPublishers": {}
     },
     "burnham-house-of-lords-abschaffung-dezember-2026": {
       "canonicalTitle": "Burnham will britisches Oberhaus durch gewählten Senat ersetzen",
@@ -2788,12 +2792,10 @@
       "doNotUpdateBefore": "2026-12-21T23:52:01.681Z",
       "pendingOutcome": "Reaktionen der EU-Kommission oder nationaler Finanzbehörden auf Alphabets Steuerbericht sowie vergleichbare länderspezifische Steuerberichte anderer US-Konzerne wie Microsoft oder Meta stehen noch aus.",
       "pendingOutcomeUntil": "2026-12-23T17:52:01.681Z",
-      "echoPublishers": {
-        "derstandard": "2026-12-21T17:52:05.320Z"
-      },
-      "resonanceLevel": 4,
-      "resonanceSource": "triage",
-      "resonanceMeasuredAt": "2026-12-21T17:52:01.681Z"
+      "echoPublishers": {},
+      "resonanceLevel": 1,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-22T19:13:24.116Z"
     },
     "iran-schliesst-behoerden-schulen-energieengpass-dezember-2026": {
       "canonicalTitle": "Iran schließt am Dienstag alle Behörden und Schulen wegen Energieengpässen",
@@ -2862,11 +2864,11 @@
       "doNotRedraftBefore": "2026-12-23T02:04:12.019Z",
       "doNotUpdateBefore": "2026-12-22T08:04:12.019Z",
       "echoPublishers": {
-        "orf": "2026-12-21T17:52:04.874Z"
+        "diepresse": "2026-12-22T19:13:28.279Z"
       },
-      "resonanceLevel": 4,
-      "resonanceSource": "triage",
-      "resonanceMeasuredAt": "2026-12-21T17:52:01.681Z"
+      "resonanceLevel": 1,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-22T19:13:24.116Z"
     },
     "greenpeace-lebensmittelverschwendung-feiertage-dezember-2026": {
       "canonicalTitle": "Greenpeace: Mindestens 900 Tonnen Lebensmittel landen während der Feiertage zusätzlich im Müll",
@@ -2945,48 +2947,58 @@
       "pendingOutcome": "Antwort der EU-Kommission auf den US-Fragebogen, die voraussichtlich nach Weihnachten erfolgen soll.",
       "pendingOutcomeUntil": "2026-12-24T02:04:12.019Z",
       "echoPublishers": {
-        "derstandard": "2026-12-21T17:52:05.913Z",
-        "kurier": "2026-12-21T17:52:05.222Z",
-        "kleinezeitung": "2026-12-21T17:52:07.496Z"
+        "kurier": "2026-12-22T19:13:28.296Z",
+        "kleinezeitung": "2026-12-22T19:13:29.475Z"
       },
-      "resonanceLevel": 3,
-      "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-22T02:04:12.019Z"
+      "resonanceLevel": 2,
+      "resonanceSource": "triage",
+      "resonanceMeasuredAt": "2026-12-22T19:13:24.116Z"
     },
     "rotkreuz-sitz-verkauf-trump-stiftung-dezember-2026": {
-      "canonicalTitle": "US-Regierung plant Verkauf des historischen Rotkreuz-Hauptsitzes an Trump-Stiftung",
+      "canonicalTitle": "Trump bestätigt Pläne zum Kauf des Rotkreuz-Geländes zur Erweiterung des Weißen Hauses",
       "slug": "rotkreuz-sitz-verkauf-trump-stiftung-dezember-2026",
       "firstSeenAt": "2026-12-22T11:25:11.718Z",
-      "lastUpdatedAt": "2026-12-22T11:25:11.718Z",
+      "lastUpdatedAt": "2026-12-22T19:13:24.116Z",
       "status": "published",
       "articlePath": "src/content/articles/rotkreuz-sitz-verkauf-trump-stiftung-dezember-2026.mdx",
-      "researchPath": "data/ai-news/research/2026-12-22/rotkreuz-sitz-verkauf-trump-stiftung-dezember-2026.json",
+      "researchPath": "data/ai-news/research/2026-12-22/rotkreuz-sitz-verkauf-trump-stiftung-dezember-2026-update-1900.json",
       "sourceUrls": [
         "https://orf.at/stories/3451744",
         "https://www.derstandard.at/story/3000000355522/bericht-usa-planen-verkauf-der-gebaeude-des-rotkreuz-sitzes-an-trump-stiftung",
         "https://www.kleinezeitung.at/artikel/41571506/usa-planen-wohl-verkauf-von-rotkreuz-sitz-an-trump-stiftung",
-        "https://www.ibtimes.co.uk/trump-library-foundation-red-cross-headquarters-bid-1836136"
+        "https://www.ibtimes.co.uk/trump-library-foundation-red-cross-headquarters-bid-1836136",
+        "https://orf.at/stories/3451799",
+        "https://www.diepresse.com/41574019/us-praesident-trump-will-gelaende-des-weissen-hauses-erweitern",
+        "https://kurier.at/politik/ausland/donald-trump-will-gelaende-des-weissen-hauses-erweitern/403215063",
+        "https://www.kleinezeitung.at/artikel/41573997/trump-will-gelaende-des-weissen-hauses-erweitern",
+        "https://www.redcross.org/about-us/news-and-events/press-release/2026/red-cross-statement-on-washington-d-c--buildings.html"
       ],
       "openQuestions": [
-        "Äußert sich die Stiftung für Trumps Präsidentenbibliothek offiziell zu dem geplanten Kauf?",
+        "Äußert sich die Stiftung für Trumps Präsidentenbibliothek offiziell und im Detail zu dem Kauf?",
         "Hält das Gesetz von 1913, das den Standort als dauerhaften Rotkreuz-Sitz festlegt, einer rechtlichen Prüfung des Verkaufs stand?",
-        "Wird der Verkauf tatsächlich wie berichtet binnen 90 Tagen abgeschlossen?",
-        "Äußert sich das Weiße Haus offiziell zu dem Bericht und zur Rolle Trumps selbst?",
-        "Unternimmt der Kongress konkrete rechtliche oder gesetzgeberische Schritte, um den Verkauf zu stoppen?"
+        "Wie lässt sich Trumps Ankündigung einer bereits getroffenen Vereinbarung mit der offiziellen Position des Roten Kreuzes vereinbaren, das keinen rechtmäßigen Verkaufsmechanismus kennt und sich nicht kontaktiert sieht?",
+        "Wird der Verkauf tatsächlich wie zuvor berichtet binnen 90 Tagen abgeschlossen, und zu welchem Preis genau?",
+        "Äußert sich das Weiße Haus offiziell zu dem Vorgang, losgelöst von Trumps eigenem Truth-Social-Beitrag?",
+        "Unternimmt der Kongress konkrete rechtliche oder gesetzgeberische Schritte, um den Verkauf zu stoppen?",
+        "Bleibt der genaue Verwendungszweck der Immobilie – Museum/Bibliothek oder zusätzliche Büro-/West-Wing-Fläche – bestehen, oder entscheidet sich Trump für eine der beiden Varianten?",
+        "Welches konkrete Ziel verfolgte die 2025 laut einem NYT-Bericht von Eric Trump initiierte Stiftung ursprünglich, und wie steht das zum aktuellen Vorhaben?",
+        "Wie geht das Gerichtsverfahren rund um den Abriss eines Flügels für den neuen Ballsaal aus?"
       ],
       "sensitivity": "medium",
-      "doNotRedraftBefore": "2026-12-23T11:25:11.718Z",
-      "doNotUpdateBefore": "2026-12-22T17:25:11.718Z",
-      "pendingOutcome": "Ob der Verkauf wie berichtet binnen 90 Tagen abgeschlossen wird oder Rotes Kreuz beziehungsweise Kongress ihn rechtlich bzw. politisch stoppen, ist offen.",
+      "doNotRedraftBefore": "2026-12-23T19:13:24.116Z",
+      "doNotUpdateBefore": "2026-12-23T01:13:24.116Z",
+      "pendingOutcome": "Ob der Verkauf wie von Trump dargestellt tatsächlich zustande kommt, wie sich der Widerspruch zur offiziellen Position des Roten Kreuzes auflöst, ob das Gesetz von 1913 den Verkauf zulässt und wie Kongress sowie Weißes Haus offiziell reagieren, bleibt offen.",
       "pendingOutcomeUntil": "2026-12-24T11:25:11.718Z",
       "echoPublishers": {
-        "orf": "2026-12-22T11:25:13.362Z",
-        "derstandard": "2026-12-22T11:25:14.694Z",
-        "kleinezeitung": "2026-12-22T11:25:16.455Z"
+        "orf": "2026-12-22T19:13:26.487Z",
+        "derstandard": "2026-12-22T19:13:27.667Z",
+        "kleinezeitung": "2026-12-22T19:13:29.475Z",
+        "diepresse": "2026-12-22T19:13:28.650Z",
+        "kurier": "2026-12-22T19:13:28.296Z"
       },
-      "resonanceLevel": 3,
-      "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-22T11:25:11.718Z"
+      "resonanceLevel": 4,
+      "resonanceSource": "triage",
+      "resonanceMeasuredAt": "2026-12-22T19:13:24.116Z"
     },
     "korosec-oevp-stadtraetin-wien-jaenner-2027": {
       "canonicalTitle": "Ingrid Korosec wird neue Wiener ÖVP-Stadträtin",
@@ -3022,6 +3034,44 @@
       "resonanceLevel": 4,
       "resonanceSource": "zaehlung",
       "resonanceMeasuredAt": "2026-12-22T11:25:11.718Z"
+    },
+    "belgrad-buergermeister-sapic-festnahme-dezember-2026": {
+      "canonicalTitle": "Bürgermeister von Belgrad wegen falscher Vermögensangaben festgenommen",
+      "slug": "belgrad-buergermeister-sapic-festnahme-dezember-2026",
+      "firstSeenAt": "2026-12-22T19:13:24.116Z",
+      "lastUpdatedAt": "2026-12-22T19:13:24.116Z",
+      "status": "published",
+      "articlePath": "src/content/articles/belgrad-buergermeister-sapic-festnahme-dezember-2026.mdx",
+      "researchPath": "data/ai-news/research/2026-12-22/belgrad-buergermeister-sapic-festnahme-dezember-2026.json",
+      "sourceUrls": [
+        "https://orf.at/stories/3451773",
+        "https://www.derstandard.at/story/3000000355617/buergermeister-von-belgrad-festgenommen",
+        "https://www.diepresse.com/41573075/belgrads-buergermeister-aleksandar-sapic-festgenommen",
+        "https://kurier.at/politik/ausland/buergermeister-belgrad-aleksandar-sapic-festgenommen/403215019",
+        "https://www.kleinezeitung.at/artikel/41573996/buergermeister-von-belgrad-festgenommen"
+      ],
+      "openQuestions": [
+        "Wie reagieren Aleksandar Šapić und die SNS offiziell auf die Vorwürfe?",
+        "Welche konkreten rechtlichen Schritte (Anklage, Haftprüfungstermin, Kaution) folgen auf die Festnahme?",
+        "Wie hoch ist der tatsächliche, von den Behörden bezifferte Wert der nicht angegebenen Vermögenswerte?",
+        "In welchem Verfahrensstadium befindet sich die Festnahme des früheren Ministerpräsidenten Miloš Vučević, und besteht ein inhaltlicher Zusammenhang zum Fall Šapić?",
+        "Bleibt Šapić im Amt des Bürgermeisters, oder zieht die Festnahme politische bzw. dienstrechtliche Konsequenzen nach sich?"
+      ],
+      "sensitivity": "high",
+      "doNotRedraftBefore": "2026-12-23T19:13:24.116Z",
+      "doNotUpdateBefore": "2026-12-23T01:13:24.116Z",
+      "pendingOutcome": "Nächster erwarteter Schritt ist die weitere strafrechtliche Behandlung des Falls, etwa eine mögliche Anklageerhebung oder ein Haftprüfungstermin für Aleksandar Šapić.",
+      "pendingOutcomeUntil": "2026-12-24T19:13:24.116Z",
+      "echoPublishers": {
+        "orf": "2026-12-22T19:13:26.487Z",
+        "derstandard": "2026-12-22T19:13:27.612Z",
+        "diepresse": "2026-12-22T19:13:28.650Z",
+        "kurier": "2026-12-22T19:13:28.296Z",
+        "kleinezeitung": "2026-12-22T19:13:29.475Z"
+      },
+      "resonanceLevel": 5,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-22T19:13:24.116Z"
     }
   }
 }
