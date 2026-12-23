@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T00:36:28.705Z",
+  "updatedAt": "2026-12-23T11:40:28.625Z",
   "stories": {
     "causa-ruck-keine-ermittlungen-ludwig-dezember-2026": {
       "canonicalTitle": "Causa Ruck: Staatsanwaltschaft nimmt keine Ermittlungen gegen Bürgermeister Ludwig auf",
@@ -2223,9 +2223,9 @@
       "doNotRedraftBefore": "2026-12-19T14:56:34.475Z",
       "doNotUpdateBefore": "2026-12-18T20:56:34.475Z",
       "echoPublishers": {},
-      "resonanceLevel": 2,
-      "resonanceSource": "triage",
-      "resonanceMeasuredAt": "2026-12-22T02:04:12.019Z"
+      "resonanceLevel": 1,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-23T11:23:58.312Z"
     },
     "schweine-verendet-landwirt-haftstrafe-amstetten-dezember-2026": {
       "canonicalTitle": "Mehr als 1.100 verendete Schweine: Landwirt in Niederösterreich zu 16 Monaten Haft verurteilt",
@@ -2292,9 +2292,9 @@
         "heise": "2026-12-22T19:13:30.112Z",
         "golem": "2026-12-22T19:13:29.765Z"
       },
-      "resonanceLevel": 1,
-      "resonanceSource": "triage",
-      "resonanceMeasuredAt": "2026-12-22T02:04:12.019Z"
+      "resonanceLevel": 4,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-23T11:23:58.312Z"
     },
     "graz-budget-2027-beschluss-dezember-2026": {
       "canonicalTitle": "Grazer Gemeinderat beschließt Budget 2027 gegen Stimmen der gesamten Opposition",
@@ -2442,9 +2442,7 @@
       "sensitivity": "low",
       "doNotRedraftBefore": "2026-12-20T14:03:08.891Z",
       "doNotUpdateBefore": "2026-12-19T20:03:08.891Z",
-      "echoPublishers": {
-        "thedecoder": "2026-12-22T02:04:16.578Z"
-      },
+      "echoPublishers": {},
       "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
       "resonanceMeasuredAt": "2026-12-22T02:04:12.019Z"
@@ -2562,9 +2560,9 @@
       "pendingOutcomeUntil": "2026-12-24T11:25:11.718Z",
       "echoPublishers": {
         "derstandard": "2026-12-23T00:24:28.704Z",
-        "kleinezeitung": "2026-12-22T19:13:29.475Z",
-        "orf": "2026-12-22T19:13:27.293Z",
-        "diepresse": "2026-12-22T11:25:15.372Z",
+        "kleinezeitung": "2026-12-22T19:13:29.585Z",
+        "orf": "2026-12-23T11:23:59.561Z",
+        "diepresse": "2026-12-22T11:25:15.423Z",
         "kurier": "2026-12-22T19:13:28.296Z"
       },
       "resonanceLevel": 5,
@@ -3023,12 +3021,11 @@
       "echoPublishers": {
         "orf": "2026-12-22T11:25:13.726Z",
         "apa": "2026-12-22T11:25:14.904Z",
-        "kurier": "2026-12-22T11:25:15.040Z",
-        "derstandard": "2026-12-22T02:04:15.130Z"
+        "kurier": "2026-12-22T11:25:15.040Z"
       },
-      "resonanceLevel": 4,
+      "resonanceLevel": 3,
       "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-23T00:24:25.769Z"
+      "resonanceMeasuredAt": "2026-12-23T11:23:58.312Z"
     },
     "belgrad-buergermeister-sapic-festnahme-dezember-2026": {
       "canonicalTitle": "Bürgermeister von Belgrad wegen falscher Vermögensangaben festgenommen",
@@ -3066,7 +3063,7 @@
       },
       "resonanceLevel": 5,
       "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-22T19:13:24.116Z"
+      "resonanceMeasuredAt": "2026-12-23T11:23:58.312Z"
     },
     "eurobarometer-vertrauen-eu-oesterreich-dezember-2026": {
       "canonicalTitle": "Vertrauen der Österreicher in die EU steigt auf 55 Prozent",
@@ -3132,6 +3129,113 @@
       "resonanceLevel": 3,
       "resonanceSource": "zaehlung",
       "resonanceMeasuredAt": "2026-12-23T00:24:25.769Z"
+    },
+    "kiew-grossangriff-stromausfall-vor-weihnachtswaffenruhe-dezember-2026": {
+      "canonicalTitle": "Kurz vor Weihnachtswaffenruhe: Russischer Großangriff lässt 330.000 Haushalte in Kiew ohne Strom",
+      "slug": "kiew-grossangriff-stromausfall-vor-weihnachtswaffenruhe-dezember-2026",
+      "firstSeenAt": "2026-12-23T11:23:58.312Z",
+      "lastUpdatedAt": "2026-12-23T11:23:58.312Z",
+      "status": "published",
+      "articlePath": "src/content/articles/kiew-grossangriff-stromausfall-vor-weihnachtswaffenruhe-dezember-2026.mdx",
+      "researchPath": "data/ai-news/research/2026-12-23/kiew-grossangriff-stromausfall-vor-weihnachtswaffenruhe-dezember-2026.json",
+      "sourceUrls": [
+        "https://orf.at/stories/3451838",
+        "https://www.diepresse.com/41574772/kurz-vor-weihnachts-waffenruhe-massive-russische-angriffe-auf-kiew",
+        "https://kurier.at/politik/ausland/russland-ukraine-angriffe-tote-48-stuendige-waffenruhe-weihnachten/403215076",
+        "https://www.derstandard.at/story/3000000355318/um-die-ukraine-zu-schwaechen-nimmt-russland-auch-tote-in-europa-in-kauf",
+        "https://www.derstandard.at/story/3000000355366/196rzte-ohne-grenzen-mindestens-43-tote-bei-angriff-auf-markt-im-sudan",
+        "https://www.diepresse.com/41571088/russland-fliegt-angriffe-auf-saporischschja-und-nimmt-auch-schiff-ins-visier",
+        "https://www.ots.at/presseaussendung/OTS_20261222_OTS0077/hattmannsdorferzehetner-bereits-246000-haushalte-profitieren-vom-strom-sozialtarif",
+        "https://orf.at/stories/3451814",
+        "https://kurier.at/politik/ausland/ukraine-48-stuendige-waffenruhe-weihnachten-russland/403215076",
+        "https://de.euronews.com/2026/12/14/russisches-verteidigungsministerium-bestatigt-waffenstillstand-zu-weihnachten-und-neujahr"
+      ],
+      "openQuestions": [
+        "Wurde die für den Abend des 23. Dezember 2026 vereinbarte erste Weihnachtswaffenruhe trotz der vorangegangenen Angriffe eingehalten?",
+        "Wie hoch ist die tatsächliche, unabhängig bestätigte Zahl der Verletzten in Kiew – ein Bericht nennt im selben Artikel sowohl 18 als auch sechs Verletzte für offenbar unterschiedliche Teilschäden?",
+        "Lässt sich die von DTEK gemeldete Zahl von über 330.000 betroffenen Haushalten unabhängig bestätigen, und wie schnell wird die Stromversorgung wiederhergestellt?",
+        "Kam es zu dem von der ukrainischen Luftwaffe befürchteten Marschflugkörperangriff auf Saporischschja oder andere Ziele?",
+        "Liegt inzwischen eine offizielle russische Stellungnahme zu den Angriffen auf Kiew und Saporischschja vom 23. Dezember 2026 vor?",
+        "Steigt die Opferzahl in Saporischschja über die gemeldeten sieben Toten hinaus, und lässt sie sich unabhängig vom örtlichen Zivilschutz bestätigen?"
+      ],
+      "sensitivity": "high",
+      "doNotRedraftBefore": "2026-12-24T11:23:58.312Z",
+      "doNotUpdateBefore": "2026-12-23T17:23:58.312Z",
+      "pendingOutcome": "Ob die für den Abend des 23. Dezember 2026 vereinbarte erste Weihnachtswaffenruhe trotz der vorangegangenen Angriffe eingehalten wird und ob sich die gemeldeten Opfer-, Verletzten- und Schadenszahlen unabhängig bestätigen lassen, ist offen.",
+      "pendingOutcomeUntil": "2026-12-25T11:23:58.312Z",
+      "echoPublishers": {
+        "orf": "2026-12-23T11:23:59.561Z",
+        "diepresse": "2026-12-23T11:23:59.929Z",
+        "kurier": "2026-12-23T11:23:59.212Z",
+        "apa": "2026-12-22T19:13:27.900Z"
+      },
+      "resonanceLevel": 4,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-23T11:23:58.312Z"
+    },
+    "clint-eastwood-tod-dezember-2026": {
+      "canonicalTitle": "Clint Eastwood ist im Alter von 96 Jahren gestorben",
+      "slug": "clint-eastwood-tod-dezember-2026",
+      "firstSeenAt": "2026-12-23T11:23:58.312Z",
+      "lastUpdatedAt": "2026-12-23T11:23:58.312Z",
+      "status": "published",
+      "articlePath": "src/content/articles/clint-eastwood-tod-dezember-2026.mdx",
+      "researchPath": "data/ai-news/research/2026-12-23/clint-eastwood-tod-dezember-2026.json",
+      "sourceUrls": [
+        "https://orf.at/stories/3441773",
+        "https://orf.at/stories/3451820",
+        "https://salzburg.orf.at/stories/3384847",
+        "https://www.diepresse.com/41574209/hollywoodstar-clint-eastwood-ist-tot",
+        "https://kurier.at/kultur/clint-eastwood-tot-gestorben-nachruf-hollywood-schwarzenegger/403215080",
+        "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"
+      ],
+      "openQuestions": [
+        "Wann und in welcher Form eine öffentliche Trauerfeier stattfindet, ist aus den vorliegenden Quellen nicht ersichtlich.",
+        "Weiterführende Reaktionen aus internationaler Politik und Filmbranche liegen im Cluster bislang nur vereinzelt vor.",
+        "Die genaue Zählweise seiner Oscar-Auszeichnungen variiert leicht zwischen Medien, je nachdem ob eine frühere Ehrenauszeichnung mitgerechnet wird."
+      ],
+      "sensitivity": "low",
+      "doNotRedraftBefore": "2026-12-24T11:23:58.312Z",
+      "doNotUpdateBefore": "2026-12-23T17:23:58.312Z",
+      "echoPublishers": {
+        "orf": "2026-12-23T11:23:59.574Z",
+        "diepresse": "2026-12-23T11:24:00.767Z",
+        "kurier": "2026-12-23T11:23:59.198Z"
+      },
+      "resonanceLevel": 3,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-23T11:23:58.312Z"
+    },
+    "viktoria-gass-cfo-burgenland-energie-2027": {
+      "canonicalTitle": "Viktoria Gass wird neue Finanzvorständin der Burgenland Energie AG",
+      "slug": "viktoria-gass-cfo-burgenland-energie-2027",
+      "firstSeenAt": "2026-12-23T11:23:58.312Z",
+      "lastUpdatedAt": "2026-12-23T11:23:58.312Z",
+      "status": "published",
+      "articlePath": "src/content/articles/viktoria-gass-cfo-burgenland-energie-2027.mdx",
+      "researchPath": "data/ai-news/research/2026-12-23/viktoria-gass-cfo-burgenland-energie-2027.json",
+      "sourceUrls": [
+        "https://burgenland.orf.at/stories/3384853",
+        "https://www.derstandard.at/story/3000000355694/viktoria-gass-wird-neue-cfo-der-burgenland-energie",
+        "https://www.ots.at/presseaussendung/OTS_20261223_OTS0011/burgenland-energie-ag-aufsichtsrat-bestellt-dr-viktoria-gass-zur-neuen-finanzvorstaendin",
+        "https://www.ots.at/presseaussendung/EQS_20261223_EQS0005/eqs-adhoc-burgenland-holding-ag-der-cfo-der-burgenland-energie-ag-an-der-die-burgenland-holding-ag-49-haelt-wird-neu-besetzt"
+      ],
+      "openQuestions": [
+        "Wie begründet der Aufsichtsrat die Auswahl von Gass im Detail über allgemeine Kompetenzzuschreibungen hinaus?",
+        "Welche konkreten strategischen Schwerpunkte plant Gass für ihre Amtszeit ab April 2027?",
+        "Wie äußert sich der scheidende CFO Reinhard Czerny selbst zu seinem Abschied?"
+      ],
+      "sensitivity": "low",
+      "doNotRedraftBefore": "2026-12-24T11:23:58.312Z",
+      "doNotUpdateBefore": "2026-12-23T17:23:58.312Z",
+      "echoPublishers": {
+        "orf": "2026-12-23T11:23:59.574Z",
+        "derstandard": "2026-12-23T11:23:58.966Z",
+        "apa": "2026-12-23T11:23:59.191Z"
+      },
+      "resonanceLevel": 3,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-23T11:23:58.312Z"
     }
   }
 }
