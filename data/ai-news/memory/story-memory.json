@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T18:57:21.813Z",
+  "updatedAt": "2026-12-25T00:22:59.551Z",
   "stories": {
     "causa-ruck-keine-ermittlungen-ludwig-dezember-2026": {
       "canonicalTitle": "Causa Ruck: Staatsanwaltschaft nimmt keine Ermittlungen gegen Bürgermeister Ludwig auf",
@@ -2559,7 +2559,6 @@
       "doNotRedraftBefore": "2026-12-25T11:23:15.293Z",
       "doNotUpdateBefore": "2026-12-24T17:23:15.293Z",
       "echoPublishers": {
-        "derstandard": "2026-12-23T18:57:28.552Z",
         "diepresse": "2026-12-24T00:12:43.600Z",
         "kurier": "2026-12-24T11:23:19.642Z"
       },
@@ -3025,8 +3024,6 @@
       "sensitivity": "high",
       "doNotRedraftBefore": "2026-12-23T19:13:24.116Z",
       "doNotUpdateBefore": "2026-12-23T01:13:24.116Z",
-      "pendingOutcome": "Nächster erwarteter Schritt ist die weitere strafrechtliche Behandlung des Falls, etwa eine mögliche Anklageerhebung oder ein Haftprüfungstermin für Aleksandar Šapić.",
-      "pendingOutcomeUntil": "2026-12-24T19:13:24.116Z",
       "echoPublishers": {},
       "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
@@ -3061,35 +3058,41 @@
       "resonanceMeasuredAt": "2026-12-24T00:12:39.143Z"
     },
     "hackerangriff-journalistendatenbank-frankreich-dezember-2026": {
-      "canonicalTitle": "Hackerangriff auf französische Journalisten-Datenbank: Daten von rund 35.000 Medienschaffenden gestohlen",
+      "canonicalTitle": "Hackerangriff auf französische Journalisten-Datenbank: Verdächtiger festgenommen, CCIJP spricht von fast 157.000 betroffenen Konten",
       "slug": "hackerangriff-journalistendatenbank-frankreich-dezember-2026",
       "firstSeenAt": "2026-12-23T00:24:25.769Z",
-      "lastUpdatedAt": "2026-12-23T00:24:25.769Z",
+      "lastUpdatedAt": "2026-12-25T00:06:46.938Z",
       "status": "published",
       "articlePath": "src/content/articles/hackerangriff-journalistendatenbank-frankreich-dezember-2026.mdx",
-      "researchPath": "data/ai-news/research/2026-12-23/hackerangriff-journalistendatenbank-frankreich-dezember-2026.json",
+      "researchPath": "data/ai-news/research/2026-12-25/hackerangriff-journalistendatenbank-frankreich-dezember-2026-update-000.json",
       "sourceUrls": [
         "https://orf.at/stories/3451807",
         "https://www.derstandard.at/story/3000000355664/hackerangriff-auf-datenbank-von-journalisten-in-frankreich",
-        "https://www.kleinezeitung.at/artikel/41574179/hackerangriff-auf-journalisten-datenbank-in-frankreich"
+        "https://www.kleinezeitung.at/artikel/41574179/hackerangriff-auf-journalisten-datenbank-in-frankreich",
+        "https://www.derstandard.at/story/3000000355850/festnahme-nach-cyberangriff-auf-journalisten-datenbank-in-frankreich",
+        "https://orf.at/stories/3451910"
       ],
       "openQuestions": [
-        "Wann genau erfolgte der Hackerangriff, und über welche Schwachstelle gelangten die Angreifer in die CCIJP-Datenbank?",
-        "Werden die erbeuteten Daten im Darknet oder anderswo zum Verkauf angeboten?",
-        "Haben sich französische oder europäische Datenschutzbehörden (etwa CNIL) bereits mit dem Fall befasst?",
+        "Wie erklärt sich die Differenz zwischen der ursprünglich gemeldeten Zahl von rund 35.000 und der späteren CCIJP-Angabe von fast 157.000 betroffenen Konten?",
+        "Wer ist der festgenommene Verdächtige, was ist sein Motiv, und handelte er allein oder als Teil einer Gruppe?",
+        "Über welche Schwachstelle gelangten die Angreifer in die CCIJP-Datenbank, und wann genau geschah dies?",
+        "Werden die erbeuteten Daten im Darknet oder anderswo zum Verkauf angeboten oder bereits verbreitet?",
+        "Haben sich französische oder europäische Datenschutzbehörden (etwa CNIL) mit dem Fall befasst?",
         "Gibt es neben Reporter ohne Grenzen weitere Stellungnahmen von Journalistenverbänden oder Gewerkschaften?",
-        "Bekennt sich inzwischen eine Täter-Gruppe zu dem Angriff?"
+        "Wird gegen den Verdächtigen Anklage erhoben, und wie geht das Verfahren weiter?"
       ],
       "sensitivity": "high",
-      "doNotRedraftBefore": "2026-12-24T00:24:25.769Z",
-      "doNotUpdateBefore": "2026-12-23T06:24:25.769Z",
+      "doNotRedraftBefore": "2026-12-26T00:06:46.938Z",
+      "doNotUpdateBefore": "2026-12-25T06:06:46.938Z",
+      "pendingOutcome": "Weitere Ermittlungsergebnisse zu Identität, Motiv und möglicher Anklage des festgenommenen Verdächtigen sowie eine Klärung der Diskrepanz zwischen den Zahlen 35.000 und 157.000 betroffener Konten.",
+      "pendingOutcomeUntil": "2026-12-27T00:06:46.938Z",
       "echoPublishers": {
         "orf": "2026-12-24T00:12:41.456Z",
         "derstandard": "2026-12-24T11:23:20.796Z"
       },
-      "resonanceLevel": 2,
+      "resonanceLevel": 3,
       "resonanceSource": "triage",
-      "resonanceMeasuredAt": "2026-12-24T11:23:15.293Z"
+      "resonanceMeasuredAt": "2026-12-25T00:06:46.938Z"
     },
     "kiew-grossangriff-stromausfall-vor-weihnachtswaffenruhe-dezember-2026": {
       "canonicalTitle": "Kurz vor Weihnachtswaffenruhe: Russischer Großangriff auf Kiew – Stromausfall und Brand am IKRK-Sitz",
@@ -3129,7 +3132,6 @@
       "pendingOutcome": "Ob die ab 24. Dezember 2026 vereinbarte erste Weihnachtswaffenruhe eingehalten wird und ob Russland oder das IKRK auf den Angriff auf den Rotkreuz-Sitz sowie auf das beschädigte kanadische Diplomatengebäude reagieren, ist noch offen.",
       "pendingOutcomeUntil": "2026-12-25T11:23:58.312Z",
       "echoPublishers": {
-        "diepresse": "2026-12-23T18:57:27.438Z",
         "kurier": "2026-12-24T00:12:43.353Z",
         "kleinezeitung": "2026-12-24T00:12:44.924Z",
         "derstandard": "2026-12-24T00:12:42.894Z"
@@ -3168,13 +3170,11 @@
       "pendingOutcome": "Ob und wann eine öffentliche Trauerfeier für Clint Eastwood stattfindet und ob noch weitere offizielle Reaktionen aus internationaler Politik und Filmbranche folgen, ist weiterhin offen.",
       "pendingOutcomeUntil": "2026-12-25T18:57:22.927Z",
       "echoPublishers": {
-        "kurier": "2026-12-23T18:57:27.032Z",
-        "apa": "2026-12-23T18:57:26.817Z",
         "arstechnica": "2026-12-24T00:12:44.191Z"
       },
-      "resonanceLevel": 5,
-      "resonanceSource": "triage",
-      "resonanceMeasuredAt": "2026-12-23T18:57:22.927Z"
+      "resonanceLevel": 1,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-25T00:06:46.938Z"
     },
     "viktoria-gass-cfo-burgenland-energie-2027": {
       "canonicalTitle": "Viktoria Gass wird neue Finanzvorständin der Burgenland Energie AG",
@@ -3226,9 +3226,7 @@
       "sensitivity": "low",
       "doNotRedraftBefore": "2026-12-24T18:57:22.927Z",
       "doNotUpdateBefore": "2026-12-24T00:57:22.927Z",
-      "echoPublishers": {
-        "derstandard": "2026-12-23T18:57:26.662Z"
-      },
+      "echoPublishers": {},
       "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
       "resonanceMeasuredAt": "2026-12-24T18:40:16.622Z"
@@ -3261,9 +3259,6 @@
       "pendingOutcome": "Offen bleibt, ob der vollständige Fahrplan veröffentlicht wird, ob Lapid tatsächlich zu einem EU-Außenminister-Treffen eingeladen wird und wie sich die Lage im Gazastreifen sowie die israelische Reaktion auf die Vorwürfe des Gesundheitsministeriums weiterentwickeln.",
       "pendingOutcomeUntil": "2026-12-26T11:23:15.293Z",
       "echoPublishers": {
-        "orf": "2026-12-23T18:57:24.794Z",
-        "derstandard": "2026-12-23T18:57:26.755Z",
-        "kurier": "2026-12-23T18:57:27.041Z",
         "kleinezeitung": "2026-12-24T11:23:19.949Z"
       },
       "resonanceLevel": 4,
@@ -3294,15 +3289,10 @@
       "sensitivity": "medium",
       "doNotRedraftBefore": "2026-12-25T00:12:39.143Z",
       "doNotUpdateBefore": "2026-12-24T06:12:39.143Z",
-      "echoPublishers": {
-        "derstandard": "2026-12-23T18:57:26.688Z",
-        "diepresse": "2026-12-23T18:57:27.438Z",
-        "kurier": "2026-12-23T18:57:27.054Z",
-        "kleinezeitung": "2026-12-23T18:57:28.216Z"
-      },
-      "resonanceLevel": 4,
+      "echoPublishers": {},
+      "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-24T18:40:16.622Z"
+      "resonanceMeasuredAt": "2026-12-25T00:06:46.938Z"
     },
     "paraguay-klimanotstand-ueberschwemmungen-dezember-2026": {
       "canonicalTitle": "Paraguay ruft wegen Überschwemmungen landesweiten Klimanotstand aus",
@@ -3329,14 +3319,10 @@
       "doNotUpdateBefore": "2026-12-24T06:12:39.143Z",
       "pendingOutcome": "Weitere Entwicklung des Flusspegels in Asunción sowie mögliche Aktualisierung der Opfer- und Betroffenenzahlen durch die paraguayischen Katastrophenschutzbehörden.",
       "pendingOutcomeUntil": "2026-12-26T00:12:39.143Z",
-      "echoPublishers": {
-        "derstandard": "2026-12-23T18:57:26.755Z",
-        "diepresse": "2026-12-23T18:57:27.438Z",
-        "kurier": "2026-12-23T18:57:27.041Z"
-      },
-      "resonanceLevel": 3,
+      "echoPublishers": {},
+      "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-24T18:40:16.622Z"
+      "resonanceMeasuredAt": "2026-12-25T00:06:46.938Z"
     },
     "pakistan-anschlag-trauergesellschaft-khyber-dezember-2026": {
       "canonicalTitle": "Anschlag auf Trauergesellschaft in Pakistan: mindestens 27 Tote",
@@ -3480,6 +3466,92 @@
         "Aussage von Lisa Totzauer selbst",
         "Zweite unabhängige Medienquelle außer derstandard",
         "Kontext der internen ORF-Spannungen (Bezug zu Thurnher-Amtszeit oder Übergangsprozess)"
+      ],
+      "sensitivity": "high"
+    },
+    "karner-vfgh-mutlos-kritik-dezember-2026": {
+      "canonicalTitle": "Karner nennt VfGH-Erkenntnis zur Messengerüberwachung „mutlos“ – Richtervereinigung, FPÖ und Grüne widersprechen scharf",
+      "slug": "karner-vfgh-mutlos-kritik-dezember-2026",
+      "firstSeenAt": "2026-12-25T00:06:46.938Z",
+      "lastUpdatedAt": "2026-12-25T00:06:46.938Z",
+      "status": "published",
+      "articlePath": "src/content/articles/karner-vfgh-mutlos-kritik-dezember-2026.mdx",
+      "researchPath": "data/ai-news/research/2026-12-25/karner-vfgh-mutlos-kritik-dezember-2026.json",
+      "sourceUrls": [
+        "https://orf.at/stories/3451932",
+        "https://orf.at/stories/3451823",
+        "https://www.diepresse.com/41574277/innenminister-karner-kritisiert-vfgh-als-mutlos",
+        "https://kurier.at/politik/inland/gerhard-karner-oevp-neos-vfgh-messenger-ueberwachung-kritik/403215083",
+        "https://www.kleinezeitung.at/artikel/41574203/karner-kritisiert-vfgh-als-mutlos"
+      ],
+      "openQuestions": [
+        "Wie reagieren die Neos offiziell auf Karners Kritik am VfGH und auf seine Ankündigung eines neuen Entwurfs?",
+        "Wie sieht der für das erste Quartal 2027 angekündigte überarbeitete Gesetzentwurf inhaltlich aus?",
+        "Reagiert Karner noch auf die Kritik von Richtervereinigung, FPÖ und Grünen an seiner „mutlos“-Aussage?",
+        "Äußern sich weitere Verfassungsrechtler oder der VfGH selbst zu der Kontroverse?"
+      ],
+      "sensitivity": "low",
+      "doNotRedraftBefore": "2026-12-26T00:06:46.938Z",
+      "doNotUpdateBefore": "2026-12-25T06:06:46.938Z",
+      "echoPublishers": {
+        "orf": "2026-12-24T11:23:18.787Z"
+      }
+    },
+    "anschlagsplaene-lula-amtseinfuehrung-jaenner-2027": {
+      "canonicalTitle": "Brasilien ermittelt gegen mutmaßliche Anschlagspläne vor Lulas Amtseinführung",
+      "slug": "anschlagsplaene-lula-amtseinfuehrung-jaenner-2027",
+      "firstSeenAt": "2026-12-25T00:06:46.938Z",
+      "lastUpdatedAt": "2026-12-25T00:06:46.938Z",
+      "status": "published",
+      "articlePath": "src/content/articles/anschlagsplaene-lula-amtseinfuehrung-jaenner-2027.mdx",
+      "researchPath": "data/ai-news/research/2026-12-25/anschlagsplaene-lula-amtseinfuehrung-jaenner-2027.json",
+      "sourceUrls": [
+        "https://www.derstandard.at/story/3000000355859/anschl228ge-um-lulas-amtseinf252hrung-in-brasilien-geplant",
+        "https://orf.at/stories/3451913",
+        "https://www.kleinezeitung.at/artikel/41576825/anschlaege-um-lulas-amtseinfuehrung-in-brasilien-geplant"
+      ],
+      "openQuestions": [
+        "Welche konkreten Beweise liegen den Ermittlungen gegen die 15 Verdächtigen zugrunde?",
+        "Bestätigt sich die laut CNN Brasil berichtete Absicht, Richter des Obersten Gerichtshofs zu töten, durch weitere Quellen oder offizielle Stellen?",
+        "Wer sind die Verdächtigen, und welcher konkreten extremistischen Gruppierung werden sie zugeordnet?",
+        "Welche zusätzlichen Sicherheitsvorkehrungen werden für die Amtseinführung am 5. Jänner 2027 getroffen?"
+      ],
+      "sensitivity": "high",
+      "doNotRedraftBefore": "2026-12-26T00:06:46.938Z",
+      "doNotUpdateBefore": "2026-12-25T06:06:46.938Z",
+      "pendingOutcome": "Ausgang der Ermittlungen und Sicherheitslage bei Lulas Amtseinführung am 5. Jänner 2027.",
+      "pendingOutcomeUntil": "2026-12-27T00:06:46.938Z",
+      "echoPublishers": {
+        "derstandard": "2026-12-24T11:23:20.796Z",
+        "orf": "2026-12-24T00:12:41.456Z",
+        "kleinezeitung": "2026-12-24T00:12:44.924Z"
+      },
+      "resonanceLevel": 3,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-25T00:06:46.938Z"
+    },
+    "cluster-20261223-51fbd012": {
+      "canonicalTitle": "Vampirroman soll in Mexiko Mord inspiriert haben: Verfahren gegen Autor vom Tisch",
+      "slug": "cluster-20261223-51fbd012",
+      "firstSeenAt": "2026-12-25T00:06:46.938Z",
+      "lastUpdatedAt": "2026-12-25T00:06:46.938Z",
+      "status": "noted",
+      "sourceUrls": [
+        "https://www.derstandard.at/story/3000000355814/vampirroman-soll-mord-inspiriert-haben-verfahren-gegen-autor-vom-tisch",
+        "https://www.diepresse.com/41576604/vampirroman-als-anstiftung-zum-mord-verfahren-gegen-autor-vom-tisch",
+        "https://www.derstandard.at/story/3000000355642/vampirroman-soll-mord-inspiriert-haben-autor-festgenommen",
+        "https://www.diepresse.com/41573864/ein-vampirroman-soll-zu-einem-mord-inspiriert-haben-nun-wurde-der-autor-festgenommen",
+        "https://kurier.at/chronik/welt/vampirroman-autor-mord-festnahme-mexiko/403215052",
+        "https://kurier.at/chronik/welt/vampirroman-autor-mord-festnahme-mexiko/403215052",
+        "https://www.kleinezeitung.at/artikel/41573798/vampirroman-soll-mord-inspiriert-haben-autor-festgenommen",
+        "https://www.diepresse.com/41573864/ein-vampirroman-soll-zu-einem-mord-inspiriert-haben-nun-wurde-der-autor-festgenommen"
+      ],
+      "openQuestions": [
+        "Reaktionen internationaler Schriftstellerverbände",
+        "Details zur Mordtat und zum Verdächtigen",
+        "Ausführliche Begründung der Anklagebehörde für Rückziehung",
+        "Stellungnahmen österreichischer und europäischer Autoren",
+        "Kontext: Häufigkeit von Autorenverfolgung in Mexiko wegen ihrer Werke"
       ],
       "sensitivity": "high"
     }
