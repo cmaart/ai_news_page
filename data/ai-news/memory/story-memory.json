@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T15:57:24.028Z",
+  "updatedAt": "2026-12-25T21:29:17.227Z",
   "stories": {
     "causa-ruck-keine-ermittlungen-ludwig-dezember-2026": {
       "canonicalTitle": "Causa Ruck: Staatsanwaltschaft nimmt keine Ermittlungen gegen Bürgermeister Ludwig auf",
@@ -3158,8 +3158,6 @@
       "sensitivity": "medium",
       "doNotRedraftBefore": "2026-12-24T18:57:22.927Z",
       "doNotUpdateBefore": "2026-12-24T00:57:22.927Z",
-      "pendingOutcome": "Ob und wann eine öffentliche Trauerfeier für Clint Eastwood stattfindet und ob noch weitere offizielle Reaktionen aus internationaler Politik und Filmbranche folgen, ist weiterhin offen.",
-      "pendingOutcomeUntil": "2026-12-25T18:57:22.927Z",
       "echoPublishers": {},
       "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
@@ -3256,15 +3254,16 @@
       "canonicalTitle": "Cyberangriff auf Kelag: Bis zu 240.000 Kundendatensätze betroffen",
       "slug": "kelag-cyberangriff-kundendaten-dezember-2026",
       "firstSeenAt": "2026-12-24T00:12:39.143Z",
-      "lastUpdatedAt": "2026-12-24T00:12:39.143Z",
+      "lastUpdatedAt": "2026-12-25T21:16:47.296Z",
       "status": "published",
       "articlePath": "src/content/articles/kelag-cyberangriff-kundendaten-dezember-2026.mdx",
-      "researchPath": "data/ai-news/research/2026-12-24/kelag-cyberangriff-kundendaten-dezember-2026.json",
+      "researchPath": "data/ai-news/research/2026-12-25/kelag-cyberangriff-kundendaten-dezember-2026-update-2100.json",
       "sourceUrls": [
         "https://www.derstandard.at/story/3000000355811/cyberangriff-auf-kelag-daten-von-bis-zu-240000-kunden-betroffen",
         "https://www.diepresse.com/41576586/cyberangriff-auf-kelag-daten-von-bis-zu-240000-kunden-betroffen",
         "https://kurier.at/wirtschaft/kelag-cyberangriff-kundendaten-betroffen/403215309",
-        "https://www.kleinezeitung.at/artikel/41576570/cyberangriff-auf-kelag-bis-zu-240000-kundendatensaetze-betroffen"
+        "https://www.kleinezeitung.at/artikel/41576570/cyberangriff-auf-kelag-bis-zu-240000-kundendatensaetze-betroffen",
+        "https://www.heise.de/news/Datenklau-bei-KFC-Japan-Moeglicherweise-bis-zu-17-45-Millionen-Kunden-betroffen-11571775.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
       ],
       "openQuestions": [
         "Wie sind die Angreifer technisch in die Systeme eingedrungen?",
@@ -3274,12 +3273,16 @@
         "Welche konkreten Unterstützungsmaßnahmen bietet Kelag den betroffenen 121 Kundinnen und Kunden mit abgegriffenen Bankdaten?"
       ],
       "sensitivity": "medium",
-      "doNotRedraftBefore": "2026-12-25T00:12:39.143Z",
-      "doNotUpdateBefore": "2026-12-24T06:12:39.143Z",
-      "echoPublishers": {},
-      "resonanceLevel": 1,
-      "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-25T00:06:46.938Z"
+      "doNotRedraftBefore": "2026-12-26T21:16:47.296Z",
+      "doNotUpdateBefore": "2026-12-26T03:16:47.296Z",
+      "pendingOutcome": "Weiterhin offen: Angriffsweg und Täterschaft des Cyberangriffs, eine Stellungnahme der Datenschutzbehörde sowie etwaige weitere Reaktionen von Kelag oder RWE.",
+      "pendingOutcomeUntil": "2026-12-27T21:16:47.296Z",
+      "echoPublishers": {
+        "heise": "2026-12-25T21:16:48.544Z"
+      },
+      "resonanceLevel": 4,
+      "resonanceSource": "triage",
+      "resonanceMeasuredAt": "2026-12-25T21:16:47.296Z"
     },
     "paraguay-klimanotstand-ueberschwemmungen-dezember-2026": {
       "canonicalTitle": "Paraguay ruft wegen Überschwemmungen landesweiten Klimanotstand aus",
@@ -3350,11 +3353,11 @@
       "pendingOutcome": "Entwicklung bei der endgültigen Opferzahl, einem möglichen Bekenntnis einer Gruppe zum Anschlag sowie Ergebnis der laut Agenturbericht von Premier Sharif angeordneten Untersuchung und der berichteten Pakistan-Afghanistan-Eskalation.",
       "pendingOutcomeUntil": "2026-12-26T11:23:15.293Z",
       "echoPublishers": {
-        "diepresse": "2026-12-24T18:40:20.400Z"
+        "derstandard": "2026-12-25T21:16:48.168Z"
       },
-      "resonanceLevel": 5,
-      "resonanceSource": "triage",
-      "resonanceMeasuredAt": "2026-12-24T18:40:16.622Z"
+      "resonanceLevel": 1,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-25T21:16:47.296Z"
     },
     "meta-ki-brillen-verkaufsverbot-niederlande-dezember-2026": {
       "canonicalTitle": "Gericht in Amsterdam verhängt sofortiges Verkaufsverbot für Metas KI-Brillen",
@@ -3392,13 +3395,7 @@
       "pendingOutcome": "Ausgang von Metas Berufung gegen das Amsterdamer Verkaufsverbot sowie mögliche Auswirkungen auf die Prüfung durch die deutsche Bundesnetzagentur und auf Prölls parlamentarische Enquete bleiben offen und werden weiterverfolgt.",
       "pendingOutcomeUntil": "2026-12-26T18:40:16.622Z",
       "echoPublishers": {
-        "orf": "2026-12-24T18:40:18.894Z",
-        "derstandard": "2026-12-24T18:40:19.377Z",
-        "kleinezeitung": "2026-12-24T18:40:21.884Z",
-        "futurezone": "2026-12-24T18:40:20.792Z",
-        "heise": "2026-12-24T18:40:21.604Z",
-        "golem": "2026-12-25T15:39:49.994Z",
-        "theverge": "2026-12-24T18:40:21.107Z"
+        "golem": "2026-12-25T15:39:49.994Z"
       },
       "resonanceLevel": 5,
       "resonanceSource": "triage",
@@ -3431,7 +3428,6 @@
       "pendingOutcomeUntil": "2026-12-26T18:40:16.622Z",
       "echoPublishers": {
         "orf": "2026-12-25T15:39:49.742Z",
-        "apa": "2026-12-24T18:40:19.745Z",
         "kleinezeitung": "2026-12-25T15:39:50.061Z"
       },
       "resonanceLevel": 3,
@@ -3655,12 +3651,11 @@
         "derstandard": "2026-12-25T15:39:50.733Z",
         "kurier": "2026-12-25T15:39:49.501Z",
         "heise": "2026-12-25T15:39:49.846Z",
-        "orf": "2026-12-25T00:06:48.770Z",
-        "golem": "2026-12-24T18:40:21.736Z"
+        "orf": "2026-12-25T00:06:48.770Z"
       },
-      "resonanceLevel": 5,
+      "resonanceLevel": 4,
       "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-25T15:39:48.666Z"
+      "resonanceMeasuredAt": "2026-12-25T21:16:47.296Z"
     },
     "finnland-abschuss-russische-rakete-dezember-2026": {
       "canonicalTitle": "Finnland schoss „vermutlich“ mit Sprengstoff bestückte russische Rakete ab",
@@ -3693,7 +3688,7 @@
       "pendingOutcomeUntil": "2026-12-27T15:39:48.666Z",
       "echoPublishers": {
         "orf": "2026-12-25T15:39:49.759Z",
-        "derstandard": "2026-12-25T15:39:50.733Z",
+        "derstandard": "2026-12-25T21:16:48.223Z",
         "diepresse": "2026-12-25T15:39:49.472Z",
         "kurier": "2026-12-25T15:39:49.501Z",
         "kleinezeitung": "2026-12-25T15:39:50.061Z"
@@ -3701,6 +3696,59 @@
       "resonanceLevel": 5,
       "resonanceSource": "zaehlung",
       "resonanceMeasuredAt": "2026-12-25T15:39:48.666Z"
+    },
+    "clarence-munyai-sprinter-tod-dezember-2026": {
+      "canonicalTitle": "Südafrikanischer Sprinter Clarence Munyai mit 28 Jahren gestorben",
+      "slug": "clarence-munyai-sprinter-tod-dezember-2026",
+      "firstSeenAt": "2026-12-25T21:16:47.296Z",
+      "lastUpdatedAt": "2026-12-25T21:16:47.296Z",
+      "status": "published",
+      "articlePath": "src/content/articles/clarence-munyai-sprinter-tod-dezember-2026.mdx",
+      "researchPath": "data/ai-news/research/2026-12-25/clarence-munyai-sprinter-tod-dezember-2026.json",
+      "sourceUrls": [
+        "https://www.derstandard.at/story/3000000355903/suedafrikanischer-sprinter-starb-mit-28-jahren",
+        "https://sport.orf.at/stories/3166651"
+      ],
+      "openQuestions": [
+        "Woran ist Clarence Munyai gestorben?",
+        "Gibt es offizielle Reaktionen von World Athletics oder dem Internationalen Olympischen Komitee?",
+        "Wird es eine öffentliche Trauerfeier oder weitere Stellungnahmen der Familie geben?"
+      ],
+      "sensitivity": "high",
+      "doNotRedraftBefore": "2026-12-26T21:16:47.296Z",
+      "doNotUpdateBefore": "2026-12-26T03:16:47.296Z",
+      "echoPublishers": {
+        "derstandard": "2026-12-25T21:16:48.168Z",
+        "orf": "2026-12-25T15:39:49.751Z"
+      },
+      "resonanceLevel": 2,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-25T21:16:47.296Z"
+    },
+    "skiunfall-weissensee-schneelanze-dezember-2026": {
+      "canonicalTitle": "36-jähriger Skifahrer nach Sturz am Weißensee reanimiert",
+      "slug": "skiunfall-weissensee-schneelanze-dezember-2026",
+      "firstSeenAt": "2026-12-25T21:16:47.296Z",
+      "lastUpdatedAt": "2026-12-25T21:16:47.296Z",
+      "status": "published",
+      "articlePath": "src/content/articles/skiunfall-weissensee-schneelanze-dezember-2026.mdx",
+      "researchPath": "data/ai-news/research/2026-12-25/skiunfall-weissensee-schneelanze-dezember-2026.json",
+      "sourceUrls": [
+        "https://www.kleinezeitung.at/artikel/41577199/skifahrer-musste-nach-unfall-noch-auf-der-piste-reanimiert-werden",
+        "https://kaernten.orf.at/stories/3385027",
+        "https://kurier.at/chronik/kaernten/weissensee-skigebiet-kaernten-deutscher-schneelanze-verletzt-unfall/403215416"
+      ],
+      "openQuestions": [
+        "Wie es dem verletzten Mann nach der Einlieferung ins Klinikum Klagenfurt aktuell geht, ist nicht bekannt.",
+        "Die genaue Ursache, warum der Skifahrer über den Pistenrand geriet, ist laut vorliegenden Quellen ungeklärt.",
+        "Ob Polizei, Rettungsdienste oder das Skigebiet Weißensee den Vorfall offiziell kommentieren oder Konsequenzen für die Pistensicherung ziehen, ist offen."
+      ],
+      "sensitivity": "high",
+      "doNotRedraftBefore": "2026-12-26T21:16:47.296Z",
+      "doNotUpdateBefore": "2026-12-26T03:16:47.296Z",
+      "echoPublishers": {
+        "kleinezeitung": "2026-12-25T15:39:50.061Z"
+      }
     }
   }
 }
