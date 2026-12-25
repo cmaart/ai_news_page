@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T06:06:35.286Z",
+  "updatedAt": "2026-12-25T15:57:24.028Z",
   "stories": {
     "causa-ruck-keine-ermittlungen-ludwig-dezember-2026": {
       "canonicalTitle": "Causa Ruck: Staatsanwaltschaft nimmt keine Ermittlungen gegen Bürgermeister Ludwig auf",
@@ -2559,12 +2559,12 @@
       "doNotRedraftBefore": "2026-12-25T11:23:15.293Z",
       "doNotUpdateBefore": "2026-12-24T17:23:15.293Z",
       "echoPublishers": {
-        "kurier": "2026-12-24T11:23:19.642Z",
+        "kurier": "2026-12-25T15:39:49.506Z",
         "kleinezeitung": "2026-12-25T05:52:52.255Z"
       },
-      "resonanceLevel": 4,
-      "resonanceSource": "triage",
-      "resonanceMeasuredAt": "2026-12-24T11:23:15.293Z"
+      "resonanceLevel": 2,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-25T15:39:48.666Z"
     },
     "portugal-pandur-radpanzer-oesterreich-dezember-2026": {
       "canonicalTitle": "Portugal plant Milliardendeal für Pandur-Radpanzer aus Österreich",
@@ -3086,9 +3086,7 @@
       "doNotUpdateBefore": "2026-12-25T06:06:46.938Z",
       "pendingOutcome": "Weitere Ermittlungsergebnisse zu Identität, Motiv und möglicher Anklage des festgenommenen Verdächtigen sowie eine Klärung der Diskrepanz zwischen den Zahlen 35.000 und 157.000 betroffener Konten.",
       "pendingOutcomeUntil": "2026-12-27T00:06:46.938Z",
-      "echoPublishers": {
-        "derstandard": "2026-12-24T11:23:20.796Z"
-      },
+      "echoPublishers": {},
       "resonanceLevel": 3,
       "resonanceSource": "triage",
       "resonanceMeasuredAt": "2026-12-25T00:06:46.938Z"
@@ -3128,8 +3126,6 @@
       "sensitivity": "high",
       "doNotRedraftBefore": "2026-12-24T18:57:22.927Z",
       "doNotUpdateBefore": "2026-12-24T00:57:22.927Z",
-      "pendingOutcome": "Ob die ab 24. Dezember 2026 vereinbarte erste Weihnachtswaffenruhe eingehalten wird und ob Russland oder das IKRK auf den Angriff auf den Rotkreuz-Sitz sowie auf das beschädigte kanadische Diplomatengebäude reagieren, ist noch offen.",
-      "pendingOutcomeUntil": "2026-12-25T11:23:58.312Z",
       "echoPublishers": {},
       "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
@@ -3251,12 +3247,10 @@
       "doNotUpdateBefore": "2026-12-24T17:23:15.293Z",
       "pendingOutcome": "Offen bleibt, ob der vollständige Fahrplan veröffentlicht wird, ob Lapid tatsächlich zu einem EU-Außenminister-Treffen eingeladen wird und wie sich die Lage im Gazastreifen sowie die israelische Reaktion auf die Vorwürfe des Gesundheitsministeriums weiterentwickeln.",
       "pendingOutcomeUntil": "2026-12-26T11:23:15.293Z",
-      "echoPublishers": {
-        "kleinezeitung": "2026-12-24T11:23:19.949Z"
-      },
-      "resonanceLevel": 4,
-      "resonanceSource": "triage",
-      "resonanceMeasuredAt": "2026-12-24T11:23:15.293Z"
+      "echoPublishers": {},
+      "resonanceLevel": 1,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-25T15:39:48.666Z"
     },
     "kelag-cyberangriff-kundendaten-dezember-2026": {
       "canonicalTitle": "Cyberangriff auf Kelag: Bis zu 240.000 Kundendatensätze betroffen",
@@ -3356,11 +3350,7 @@
       "pendingOutcome": "Entwicklung bei der endgültigen Opferzahl, einem möglichen Bekenntnis einer Gruppe zum Anschlag sowie Ergebnis der laut Agenturbericht von Premier Sharif angeordneten Untersuchung und der berichteten Pakistan-Afghanistan-Eskalation.",
       "pendingOutcomeUntil": "2026-12-26T11:23:15.293Z",
       "echoPublishers": {
-        "orf": "2026-12-24T11:23:18.787Z",
-        "derstandard": "2026-12-24T11:23:20.796Z",
-        "kleinezeitung": "2026-12-24T11:23:20.635Z",
-        "diepresse": "2026-12-24T18:40:20.400Z",
-        "kurier": "2026-12-24T11:23:19.633Z"
+        "diepresse": "2026-12-24T18:40:20.400Z"
       },
       "resonanceLevel": 5,
       "resonanceSource": "triage",
@@ -3370,10 +3360,10 @@
       "canonicalTitle": "Gericht in Amsterdam verhängt sofortiges Verkaufsverbot für Metas KI-Brillen",
       "slug": "meta-ki-brillen-verkaufsverbot-niederlande-dezember-2026",
       "firstSeenAt": "2026-12-24T18:40:16.622Z",
-      "lastUpdatedAt": "2026-12-24T18:40:16.622Z",
+      "lastUpdatedAt": "2026-12-25T15:39:48.666Z",
       "status": "published",
       "articlePath": "src/content/articles/meta-ki-brillen-verkaufsverbot-niederlande-dezember-2026.mdx",
-      "researchPath": "data/ai-news/research/2026-12-24/meta-ki-brillen-verkaufsverbot-niederlande-dezember-2026.json",
+      "researchPath": "data/ai-news/research/2026-12-25/meta-ki-brillen-verkaufsverbot-niederlande-dezember-2026-update-1500.json",
       "sourceUrls": [
         "https://orf.at/stories/3451946",
         "https://www.derstandard.at/story/3000000355863/gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden",
@@ -3381,30 +3371,38 @@
         "https://futurezone.at/produkte/verkaufsstopp-fuer-meta-smart-glasses-ki-brillen-in-den-niederlanden-gericht/403215405",
         "https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
         "https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html",
-        "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/10/proell-zu-smartglasses.html"
+        "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/10/proell-zu-smartglasses.html",
+        "https://www.golem.de/news/gericht-verkauf-von-metas-smart-glasses-in-niederlanden-verboten-2612-216726.html",
+        "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+        "https://www.ris.bka.gv.at/Dokumente/Bvwg/BVWGT_20260803_W224_2346501_1_00/BVWGT_20260803_W224_2346501_1_00.pdf",
+        "https://wien.orf.at/stories/3374958/",
+        "https://www.deskmodder.de/blog/2026/08/15/meta-smart-glasses-bundesnetzagentur-sieht-derzeit-keinen-grund-fuer-ein-verbot/"
       ],
       "openQuestions": [
         "Wie entscheidet die Berufungsinstanz über Metas Einspruch, und bleibt das Verkaufsverbot bis dahin in Kraft?",
         "Setzt Meta den Verkaufsstopp in den Niederlanden tatsächlich sofort um, oder verkaufen Drittanbieter die Brillen vorerst weiter?",
-        "Beeinflusst das niederländische Urteil die parallel laufende Prüfung eines möglichen Verkaufsverbots durch die deutsche Bundesnetzagentur?",
+        "Beeinflusst das niederländische Urteil die Haltung der deutschen Bundesnetzagentur, die zuletzt im Spätsommer 2026 keinen ausreichenden Grund für ein Verkaufsverbot sah?",
         "Welche konkreten Inhalte und welchen Zeitplan hat die von Pröll angekündigte parlamentarische Enquete zu Smart Glasses in Österreich?",
-        "Zieht die niederländische Entscheidung weitere Verfahren oder Verbote in anderen EU-Staaten nach sich?"
+        "Zieht die niederländische Entscheidung weitere Verfahren oder Verbote in anderen EU-Staaten nach sich?",
+        "Führt die von Bildungsminister Wiederkehr angekündigte Prüfung zu einem tatsächlichen, bundesweiten Verbot von Smartbrillen an österreichischen Schulen?"
       ],
       "sensitivity": "high",
-      "doNotRedraftBefore": "2026-12-25T18:40:16.622Z",
-      "doNotUpdateBefore": "2026-12-25T00:40:16.622Z",
-      "pendingOutcome": "Ausgang von Metas Berufung gegen das niederländische Verkaufsverbot sowie mögliche Auswirkungen auf Regulierungsentscheidungen in anderen europäischen Ländern, darunter Österreich und Deutschland.",
+      "doNotRedraftBefore": "2026-12-26T15:39:48.666Z",
+      "doNotUpdateBefore": "2026-12-25T21:39:48.666Z",
+      "pendingOutcome": "Ausgang von Metas Berufung gegen das Amsterdamer Verkaufsverbot sowie mögliche Auswirkungen auf die Prüfung durch die deutsche Bundesnetzagentur und auf Prölls parlamentarische Enquete bleiben offen und werden weiterverfolgt.",
       "pendingOutcomeUntil": "2026-12-26T18:40:16.622Z",
       "echoPublishers": {
         "orf": "2026-12-24T18:40:18.894Z",
         "derstandard": "2026-12-24T18:40:19.377Z",
         "kleinezeitung": "2026-12-24T18:40:21.884Z",
         "futurezone": "2026-12-24T18:40:20.792Z",
-        "heise": "2026-12-24T18:40:21.604Z"
+        "heise": "2026-12-24T18:40:21.604Z",
+        "golem": "2026-12-25T15:39:49.994Z",
+        "theverge": "2026-12-24T18:40:21.107Z"
       },
       "resonanceLevel": 5,
-      "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-24T18:40:16.622Z"
+      "resonanceSource": "triage",
+      "resonanceMeasuredAt": "2026-12-25T15:39:48.666Z"
     },
     "licht-ins-dunkel-spendenbilanz-weihnachten-2026": {
       "canonicalTitle": "„Licht ins Dunkel“: Österreichweit mehr als 17,8 Millionen Euro Spenden zu Weihnachten 2026",
@@ -3432,13 +3430,13 @@
       "pendingOutcome": "Ob sich die am Heiligen Abend genannte Gesamtsumme von mehr als 17,8 Millionen Euro noch erhöht, da bei „Licht ins Dunkel“ erfahrungsgemäß auch nach Weihnachten weiter Spenden nachgemeldet werden.",
       "pendingOutcomeUntil": "2026-12-26T18:40:16.622Z",
       "echoPublishers": {
-        "orf": "2026-12-24T18:40:19.227Z",
+        "orf": "2026-12-25T15:39:49.742Z",
         "apa": "2026-12-24T18:40:19.745Z",
-        "diepresse": "2026-12-24T11:23:19.973Z"
+        "kleinezeitung": "2026-12-25T15:39:50.061Z"
       },
       "resonanceLevel": 3,
-      "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-24T18:40:16.622Z"
+      "resonanceSource": "triage",
+      "resonanceMeasuredAt": "2026-12-25T15:39:48.666Z"
     },
     "cluster-20261224-9f077682": {
       "canonicalTitle": "Irritation im ORF-Stiftungsrat über Freistellung der Magazinchefin vor Weihnachten",
@@ -3486,9 +3484,7 @@
       "sensitivity": "low",
       "doNotRedraftBefore": "2026-12-26T00:06:46.938Z",
       "doNotUpdateBefore": "2026-12-25T06:06:46.938Z",
-      "echoPublishers": {
-        "orf": "2026-12-24T11:23:18.787Z"
-      }
+      "echoPublishers": {}
     },
     "anschlagsplaene-lula-amtseinfuehrung-jaenner-2027": {
       "canonicalTitle": "Brasilien ermittelt gegen mutmaßliche Anschlagspläne vor Lulas Amtseinführung",
@@ -3514,9 +3510,7 @@
       "doNotUpdateBefore": "2026-12-25T06:06:46.938Z",
       "pendingOutcome": "Ausgang der Ermittlungen und Sicherheitslage bei Lulas Amtseinführung am 5. Jänner 2027.",
       "pendingOutcomeUntil": "2026-12-27T00:06:46.938Z",
-      "echoPublishers": {
-        "derstandard": "2026-12-24T11:23:20.796Z"
-      },
+      "echoPublishers": {},
       "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
       "resonanceMeasuredAt": "2026-12-25T05:52:48.730Z"
@@ -3615,9 +3609,98 @@
       "sensitivity": "high",
       "doNotRedraftBefore": "2026-12-26T05:52:48.730Z",
       "doNotUpdateBefore": "2026-12-25T11:52:48.730Z",
+      "echoPublishers": {}
+    },
+    "us-chip-exportkontrollen-china-trump-dezember-2026": {
+      "canonicalTitle": "US-Kongress beschließt schärfere Chip-Exportkontrollen gegen China, Trump kündigt Unterschrift an",
+      "slug": "us-chip-exportkontrollen-china-trump-dezember-2026",
+      "firstSeenAt": "2026-12-25T15:39:48.666Z",
+      "lastUpdatedAt": "2026-12-25T15:39:48.666Z",
+      "status": "published",
+      "articlePath": "src/content/articles/us-chip-exportkontrollen-china-trump-dezember-2026.mdx",
+      "researchPath": "data/ai-news/research/2026-12-25/us-chip-exportkontrollen-china-trump-dezember-2026.json",
+      "sourceUrls": [
+        "https://www.derstandard.at/story/3000000355887/keine-weihnachtsruhe-im-ki-wettruesten-china-droht-bei-neuen-us-beschraenkungen-fuer-chips-mit-gegenmassnahmen-und-chaos",
+        "https://www.derstandard.at/story/3000000355885/china-droht-den-usa-trump-will-doch-exportkontrollen-fuer-ki-chips",
+        "https://kurier.at/politik/ausland/usa-eu-bruessel-von-der-leyen-asml-nvidia-china/403215124",
+        "https://kurier.at/politik/ausland/usa-donald-trump-gesetz-ki-chips-china/403215440",
+        "https://www.heise.de/news/Trump-akzeptiert-KI-Chip-Exportverbote-China-droht-mit-Vergeltung-11571771.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+        "https://www.kleinezeitung.at/artikel/41573232/die-kubaner-wollen-sich-donald-trump-nicht-beugen",
+        "https://www.golem.de/news/vorhersageplattformen-usa-beschliesst-gesetz-gegen-wetten-auf-kriege-und-todesfaelle-2612-216672.html",
+        "https://orf.at/stories/3451851",
+        "https://www.derstandard.at/story/3000000355734/der-chipmarkt-bricht-ein-trump-gegen-exportverschaerfung-von-nvidia-chips-an-china",
+        "https://www.derstandard.at/story/3000000355820/moeglicher-angriff-auf-kuba-die-naechste-us-krise-ohne-konkreten-plan",
+        "https://www.diepresse.com/41574332/russland-fuehrt-krieg-gegen-deutschland-verfassungsschutz-warnt-vor-angriffen-auf-ruestungsunternehmer",
+        "https://www.kleinezeitung.at/artikel/41576198/russland-fuehrt-krieg-gegen-deutschland-verfassungsschutz-warnt-vor-auf",
+        "https://orf.at/stories/3451920",
+        "https://www.derstandard.at/story/3000000355848/botschafter-usa-planen-lng-lieferungen-f252r-45-milliarden-dollar-nach-europa",
+        "https://orf.at/stories/3451956",
+        "https://www.golem.de/news/marktwert-stark-gesunken-trump-kryptoprojekte-verlieren-8-5-milliarden-us-dollar-2612-216719.html",
+        "https://orf.at/stories/3451969",
+        "https://www.heise.de/news/Trump-akzeptiert-KI-Chip-Exportverbote-China-droht-mit-Vergeltung-11571771.html"
+      ],
+      "openQuestions": [
+        "Wann genau unterzeichnet Trump das Gesetz tatsächlich, und tritt es damit unmittelbar in Kraft?",
+        "Welche konkreten Gegenmaßnahmen plant China, und wann würden diese umgesetzt?",
+        "Wie reagiert die EU-Kommission bzw. reagieren einzelne Mitgliedstaaten offiziell und mit welchen Schritten auf die Forderung nach gleichgerichteten Exportkontrollen?",
+        "In welchem Ausmaß wäre ASML beziehungsweise die europäische Chipindustrie tatsächlich betroffen, etwa bei Wartung bereits gelieferter Anlagen in China?",
+        "Gibt es Auswirkungen auf österreichische Zulieferer oder Abnehmer der betroffenen Industrien?"
+      ],
+      "sensitivity": "medium",
+      "doNotRedraftBefore": "2026-12-26T15:39:48.666Z",
+      "doNotUpdateBefore": "2026-12-25T21:39:48.666Z",
+      "pendingOutcome": "Ob und wann Trump das Gesetz tatsächlich unterzeichnet und welche konkreten Gegenmaßnahmen China daraufhin ergreift.",
+      "pendingOutcomeUntil": "2026-12-27T15:39:48.666Z",
       "echoPublishers": {
-        "orf": "2026-12-24T11:23:18.787Z"
-      }
+        "derstandard": "2026-12-25T15:39:50.733Z",
+        "kurier": "2026-12-25T15:39:49.501Z",
+        "heise": "2026-12-25T15:39:49.846Z",
+        "orf": "2026-12-25T00:06:48.770Z",
+        "golem": "2026-12-24T18:40:21.736Z"
+      },
+      "resonanceLevel": 5,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-25T15:39:48.666Z"
+    },
+    "finnland-abschuss-russische-rakete-dezember-2026": {
+      "canonicalTitle": "Finnland schoss „vermutlich“ mit Sprengstoff bestückte russische Rakete ab",
+      "slug": "finnland-abschuss-russische-rakete-dezember-2026",
+      "firstSeenAt": "2026-12-25T15:39:48.666Z",
+      "lastUpdatedAt": "2026-12-25T15:39:48.666Z",
+      "status": "published",
+      "articlePath": "src/content/articles/finnland-abschuss-russische-rakete-dezember-2026.mdx",
+      "researchPath": "data/ai-news/research/2026-12-25/finnland-abschuss-russische-rakete-dezember-2026.json",
+      "sourceUrls": [
+        "https://orf.at/stories/3452000",
+        "https://www.derstandard.at/story/3000000355898/finnland-sieht-hinter-russischer-rakete-keinen-gezielten-angriff-noch-nicht",
+        "https://www.derstandard.at/jetzt/livebericht/3000000355878/f",
+        "https://www.diepresse.com/41577317/finnland-schiesst-mit-sprengstoff-bestueckte-russische-rakete-ab",
+        "https://kurier.at/politik/ausland/finnland-alexander-stubb-praesident-rakete-sprengstoff-russland/403215454",
+        "https://www.kleinezeitung.at/artikel/41577300/finnland-schoss-mit-sprengstoff-bestueckte-rakete-ab",
+        "https://yle.fi/a/74-20263893"
+      ],
+      "openQuestions": [
+        "Bestätigt die laufende Untersuchung den vermuteten Raketentyp KH-101 und eine Sprengstoffbeladung?",
+        "Nimmt Russland offiziell zu dem Vorfall Stellung?",
+        "Haben NATO oder EU offiziell auf den Vorfall reagiert, wie von einzelnen Quellen behauptet, aber nicht unabhängig bestätigbar?",
+        "Wird das Wrackteil geborgen, und was zeigt dessen Analyse über die tatsächliche Herkunft des Objekts?",
+        "Wie entwickelt sich die finnische Beteiligung an der integrierten Luft- und Raketenabwehr der NATO (IAMD) ab dem kommenden Jahr konkret?"
+      ],
+      "sensitivity": "high",
+      "doNotRedraftBefore": "2026-12-26T15:39:48.666Z",
+      "doNotUpdateBefore": "2026-12-25T21:39:48.666Z",
+      "pendingOutcome": "Ergebnis der laufenden finnischen Untersuchung zu Herkunft, Typ und Sprengstoffbeladung des abgeschossenen Flugobjekts sowie eine mögliche russische Stellungnahme.",
+      "pendingOutcomeUntil": "2026-12-27T15:39:48.666Z",
+      "echoPublishers": {
+        "orf": "2026-12-25T15:39:49.759Z",
+        "derstandard": "2026-12-25T15:39:50.733Z",
+        "diepresse": "2026-12-25T15:39:49.472Z",
+        "kurier": "2026-12-25T15:39:49.501Z",
+        "kleinezeitung": "2026-12-25T15:39:50.061Z"
+      },
+      "resonanceLevel": 5,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-25T15:39:48.666Z"
     }
   }
 }
