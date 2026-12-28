@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T06:21:54.860Z",
+  "updatedAt": "2026-12-28T19:12:37.190Z",
   "stories": {
     "causa-ruck-keine-ermittlungen-ludwig-dezember-2026": {
       "canonicalTitle": "Causa Ruck: Staatsanwaltschaft nimmt keine Ermittlungen gegen Bürgermeister Ludwig auf",
@@ -294,10 +294,13 @@
       "doNotUpdateBefore": "2026-12-27T05:38:18.501Z",
       "pendingOutcome": "Ob sich die wöchentlichen Protestkundgebungen gegen die Regierung Eisenkot über den dritten Samstag hinaus fortsetzen, was die für Sonntag, 27. Dezember 2026, angesetzte Krisensitzung zwischen Eisenkot und Golan zur Eskalation gewaltsamer Vorfälle ergibt und wie die Regierung langfristig auf die anhaltende Gewalt reagiert, bleibt offen.",
       "pendingOutcomeUntil": "2026-12-28T23:38:18.501Z",
-      "echoPublishers": {},
-      "resonanceLevel": 1,
-      "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-21T17:52:01.681Z"
+      "echoPublishers": {
+        "orf": "2026-12-28T18:55:29.844Z",
+        "kleinezeitung": "2026-12-28T18:55:33.006Z"
+      },
+      "resonanceLevel": 3,
+      "resonanceSource": "triage",
+      "resonanceMeasuredAt": "2026-12-28T18:55:27.824Z"
     },
     "nvidia-quartalsbericht-verschoben-huang-untersuchung-dezember-2026": {
       "canonicalTitle": "Nvidia verschiebt SEC-Quartalsbericht wegen Untersuchung gegen Firmenchef Huang",
@@ -3582,10 +3585,10 @@
       "canonicalTitle": "Trump lässt Chip-Exportkontrollgesetz gegen China ohne Unterschrift in Kraft treten",
       "slug": "us-chip-exportkontrollen-china-trump-dezember-2026",
       "firstSeenAt": "2026-12-25T15:39:48.666Z",
-      "lastUpdatedAt": "2026-12-28T06:05:44.011Z",
+      "lastUpdatedAt": "2026-12-28T18:55:27.824Z",
       "status": "published",
       "articlePath": "src/content/articles/us-chip-exportkontrollen-china-trump-dezember-2026.mdx",
-      "researchPath": "data/ai-news/research/2026-12-28/us-chip-exportkontrollen-china-trump-dezember-2026-update-600.json",
+      "researchPath": "data/ai-news/research/2026-12-28/us-chip-exportkontrollen-china-trump-dezember-2026-update-1800.json",
       "sourceUrls": [
         "https://www.derstandard.at/story/3000000355887/keine-weihnachtsruhe-im-ki-wettruesten-china-droht-bei-neuen-us-beschraenkungen-fuer-chips-mit-gegenmassnahmen-und-chaos",
         "https://www.derstandard.at/story/3000000355885/china-droht-den-usa-trump-will-doch-exportkontrollen-fuer-ki-chips",
@@ -3605,7 +3608,11 @@
         "https://www.golem.de/news/marktwert-stark-gesunken-trump-kryptoprojekte-verlieren-8-5-milliarden-us-dollar-2612-216719.html",
         "https://orf.at/stories/3451969",
         "https://www.heise.de/news/Trump-akzeptiert-KI-Chip-Exportverbote-China-droht-mit-Vergeltung-11571771.html",
-        "https://orf.at/stories/3452172"
+        "https://orf.at/stories/3452172",
+        "https://www.derstandard.at/story/3000000356027/trump-will-gesetz-zu-chip-exporten-doch-nicht-unterzeichnen-und-warnt-vor-drittem-weltkrieg",
+        "https://www.heise.de/news/Trump-will-Gesetz-zu-Chip-Exporten-doch-nicht-unterzeichnen-11572415.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+        "https://www.golem.de/news/ki-chip-exporte-nach-china-trump-lehnt-neue-exportkontrollen-ab-will-sie-aber-nicht-verhindern-2612-216755.html",
+        "https://www.heise.de/news/Trump-will-Gesetz-zu-Chip-Exporten-doch-nicht-unterzeichnen-11572415.html"
       ],
       "openQuestions": [
         "Zu welchem genauen Datum tritt das Gesetz ohne Trumps Unterschrift formal in Kraft, und ist der Vorgang damit abgeschlossen?",
@@ -3614,28 +3621,33 @@
         "In welchem Ausmaß wäre ASML beziehungsweise die europäische Chipindustrie über den „Match Act“ tatsächlich betroffen, etwa bei Wartung bereits gelieferter Anlagen in China?",
         "Wie reagiert die EU-Kommission bzw. reagieren einzelne Mitgliedstaaten offiziell und mit welchen Schritten auf die im Gesetz enthaltenen Vorgaben für Verbündete?",
         "Gibt es Auswirkungen auf österreichische Zulieferer oder Abnehmer der betroffenen Industrien?",
-        "Äußert sich Nvidia bzw. Jensen Huang offiziell zu dem parteiübergreifenden Misstrauen des Kongresses gegenüber dem Unternehmen?"
+        "Äußert sich Nvidia bzw. Jensen Huang offiziell zu dem parteiübergreifenden Misstrauen des Kongresses gegenüber dem Unternehmen?",
+        "Was genau sagte Trump zu Taiwan, in welchem Wortlaut und Kontext, und wie reagiert Taiwans Regierung offiziell darauf?",
+        "In welchem konkreten Zusammenhang und mit welchem Wortlaut warnte Trump vor einer möglichen Kriegsgefahr, und was ist damit gemeint?"
       ],
-      "sensitivity": "low",
-      "doNotRedraftBefore": "2026-12-29T06:05:44.011Z",
-      "doNotUpdateBefore": "2026-12-28T12:05:44.011Z",
-      "pendingOutcome": "Offizielle Reaktionen aus Peking, Brüssel, von ASML und Nvidia auf Trumps Entscheidung sowie das genaue Datum und die praktische Umsetzung des Inkrafttretens des Gesetzes ohne Unterschrift stehen noch aus.",
+      "sensitivity": "high",
+      "doNotRedraftBefore": "2026-12-29T18:55:27.824Z",
+      "doNotUpdateBefore": "2026-12-29T00:55:27.824Z",
+      "pendingOutcome": "Offen, ob und wann das Gesetz formal ohne Trumps Unterschrift in Kraft tritt (laut Berichten zum 1. Jänner 2027) und wie China, die EU, ASML, Nvidia sowie Taiwans Regierung offiziell auf Trumps Kurswechsel und seine Äußerungen reagieren.",
       "pendingOutcomeUntil": "2026-12-30T06:05:44.011Z",
       "echoPublishers": {
-        "orf": "2026-12-28T06:05:45.021Z"
+        "orf": "2026-12-28T06:05:45.021Z",
+        "derstandard": "2026-12-28T18:55:31.177Z",
+        "heise": "2026-12-28T18:55:33.109Z",
+        "golem": "2026-12-28T18:55:33.464Z"
       },
-      "resonanceLevel": 1,
-      "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-26T20:09:52.923Z"
+      "resonanceLevel": 4,
+      "resonanceSource": "triage",
+      "resonanceMeasuredAt": "2026-12-28T18:55:27.824Z"
     },
     "finnland-abschuss-russische-rakete-dezember-2026": {
-      "canonicalTitle": "Finnland schoss „vermutlich“ mit Sprengstoff bestückte russische Rakete ab – neue mutmaßliche Luftraumverletzung gemeldet",
+      "canonicalTitle": "Finnland: Putin räumt Eindringen russischer Rakete in Luftraum ein – zweiter Vorfall mit Militärjet weiter ungeklärt",
       "slug": "finnland-abschuss-russische-rakete-dezember-2026",
       "firstSeenAt": "2026-12-25T15:39:48.666Z",
-      "lastUpdatedAt": "2026-12-26T14:51:53.079Z",
+      "lastUpdatedAt": "2026-12-28T18:55:27.824Z",
       "status": "published",
       "articlePath": "src/content/articles/finnland-abschuss-russische-rakete-dezember-2026.mdx",
-      "researchPath": "data/ai-news/research/2026-12-26/finnland-abschuss-russische-rakete-dezember-2026-update-1400.json",
+      "researchPath": "data/ai-news/research/2026-12-28/finnland-abschuss-russische-rakete-dezember-2026-update-1800.json",
       "sourceUrls": [
         "https://orf.at/stories/3452000",
         "https://www.derstandard.at/story/3000000355898/finnland-sieht-hinter-russischer-rakete-keinen-gezielten-angriff-noch-nicht",
@@ -3646,27 +3658,43 @@
         "https://yle.fi/a/74-20263893",
         "https://www.derstandard.at/story/3000000355919/finnland-meldete-nach-abschuss-von-marschflugkoerper-erneute-russische-luftraumverletzung",
         "https://orf.at/stories/3452033",
-        "https://www.kleinezeitung.at/artikel/41577393/finnland-luftraumverletzung-durch-russischen-militaerjet"
+        "https://www.kleinezeitung.at/artikel/41577393/finnland-luftraumverletzung-durch-russischen-militaerjet",
+        "https://orf.at/stories/3452249",
+        "https://www.derstandard.at/jetzt/livebericht/3000000356010/sieben-tote-bei-russischen-drohnenangriffen-in-der-ukraine",
+        "https://kurier.at/politik/ausland/finnland-rakete-russland-putin-stubb/403215708",
+        "https://www.kleinezeitung.at/artikel/41582341/putin-russische-rakete-in-finnlands-luftraum-eingedrungen",
+        "https://www.derstandard.at/story/3000000355898/finnland-sieht-hinter-russischem-marschflugkoerperskeinen-gezielten-angriff-noch-nicht",
+        "https://orf.at/stories/3452099",
+        "https://orf.at/stories/3452155",
+        "https://www.diepresse.com/41579236/inakzeptabel-und-ernsthafte-bedrohung-moldau-protestiert-gegen-russische-drohnen-in-ihrem-luftraum",
+        "https://orf.at/stories/3452164",
+        "https://www.kleinezeitung.at/artikel/41579359/finnland-flugobjekt-war-russischer-marschflugkoerper"
       ],
       "openQuestions": [
-        "Bestätigt die laufende Untersuchung den vermuteten Raketentyp KH-101 und eine Sprengstoffbeladung des am 23. Dezember abgeschossenen Objekts?",
+        "Findet die laut Medienbericht von Putin angekündigte Untersuchung des Vorfalls statt, und wird ein Ergebnis veröffentlicht?",
+        "Bestätigt eine unabhängige Analyse den vermuteten Raketentyp KH-101 und eine Sprengstoffbeladung des am 23. Dezember abgeschossenen Objekts?",
         "Bestätigt die von Finnland eingeleitete Untersuchung, dass das russische Militärflugzeug am 25. Dezember tatsächlich die finnische Seegrenze überquert hat?",
-        "Nimmt Russland offiziell zu einem der beiden Vorfälle Stellung?",
+        "Äußert sich der Kreml über die durch das finnische Präsidialamt wiedergegebene Aussage Putins hinaus offiziell und direkt (z. B. über kremlin.ru oder TASS) zu dem Vorfall?",
         "Haben NATO oder EU offiziell und über einzelne nationale Außenministerien hinaus auf die Vorfälle reagiert?",
         "Wird das Wrackteil des Marschflugkörpers geborgen, und was zeigt dessen Analyse über die tatsächliche Herkunft des Objekts?",
         "Wie entwickelt sich die finnische Beteiligung an der integrierten Luft- und Raketenabwehr der NATO (IAMD) ab dem kommenden Jahr konkret?",
-        "Stehen der Marschflugkörper-Abschuss und die mutmaßliche Luftraumverletzung durch den Militärjet in einem erkennbaren Zusammenhang, oder handelt es sich um unabhängige Einzelvorfälle?"
+        "Stehen der Marschflugkörper-Abschuss, die mutmaßliche Luftraumverletzung durch den Militärjet und Putins Einräumung in einem erkennbaren weiteren Zusammenhang, oder bleibt es bei diesen Einzelvorgängen?"
       ],
-      "sensitivity": "medium",
-      "doNotRedraftBefore": "2026-12-27T14:51:53.079Z",
-      "doNotUpdateBefore": "2026-12-26T20:51:53.079Z",
+      "sensitivity": "high",
+      "doNotRedraftBefore": "2026-12-29T18:55:27.824Z",
+      "doNotUpdateBefore": "2026-12-29T00:55:27.824Z",
+      "pendingOutcome": "Ob eine angekündigte Untersuchung des Vorfalls durchgeführt wird und zu welchem Ergebnis sie kommt, ob der Raketentyp und eine Sprengstoffbeladung unabhängig bestätigt werden und ob sich der zweite, mutmaßliche Vorfall mit dem russischen Militärjet vom 25. Dezember bestätigt, ist weiterhin offen.",
+      "pendingOutcomeUntil": "2026-12-30T18:55:27.824Z",
       "echoPublishers": {
-        "orf": "2026-12-28T06:05:45.021Z",
-        "kleinezeitung": "2026-12-28T06:05:45.971Z"
+        "orf": "2026-12-28T18:55:29.844Z",
+        "kleinezeitung": "2026-12-28T18:55:34.212Z",
+        "derstandard": "2026-12-28T18:55:31.123Z",
+        "kurier": "2026-12-28T18:55:31.794Z",
+        "diepresse": "2026-12-27T20:35:59.517Z"
       },
-      "resonanceLevel": 2,
-      "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-28T06:05:44.011Z"
+      "resonanceLevel": 4,
+      "resonanceSource": "triage",
+      "resonanceMeasuredAt": "2026-12-28T18:55:27.824Z"
     },
     "clarence-munyai-sprinter-tod-dezember-2026": {
       "canonicalTitle": "Südafrikanischer Sprinter Clarence Munyai mit 28 Jahren gestorben",
@@ -3688,9 +3716,7 @@
       "sensitivity": "high",
       "doNotRedraftBefore": "2026-12-26T21:16:47.296Z",
       "doNotUpdateBefore": "2026-12-26T03:16:47.296Z",
-      "echoPublishers": {
-        "orf": "2026-12-27T15:16:32.459Z"
-      },
+      "echoPublishers": {},
       "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
       "resonanceMeasuredAt": "2026-12-26T20:09:52.923Z"
@@ -3834,15 +3860,10 @@
       "sensitivity": "high",
       "doNotRedraftBefore": "2026-12-27T14:51:53.079Z",
       "doNotUpdateBefore": "2026-12-26T20:51:53.079Z",
-      "pendingOutcome": "Trumps angekündigte Entscheidung über einen möglichen Militäreinsatz gegen Kuba steht noch aus.",
-      "pendingOutcomeUntil": "2026-12-28T14:51:53.079Z",
-      "echoPublishers": {
-        "derstandard": "2026-12-27T15:16:32.253Z",
-        "kurier": "2026-12-27T15:16:32.083Z"
-      },
-      "resonanceLevel": 2,
+      "echoPublishers": {},
+      "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-28T06:05:44.011Z"
+      "resonanceMeasuredAt": "2026-12-28T18:55:27.824Z"
     },
     "rapper-maes-festnahme-auftragsmorde-dezember-2026": {
       "canonicalTitle": "Französischer Rapper Maes in Marokko wegen Verdachts auf Auftragsmorde festgenommen",
@@ -3999,13 +4020,10 @@
       "doNotUpdateBefore": "2026-12-27T21:16:28.692Z",
       "pendingOutcome": "Offen ist, ob und wie die Hisbollah auf die Angriffe reagiert, welche Folgen dies für die Waffenruhe und den EU-Israel-Fahrplan hat und wie sich die widersprüchliche Meldung zu einem Angriff auf einen Hisbollah-Militärchef namens Mohammed Ali Sharaf aufklärt.",
       "pendingOutcomeUntil": "2026-12-28T23:38:18.501Z",
-      "echoPublishers": {
-        "orf": "2026-12-27T15:16:30.806Z",
-        "kleinezeitung": "2026-12-27T15:16:32.693Z"
-      },
-      "resonanceLevel": 2,
+      "echoPublishers": {},
+      "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-28T06:05:44.011Z"
+      "resonanceMeasuredAt": "2026-12-28T18:55:27.824Z"
     },
     "ebola-kongo-7000-tote-acht-provinzen-dezember-2026": {
       "canonicalTitle": "Ebola im Kongo: Zahl der Toten übersteigt 7.000, Ausbruch jetzt in acht Provinzen",
@@ -4034,10 +4052,14 @@
       "doNotUpdateBefore": "2026-12-27T11:31:57.462Z",
       "pendingOutcome": "Weitere Entwicklung der Fallzahlen und der geografischen Ausbreitung; nächste ECDC-Aktualisierung für 7. Jänner 2027 angekündigt, Bestätigung durch WHO oder Africa CDC bisher nicht eigenständig eingesehen.",
       "pendingOutcomeUntil": "2026-12-29T05:31:57.462Z",
-      "echoPublishers": {},
-      "resonanceLevel": 1,
-      "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-27T15:16:28.692Z"
+      "echoPublishers": {
+        "derstandard": "2026-12-28T18:55:31.200Z",
+        "kurier": "2026-12-28T18:55:31.794Z",
+        "kleinezeitung": "2026-12-28T18:55:33.006Z"
+      },
+      "resonanceLevel": 2,
+      "resonanceSource": "triage",
+      "resonanceMeasuredAt": "2026-12-28T18:55:27.824Z"
     },
     "salzburg-wildbachverbauung-budget-2027": {
       "canonicalTitle": "Salzburg plant für 2027 rund 40 Millionen Euro für Wildbachverbauung",
@@ -4065,8 +4087,12 @@
       "doNotRedraftBefore": "2026-12-28T05:31:57.462Z",
       "doNotUpdateBefore": "2026-12-27T11:31:57.462Z",
       "echoPublishers": {
-        "kleinezeitung": "2026-12-28T06:05:45.971Z"
-      }
+        "kleinezeitung": "2026-12-28T06:05:45.971Z",
+        "orf": "2026-12-28T18:55:30.780Z"
+      },
+      "resonanceLevel": 2,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-28T18:55:27.824Z"
     },
     "china-autoindustrie-gewinneinbruch-november-2026": {
       "canonicalTitle": "Chinas Autoindustrie: Gewinne brechen trotz Exportboom um 28,5 Prozent ein",
@@ -4091,13 +4117,11 @@
       "doNotRedraftBefore": "2026-12-28T15:16:28.692Z",
       "doNotUpdateBefore": "2026-12-27T21:16:28.692Z",
       "echoPublishers": {
-        "orf": "2026-12-27T15:16:30.806Z",
-        "derstandard": "2026-12-27T15:16:33.485Z",
-        "diepresse": "2026-12-27T15:16:32.028Z"
+        "golem": "2026-12-28T18:55:33.464Z"
       },
-      "resonanceLevel": 3,
+      "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-28T06:05:44.011Z"
+      "resonanceMeasuredAt": "2026-12-28T18:55:27.824Z"
     },
     "serbien-praesidentenwahl-saicic-dezember-2026": {
       "canonicalTitle": "Serbiens Präsidentenwahl: Saičić siegt mit rund 85 Prozent, Wahlbeteiligung bei 33,2 Prozent",
@@ -4130,12 +4154,11 @@
       "echoPublishers": {
         "orf": "2026-12-28T06:05:45.021Z",
         "derstandard": "2026-12-27T20:35:59.418Z",
-        "kleinezeitung": "2026-12-28T06:05:45.971Z",
-        "kurier": "2026-12-27T15:16:32.083Z"
+        "kleinezeitung": "2026-12-28T06:05:45.971Z"
       },
-      "resonanceLevel": 4,
+      "resonanceLevel": 3,
       "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-27T20:35:56.338Z"
+      "resonanceMeasuredAt": "2026-12-28T18:55:27.824Z"
     },
     "houthi-saudi-arabien-angriffe-taiz-jeddah-dezember-2026": {
       "canonicalTitle": "Houthi-Saudi-Konflikt: Neue Angriffe in Taiz, Jeddah und Riad mit Toten auf beiden Seiten",
@@ -4162,13 +4185,13 @@
       "doNotRedraftBefore": "2026-12-28T20:35:56.338Z",
       "doNotUpdateBefore": "2026-12-28T02:35:56.338Z",
       "echoPublishers": {
-        "kleinezeitung": "2026-12-27T20:36:01.073Z",
+        "kleinezeitung": "2026-12-28T18:55:33.006Z",
         "orf": "2026-12-28T06:05:45.021Z",
         "derstandard": "2026-12-28T06:05:44.669Z"
       },
       "resonanceLevel": 3,
       "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-28T06:05:44.011Z"
+      "resonanceMeasuredAt": "2026-12-28T18:55:27.824Z"
     },
     "us-armee-tankflugzeuge-florida-kuba-dezember-2026": {
       "canonicalTitle": "USA verlegen binnen 24 Stunden fast 20 Tankflugzeuge nach Florida nahe Kuba",
@@ -4195,9 +4218,7 @@
       "doNotUpdateBefore": "2026-12-28T02:35:56.338Z",
       "pendingOutcome": "Trumps angekündigte Entscheidung über einen möglichen US-Militäreinsatz gegen Kuba in den kommenden Wochen sowie etwaige weitere Truppen- und Schiffsbewegungen in der Region.",
       "pendingOutcomeUntil": "2026-12-29T20:35:56.338Z",
-      "echoPublishers": {
-        "diepresse": "2026-12-27T15:16:32.501Z"
-      },
+      "echoPublishers": {},
       "resonanceLevel": 1,
       "resonanceSource": "zaehlung",
       "resonanceMeasuredAt": "2026-12-28T06:05:44.011Z"
@@ -4225,11 +4246,44 @@
       "doNotUpdateBefore": "2026-12-28T12:05:44.011Z",
       "echoPublishers": {
         "orf": "2026-12-28T06:05:45.021Z",
-        "diepresse": "2026-12-28T06:05:45.085Z"
+        "diepresse": "2026-12-28T18:55:32.080Z"
       },
       "resonanceLevel": 2,
       "resonanceSource": "zaehlung",
-      "resonanceMeasuredAt": "2026-12-28T06:05:44.011Z"
+      "resonanceMeasuredAt": "2026-12-28T18:55:27.824Z"
+    },
+    "babler-kuba-angriff-oesterreich-reaktionen-dezember-2026": {
+      "canonicalTitle": "US-Angriff auf Kuba: Babler, Stocker und Meinl-Reisinger verweisen auf Völkerrecht",
+      "slug": "babler-kuba-angriff-oesterreich-reaktionen-dezember-2026",
+      "firstSeenAt": "2026-12-28T18:55:27.824Z",
+      "lastUpdatedAt": "2026-12-28T18:55:27.824Z",
+      "status": "published",
+      "articlePath": "src/content/articles/babler-kuba-angriff-oesterreich-reaktionen-dezember-2026.mdx",
+      "researchPath": "data/ai-news/research/2026-12-28/babler-kuba-angriff-oesterreich-reaktionen-dezember-2026.json",
+      "sourceUrls": [
+        "https://orf.at/stories/3452216",
+        "https://www.ots.at/presseaussendung/OTS_20261228_OTS0044/spoe-babler-trumps-militaerangriff-auf-kuba-ist-durch-nichts-zu-rechtfertigen",
+        "https://kurier.at/politik/ausland/kuba-einwohner-reaktionen-angriff-usa-trump/403215714",
+        "https://kurier.at/politik/ausland/kuba-angriff-usa-trump-reaktionen-spoe-babler-gewessler/403215650"
+      ],
+      "openQuestions": [
+        "Welche offizielle Begründung liefert die US-Regierung für den Angriff, und lässt sich diese unabhängig einordnen?",
+        "Wie reagiert die kubanische Regierung offiziell, über einzelne zitierte Stimmen von Bewohnern hinaus?",
+        "Welches genaue Ausmaß und welche Ziele hatte der Angriff, und gibt es bestätigte Opferzahlen?",
+        "Bleibt die Lage in Kuba ruhig, oder verschärft sich die Situation, wie von manchen befragten Personen befürchtet?",
+        "Äußern sich EU-Institutionen oder die UNO offiziell zu dem Angriff?"
+      ],
+      "sensitivity": "high",
+      "doNotRedraftBefore": "2026-12-29T18:55:27.824Z",
+      "doNotUpdateBefore": "2026-12-29T00:55:27.824Z",
+      "echoPublishers": {
+        "orf": "2026-12-28T18:55:29.844Z",
+        "apa": "2026-12-28T18:55:31.369Z",
+        "kurier": "2026-12-28T18:55:31.794Z"
+      },
+      "resonanceLevel": 3,
+      "resonanceSource": "zaehlung",
+      "resonanceMeasuredAt": "2026-12-28T18:55:27.824Z"
     }
   }
 }
