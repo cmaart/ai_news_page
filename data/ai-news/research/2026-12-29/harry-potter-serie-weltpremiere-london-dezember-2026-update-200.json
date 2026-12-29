@@ -1,0 +1,257 @@
+{
+  "cluster": {
+    "id": "cluster-20261229-1967a009",
+    "title": "Neue \"Harry Potter\"-Serie bringt HBO Zuschauerrekord",
+    "items": [
+      {
+        "itemId": "ca61433c90ce5d65731a4783f9805a7fe8e1abff5d22959bc987e17eff99b6d7",
+        "sourceId": "kleinezeitung_home",
+        "sourceType": "media",
+        "title": "Neue \"Harry Potter\"-Serie bringt HBO Zuschauerrekord",
+        "url": "https://www.kleinezeitung.at/artikel/41582626/neue-harry-potter-serie-bringt-hbo-zuschauerrekord",
+        "summary": "Die erste Folge der neuen \"Harry Potter\"-Fernsehserie wurde dem US-Sender HBO zufolge in den ersten drei Tagen weltweit von rund 46,8 Millionen Zuschauern...",
+        "publishedAt": "2026-12-29T01:01:13.000Z",
+        "isNew": true
+      },
+      {
+        "itemId": "a1cb0e099653beffa16f5edc72df361019dd973f66cde00fefc907be1c31d2c9",
+        "sourceId": "derstandard_newsroom",
+        "sourceType": "media",
+        "title": "Zurück nach Hogwarts: Schauen Sie die neue Harry-Potter-Serie?",
+        "url": "https://www.derstandard.at/story/3000000355770/zurueck-nach-hogwarts-schauen-sie-die-neue-harry-potter-serie",
+        "isNew": false
+      },
+      {
+        "itemId": "94a7ef0d57f24766d2cfa3a97fe36ad1bca92ac5c512abc24ea87e12c4955521",
+        "sourceId": "diepresse_home",
+        "sourceType": "media",
+        "title": "Neue Serie: Überlebt Harry Potter neben Voldemort auch seine Autorin? [premium]",
+        "url": "https://www.diepresse.com/41578537/neue-serie-ueberlebt-harry-potter-neben-voldemort-auch-seine-autorin",
+        "isNew": false
+      },
+      {
+        "itemId": "fa13162ade1416d0bffa26f9be3fe0c723f1f2cbbc0574d163a0cad98b60b3b0",
+        "sourceId": "diepresse_kultur",
+        "sourceType": "media",
+        "title": "Neue Serie: Überlebt Harry Potter neben Voldemort auch seine Autorin? [premium]",
+        "url": "https://www.diepresse.com/41578537/neue-serie-ueberlebt-harry-potter-neben-voldemort-auch-seine-autorin",
+        "isNew": false
+      }
+    ]
+  },
+  "clusterScore": 0.9,
+  "triage": {
+    "action": "update_story",
+    "reason": "Zuschauerrekord-Follow-up zur bereits publizierten Harry-Potter-Premiere-Story: Die Zuschauerzahl (46,8 Mio. in 3 Tagen weltweit) ist eine substanzielle neue Entwicklung zum Serienstart am 25.12.2026, beantwortet aber keine offene Frage der bestehenden Story – es ist eine logische Fortsetzung desselben Launch-Ereignisses. Laut Update-vor-Delta-Regel wird diese Zwischenbilanz in den bestehenden Artikel integriert, nicht als eigenständige neue Wendung mit separater Schlagzeile behandelt. 3 österreichische Medienportale berichten.",
+    "sensitivity": "low",
+    "newsworthiness": 3,
+    "resonance": 3,
+    "relatedSlug": "harry-potter-serie-weltpremiere-london-dezember-2026",
+    "possibleClaims": [
+      "Erste Folge der neuen Harry-Potter-Serie erreichte 46,8 Millionen Zuschauer weltweit in den ersten drei Tagen",
+      "Serie startete am 25. Dezember 2026 auf HBO Max",
+      "In Österreich verfügbar ab 9 Uhr am Starttag"
+    ],
+    "missingSources": [
+      "Offizielle Pressemitteilung von HBO oder Warner Bros. zur Zuschauerzahl (nur Bericht darüber, nicht Primärquelle im Cluster)",
+      "Vergleich mit anderen HBO-Rekorden oder Streaming-Benchmarks",
+      "Reaktionen von Produzenten, Regisseuren oder Cast-Mitgliedern zu den Zahlen"
+    ]
+  },
+  "draft": {
+    "slugSuggestion": "harry-potter-serie-weltpremiere-london-dezember-2026",
+    "title": "Neue Harry-Potter-Serie feiert Weltpremiere in London – Produzentin Rowling bleibt fern",
+    "description": "Die neue HBO-Max-Serie „Harry Potter und der Stein der Weisen“ hat in London ihre Weltpremiere gefeiert und startete am 25. Dezember beim Streamingdienst – begleitet von Protesten gegen Produzentin J. K. Rowling, einem Besucheransturm bei einem Werbe-Weihnachtsmarkt in München und, laut einem Medienbericht, einer hohen Zuschauerzahl zum Serienstart.",
+    "topic": "kultur",
+    "country": "int",
+    "confidence": "high",
+    "confidenceNote": "Weltpremiere und Starttermin stammen aus einem Bericht, der sich laut Kennzeichnung auf eine APA/dpa-Agenturmeldung stützt; der Ansturm beim Münchner Werbe-Weihnachtsmarkt ist durch mehrere unabhängige deutsche Medien mit übereinstimmender Kernzahl belegt. Die neu hinzugekommene Zuschauerzahl von rund 46,8 Millionen für die erste Folge stammt dagegen nur aus einem einzigen Bericht und wird dort HBO zugeschrieben, ohne dass eine eigene Pressemitteilung von HBO oder Warner Bros. Discovery dazu vorliegt – dieser Einzelpunkt ist daher schwächer belegt als die übrigen Kernfakten.",
+    "primarySourceStrength": "weak",
+    "sourceStrengthNote": "Es wurde weiterhin keine offizielle Mitteilung von HBO/Warner Bros. Discovery oder der Polizei direkt eingesehen, sondern nur Medienberichte. Die kolportierte Zuschauerzahl von 46,8 Millionen wird in einem Bericht HBO zugeschrieben, eine eigene Presseaussendung mit dieser Zahl wurde bei der Recherche nicht gefunden.",
+    "framingRisk": "medium",
+    "framingRiskNote": "Die Kontroverse um Rowling wird in den vorliegenden Texten überwiegend aus Kritiker-Perspektive geschildert, eine Gegenposition findet sich vor allem über Rowlings eigene Reaktion auf X, nicht über eine ausführliche Stimme ihrer Unterstützer. Bei der Zuschauerzahl besteht zudem das Risiko, einen von einem Sender kommunizierten Erfolgswert unkritisch als feststehende Tatsache zu übernehmen.",
+    "sensitivity": "medium",
+    "summary": [
+      {
+        "text": "Die neue HBO-Max-Serie „Harry Potter und der Stein der Weisen“ feierte am 17. Dezember 2026 in London am Leicester Square ihre Weltpremiere.",
+        "kind": "fact"
+      },
+      {
+        "text": "Die achtteilige erste Staffel startete am 25. Dezember mit einer Doppelfolge, in Österreich ab 9 Uhr abrufbar; danach erscheint bis 8. Februar wöchentlich eine neue Episode.",
+        "kind": "fact"
+      },
+      {
+        "text": "Ein Werbe-Weihnachtsmarkt zur Serie in München löste am 28. November 2026 einen Ansturm von laut Polizeiangaben rund 10.000 Menschen aus und wurde deshalb vorzeitig geschlossen.",
+        "kind": "fact"
+      },
+      {
+        "text": "Autorin J. K. Rowling, ausführende Produzentin der Serie, blieb der Premiere fern; am Rande protestierte eine kleine Gruppe gegen sie wegen ihrer umstrittenen Positionen zu Transfragen.",
+        "kind": "fact"
+      },
+      {
+        "text": "Laut einem Bericht, der sich auf Angaben des Senders HBO beruft, sahen in den ersten drei Tagen weltweit rund 46,8 Millionen Menschen die erste Folge – eine unabhängige Bestätigung dieser Zahl liegt bislang nicht vor.",
+        "kind": "fact"
+      },
+      {
+        "text": "Wie nachhaltig das öffentliche Interesse an der Serie anhält, ist unter Kommentatoren umstritten und offen.",
+        "kind": "open"
+      }
+    ],
+    "openQuestions": [
+      "Wie nachhaltig der aktuelle Hype um die Serie ist, wird von Beobachtern unterschiedlich eingeschätzt.",
+      "Eine eigene Pressemitteilung von HBO Max oder Warner Bros. Discovery mit offiziell bestätigten Zuschauerzahlen liegt weiterhin nicht vor – die kursierende Zahl von 46,8 Millionen stammt nur aus einem Medienbericht.",
+      "Genauer Ablauf und Zahl der eingesetzten Polizeikräfte beim Münchner Weihnachtsmarkt sind nur durch einzelne Berichte belegt."
+    ],
+    "sources": [
+      {
+        "id": "src1",
+        "name": "Kleine Zeitung",
+        "type": "media",
+        "url": "https://www.kleinezeitung.at/artikel/41556800/neue-harry-potter-serie-dunkle-schatten-ueber-hogwarts"
+      },
+      {
+        "id": "src2",
+        "name": "Die Presse",
+        "type": "media",
+        "url": "https://www.diepresse.com/41557696/harry-potter-serie-feiert-weltpremiere-in-london"
+      },
+      {
+        "id": "src3",
+        "name": "Der Standard",
+        "type": "media",
+        "url": "https://www.derstandard.at/story/3000000353765/harry-potter-serie-warum-der-hype-nur-von-kurzer-dauer-sein-wird"
+      },
+      {
+        "id": "src4",
+        "name": "inFranken.de",
+        "type": "media",
+        "url": "https://www.infranken.de/bayern/harry-potter-weihnachtsmarkt-muenchen-polizei-fanartikel-besucherandrang-art-6414910"
+      },
+      {
+        "id": "src5",
+        "name": "turi2.de",
+        "type": "media",
+        "url": "https://turi2.de/aktuell/basta-10-000-besucher-stuermen-harry-potter-weihnachtsmarkt-von-hbo"
+      },
+      {
+        "id": "src6",
+        "name": "Kleine Zeitung",
+        "type": "media",
+        "url": "https://www.kleinezeitung.at/artikel/41582626/neue-harry-potter-serie-bringt-hbo-zuschauerrekord"
+      },
+      {
+        "id": "src7",
+        "name": "Der Standard",
+        "type": "media",
+        "url": "https://www.derstandard.at/story/3000000355770/zurueck-nach-hogwarts-schauen-sie-die-neue-harry-potter-serie"
+      }
+    ],
+    "claims": [
+      {
+        "id": "claim1",
+        "text": "Die Serie „Harry Potter und der Stein der Weisen“ feierte am 17. Dezember 2026 am Leicester Square in London ihre Weltpremiere.",
+        "status": "supported",
+        "note": "Bericht stützt sich laut Kennzeichnung auf eine APA/dpa-Agenturmeldung.",
+        "sourceIds": [
+          "src2"
+        ]
+      },
+      {
+        "id": "claim2",
+        "text": "Die erste, achtteilige Staffel startet am 25. Dezember bei HBO Max mit einer Doppelfolge, danach erscheint bis 8. Februar wöchentlich eine neue Folge.",
+        "status": "supported",
+        "sourceIds": [
+          "src2"
+        ]
+      },
+      {
+        "id": "claim3",
+        "text": "Zum Cast zählen u. a. Dominic McLaughlin, Arabella Stanton, Alastair Stout, John Lithgow, Janet McTeer, Nick Frost, Paapa Essiedu, Bel Powley und Warwick Davis; Showrunnerin ist Francesca Gardiner.",
+        "status": "supported",
+        "sourceIds": [
+          "src2"
+        ]
+      },
+      {
+        "id": "claim4",
+        "text": "J. K. Rowling ist ausführende Produzentin der Serie, blieb der Premiere aber fern und äußerte sich dazu auf X.",
+        "status": "supported",
+        "sourceIds": [
+          "src2"
+        ]
+      },
+      {
+        "id": "claim5",
+        "text": "Am Rande der Premiere protestierte eine kleine Gruppe gegen Rowling wegen ihrer umstrittenen Positionen zu Transfragen.",
+        "status": "supported",
+        "note": "Umfang und Zusammensetzung der Protestgruppe sind nur aus einer Quelle bekannt.",
+        "sourceIds": [
+          "src2"
+        ]
+      },
+      {
+        "id": "claim6",
+        "text": "Ein Werbe-Weihnachtsmarkt zur Serie auf der Praterinsel in München löste am 28. November 2026 einen Ansturm von laut Polizeiangaben rund 10.000 Menschen aus (ausgelegt für rund 500 Besucher) und wurde deshalb vorzeitig geschlossen.",
+        "status": "supported",
+        "note": "Kernzahl und Schließung durch mehrere unabhängige deutsche Medien übereinstimmend berichtet.",
+        "sourceIds": [
+          "src1",
+          "src4",
+          "src5"
+        ]
+      },
+      {
+        "id": "claim7",
+        "text": "Laut einem Bericht, der sich auf Angaben des Senders HBO beruft, sahen die erste Folge der Serie in den ersten drei Tagen nach dem Start weltweit rund 46,8 Millionen Menschen.",
+        "status": "partial",
+        "note": "Die Zahl wird nur von einer einzigen Quelle berichtet und dort HBO zugeschrieben; eine eigene Presseaussendung von HBO oder Warner Bros. Discovery mit dieser Zahl wurde bei der Recherche nicht gefunden, eine unabhängige Bestätigung liegt nicht vor.",
+        "sourceIds": [
+          "src6"
+        ]
+      },
+      {
+        "id": "claim8",
+        "text": "In Österreich waren die ersten beiden Folgen am Starttag, dem 25. Dezember 2026, ab 9 Uhr verfügbar.",
+        "status": "supported",
+        "sourceIds": [
+          "src7"
+        ]
+      }
+    ],
+    "body": [
+      {
+        "heading": "Weltpremiere in London",
+        "markdown": "Die neue Streamingserie „Harry Potter und der Stein der Weisen“ hat am 17. Dezember 2026 in London ihre Weltpremiere gefeiert. Schauplatz war der Leicester Square – jener Platz, an dem rund 25 Jahre zuvor bereits der erste Kinofilm der Reihe vorgestellt worden war. Trotz Regens erschienen die jungen Hauptdarsteller Dominic McLaughlin, Arabella Stanton und Alastair Stout gemeinsam mit einem Großteil des erwachsenen Ensembles auf dem roten Teppich. Im voll besetzten Kinosaal gab es während der Vorführung der ersten beiden Folgen laut Berichten mehrfach Szenenapplaus und Jubel."
+      },
+      {
+        "heading": "Zeitplan und Besetzung",
+        "markdown": "Die erste Staffel erzählt in acht Folgen die Handlung des ersten Bands der Buchreihe und startete am 25. Dezember beim Streamingdienst HBO Max mit einer Doppelfolge; in Österreich waren die ersten beiden Episoden ab 9 Uhr abrufbar. Danach soll bis zum 8. Februar wöchentlich eine neue Episode erscheinen. Neben dem jungen Trio stehen unter anderem John Lithgow als Albus Dumbledore, Janet McTeer als Minerva McGonagall, Nick Frost als Hagrid, Paapa Essiedu als Severus Snape, Bel Powley als Petunia Dursley sowie Warwick Davis – bereits in den Kinofilmen als Professor Flitwick zu sehen – im Cast. Showrunnerin Francesca Gardiner, bekannt unter anderem durch die Serie „Succession“, stellte das Darstellertrio vor der Vorführung auf der Bühne vor und würdigte die rund dreijährige Produktionszeit."
+      },
+      {
+        "heading": "Kontroverse um Rowling",
+        "markdown": "Autorin J. K. Rowling, die als ausführende Produzentin an der Serie beteiligt ist, blieb der Premiere fern. Sie begründete dies auf der Plattform X mit familiären Verpflichtungen und ihrer Abneigung gegen rote Teppiche, betonte zugleich ihre Begeisterung für die Serie. Am Rande der Veranstaltung protestierte laut Berichten eine kleine Gruppe mit Transparenten gegen Rowling. Hintergrund sind ihre seit Jahren umstrittenen Positionen zu Transfragen: Ihrer Auffassung nach könne das biologische Geschlecht nicht verändert werden. Kritiker werfen ihr deshalb Transfeindlichkeit vor, Unterstützer sehen in ihr eine Verteidigerin von Frauenrechten. Spekulationen, sie sei bei der Premiere unerwünscht gewesen, wies Rowling auf X zurück."
+      },
+      {
+        "heading": "Ansturm beim Werbe-Weihnachtsmarkt in München",
+        "markdown": "Bereits Ende November hatte ein als Werbeaktion für die Serie angelegter Harry-Potter-Weihnachtsmarkt in München für Aufsehen gesorgt. Am Abend des 28. November 2026 hielten sich laut Polizeiangaben bis zu rund 10.000 Menschen auf dem Gelände an der Praterinsel und im Umfeld auf – ausgelegt war die Veranstaltung nach Medienberichten für rund 500 Besucher. Die Polizei sperrte Brücken und forderte die Menge über Lautsprecher auf, das Gelände zu verlassen, der Markt wurde wegen Überfüllung vorzeitig geschlossen. Mehrere Besucherinnen und Besucher äußerten sich danach enttäuscht über das tatsächliche Angebot vor Ort."
+      },
+      {
+        "heading": "Zuschauerzahlen zum Serienstart",
+        "markdown": "Zum tatsächlichen Publikumserfolg der Serie gibt es bislang nur vereinzelte Angaben. Ein österreichisches Medium berichtete unter Berufung auf den Sender HBO, die erste Folge sei in den ersten drei Tagen nach dem Start weltweit von rund 46,8 Millionen Menschen gesehen worden. Eine eigene Pressemitteilung von HBO oder Warner Bros. Discovery mit dieser Zahl konnte bei der Recherche für diesen Artikel nicht eingesehen werden, weshalb die Angabe als unabhängig nicht bestätigter Einzelbericht zu lesen ist. Unabhängig davon ordnen andere Berichte den Seriestart als besonders erfolgreich für den Sender ein, ohne dass dafür bislang eine offizielle, umfassend geprüfte Gesamtzahl vorläge."
+      },
+      {
+        "heading": "Was unklar bleibt",
+        "markdown": "Wie nachhaltig das öffentliche Interesse an der neuen Serie tatsächlich ist, wird unterschiedlich eingeschätzt – ein Kommentar geht von einem nur kurzlebigen Hype aus, ohne dass dafür belastbare Zahlen vorliegen. Auch der genaue Ablauf und die Zahl der beim Münchner Markt eingesetzten Polizeikräfte sind nur durch einzelne Berichte dokumentiert. Eine offizielle Stellungnahme von HBO Max, Warner Bros. Discovery oder der Münchner Polizei wurde für diesen Artikel nicht eingesehen, ebenso liegt zur kolportierten Zuschauerzahl von 46,8 Millionen keine unabhängige Bestätigung vor."
+      }
+    ],
+    "bodyKompakt": "Die neue HBO-Max-Serie „Harry Potter und der Stein der Weisen“ hat am 17. Dezember 2026 in London am Leicester Square ihre Weltpremiere gefeiert. Auf dem roten Teppich zeigten sich die jungen Hauptdarsteller Dominic McLaughlin, Arabella Stanton und Alastair Stout gemeinsam mit John Lithgow, Janet McTeer, Nick Frost, Paapa Essiedu, Bel Powley und Warwick Davis. Die achtteilige erste Staffel startete am 25. Dezember mit einer Doppelfolge – in Österreich ab 9 Uhr abrufbar –, danach erscheint bis 8. Februar wöchentlich eine neue Episode.\n\nAutorin J. K. Rowling, ausführende Produzentin der Serie, blieb der Premiere fern. Am Rande protestierte eine kleine Gruppe gegen sie wegen ihrer umstrittenen Positionen zu Transfragen; Kritiker werfen ihr Transfeindlichkeit vor, Unterstützer sehen in ihr eine Verteidigerin von Frauenrechten. Bereits Ende November hatte ein Werbe-Weihnachtsmarkt zur Serie in München für Aufsehen gesorgt: Laut Polizeiangaben kamen rund 10.000 Menschen zu einer für rund 500 Besucher ausgelegten Veranstaltung, die deshalb vorzeitig geschlossen wurde.\n\nZum Publikumserfolg gibt es inzwischen eine erste, aber nicht unabhängig bestätigte Zahl: Ein österreichisches Medium berichtete unter Berufung auf HBO, die erste Folge sei in den ersten drei Tagen weltweit von rund 46,8 Millionen Menschen gesehen worden. Eine eigene Mitteilung von HBO oder Warner Bros. Discovery dazu liegt nicht vor, ebenso wenig wie belastbare Angaben dazu, wie lange das öffentliche Interesse an der Serie anhält.",
+    "updateNote": "Ergänzt um eine von einem österreichischen Medium unter Berufung auf HBO berichtete, bislang nicht unabhängig bestätigte Zuschauerzahl von rund 46,8 Millionen für die erste Folge sowie die Verfügbarkeit ab 9 Uhr in Österreich zum Serienstart.",
+    "pendingOutcome": "Ob HBO Max oder Warner Bros. Discovery die Zuschauerzahlen offiziell bestätigen und wie sich das Publikumsinteresse an der Serie über die wöchentlichen Folgen hinweg entwickelt, ist weiterhin offen.",
+    "imageHint": {
+      "entity": "J. K. Rowling",
+      "scene": null
+    }
+  },
+  "webSearchUsed": 1,
+  "createdAt": "2026-12-29T02:55:19.447Z"
+}
