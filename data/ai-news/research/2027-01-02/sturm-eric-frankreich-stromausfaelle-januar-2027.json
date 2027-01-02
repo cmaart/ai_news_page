@@ -1,0 +1,237 @@
+{
+  "cluster": {
+    "id": "cluster-20270102-bebd2589",
+    "title": "Sturm „Eric“: Hunderttausende ohne Strom in Frankreich",
+    "items": [
+      {
+        "itemId": "dd838df29dfdc080c8016f4910431e38425b1f9027edde1aa360c8b555771fa4",
+        "sourceId": "orf_news",
+        "sourceType": "media",
+        "title": "Sturm „Eric“: Hunderttausende ohne Strom in Frankreich",
+        "url": "https://orf.at/stories/3452701",
+        "publishedAt": "2027-01-02T13:40:03.000Z",
+        "isNew": true
+      },
+      {
+        "itemId": "9eea5f22647f5a53f32ca585620a1fb7ef8187bde7a03559e67076520e9455db",
+        "sourceId": "orf_news",
+        "sourceType": "media",
+        "title": "Sturm in Frankreich: 550.000 Haushalte ohne Strom",
+        "url": "https://orf.at/stories/3452572",
+        "isNew": false
+      },
+      {
+        "itemId": "9ab89bbf68983d7d72f64d1ec48127e5872a67c9f48d648da6f39fa48d769a8e",
+        "sourceId": "kurier_home",
+        "sourceType": "media",
+        "title": "Sturm „Eric“ wütet in Frankreich: 550.000 Haushalte ohne Strom",
+        "url": "https://kurier.at/chronik/welt/sturm-eric-in-frankreich-400000-haushalte-ohne-strom/403216996",
+        "isNew": false
+      },
+      {
+        "itemId": "9f139f65209470dd003db70edbc5f58b86a1438ad6b9be62059195793da29b39",
+        "sourceId": "kurier_chronik",
+        "sourceType": "media",
+        "title": "Sturm „Eric“ wütet in Frankreich: 550.000 Haushalte ohne Strom",
+        "url": "https://kurier.at/chronik/welt/sturm-eric-in-frankreich-400000-haushalte-ohne-strom/403216996",
+        "isNew": false
+      },
+      {
+        "itemId": "b5b0774018a972fbcf4e6438507a9110c720e2058bd083815e7cec11601d6c5f",
+        "sourceId": "kleinezeitung_home",
+        "sourceType": "media",
+        "title": "Sturm in Frankreich: 400.000 Haushalte ohne Strom",
+        "url": "https://www.kleinezeitung.at/artikel/41589688/sturm-in-frankreich-400000-haushalte-ohne-strom",
+        "isNew": false
+      }
+    ]
+  },
+  "clusterScore": 0.95,
+  "triage": {
+    "action": "draft_article",
+    "reason": "Großer europäischer Sturm mit direkten Auswirkungen auf Österreich, Schweiz, Deutschland und Frankreich. Massive Infrastrukturfolgen (bis 550k Haushalte ohne Strom), Todesfall, Verkehrsstörungen. Sehr gute Quellenlage (ORF, Kurier, Kleine Zeitung mit detaillierten Fulltext-Excerpts), Berichte vom 01.–02.01.2027. Kein verwandter publizierter Artikel in den Related Stories; eigenständige Erststory mit hoher EU-Relevanz.",
+    "sensitivity": "medium",
+    "newsworthiness": 4,
+    "resonance": null,
+    "relatedSlug": null,
+    "possibleClaims": [
+      "Am 01.01.2027, 19:00 Uhr: etwa 550.000 Haushalte des Netzbetreibers Enedis in Frankreich ohne Strom",
+      "Am 02.01.2027, Mittag: etwa 290.000 französische Haushalte noch ohne Stromversorgung",
+      "Windböen bis 166 km/h über dem Bantiger (Berner Jura, Schweiz) gemessen",
+      "Ein Mensch in Langoiran an der Atlantikküste Frankreichs tot aufgefunden; Kausalität mit Sturm/Überschwemmungen noch ungeklärt",
+      "Eiffelturm in Paris wegen starker Winde geschlossen",
+      "Bei Ansbach (Bayern): Baum stürzte auf Oberleitung, Zug mit ~100 Fahrgästen bremste rechtzeitig",
+      "Schweizer Fluggesellschaft Swiss strich zehn Flüge",
+      "Südwestfranzösische Départements (Gironde, Landes) unter Warnstufe Rot gestellt",
+      "Sturm betraf auch Westösterreich mit Feuerwehr- und Polizeieinsätzen"
+    ],
+    "missingSources": [
+      "Zeitrahmen für die Wiederherstellung der Stromversorgung in Frankreich",
+      "Wirtschaftlicher Gesamtschaden des Sturms",
+      "Behördliche Bestätigung der Todesfall-Kausalität",
+      "Detaillierte Schadensberichte und Einsätze aus Westösterreich",
+      "Gesamtzahl der Verletzten über alle betroffenen Länder",
+      "Prognose oder Bestätigung für Folgestürme"
+    ]
+  },
+  "draft": {
+    "slugSuggestion": "sturm-eric-frankreich-stromausfaelle-januar-2027",
+    "title": "Sturm „Eric“: Hunderttausende Haushalte in Frankreich ohne Strom, Chaos auch in Österreich, der Schweiz und Deutschland",
+    "description": "Der Sturm „Eric“ hat in der Nacht auf den 2. Jänner 2027 Westösterreich, die Schweiz, Frankreich und Süddeutschland getroffen und in Frankreich Hunderttausende Haushalte vom Stromnetz getrennt sowie Bahn- und Flugverkehr gestört.",
+    "topic": "gesellschaft",
+    "country": "eu",
+    "confidence": "medium",
+    "confidenceNote": "Das Kernereignis – der Sturm und die massiven Stromausfälle in Frankreich – ist durch zwei unabhängige Medienhäuser (ORF, Kurier) sowie Angaben des Netzbetreibers Enedis belegt, die genauen Haushaltszahlen schwanken aber je nach Meldezeitpunkt und Quelle zwischen rund 550.000, 400.000 und 290.000.",
+    "primarySourceStrength": "weak",
+    "sourceStrengthNote": "Es liegen nur über Medien wiedergegebene Aussagen von Enedis, Météo-France, SNCF und Bundespolizei vor; amtliche Originalmeldungen oder Webseiten dieser Stellen wurden nicht direkt eingesehen.",
+    "framingRisk": "low",
+    "framingRiskNote": "Mehrere unabhängige Medien berichten aus unterschiedlichen Ländern und mit übereinstimmender Stoßrichtung, es dominiert keine einseitige Darstellung.",
+    "sensitivity": "medium",
+    "summary": [
+      {
+        "text": "Der Sturm „Eric“ traf in der Nacht auf den 2. Jänner 2027 Westösterreich, die Schweiz, Frankreich und Süddeutschland und löste zahlreiche Feuerwehr- und Polizeieinsätze aus.",
+        "kind": "fact"
+      },
+      {
+        "text": "In Frankreich waren laut Netzbetreiber Enedis am 1. Jänner abends rund 550.000 Haushalte ohne Strom, am Mittag des 2. Jänner noch rund 290.000.",
+        "kind": "fact"
+      },
+      {
+        "text": "In Langoiran an der französischen Atlantikküste wurde ein Mensch tot aufgefunden; ein Zusammenhang mit Sturm und Überschwemmungen ist laut Staatsanwaltschaft noch nicht geklärt.",
+        "kind": "fact"
+      },
+      {
+        "text": "Der Eiffelturm wurde wegen der Windstärke geschlossen, der Bahnverkehr in der Bretagne und der Normandie komplett unterbrochen, die Swiss strich zehn Flüge.",
+        "kind": "fact"
+      },
+      {
+        "text": "Wie lange die Reparaturarbeiten am französischen Stromnetz noch dauern und wie hoch der Gesamtschaden ausfällt, ist offen.",
+        "kind": "open"
+      }
+    ],
+    "openQuestions": [
+      "Wie lange dauert die vollständige Wiederherstellung der Stromversorgung in Frankreich noch?",
+      "Wie hoch ist der wirtschaftliche Gesamtschaden des Sturms in den betroffenen Ländern?",
+      "Bestätigt sich ein Zusammenhang zwischen dem Todesfall in Langoiran und den Überschwemmungen?",
+      "Welche konkreten Einsätze und Schäden gab es in Westösterreich?",
+      "Wie viele Menschen wurden insgesamt über alle betroffenen Länder hinweg verletzt?",
+      "Ziehen weitere Stürme in den kommenden Tagen über die Region?"
+    ],
+    "sources": [
+      {
+        "id": "src1",
+        "name": "ORF.at: „Sturm ‚Eric‘: Hunderttausende ohne Strom in Frankreich“",
+        "type": "media",
+        "url": "https://orf.at/stories/3452701"
+      },
+      {
+        "id": "src2",
+        "name": "ORF.at: „Sturm in Frankreich: 550.000 Haushalte ohne Strom“",
+        "type": "media",
+        "url": "https://orf.at/stories/3452572"
+      },
+      {
+        "id": "src3",
+        "name": "Kurier: „Sturm ‚Eric‘ wütet in Frankreich: 550.000 Haushalte ohne Strom“",
+        "type": "media",
+        "url": "https://kurier.at/chronik/welt/sturm-eric-in-frankreich-400000-haushalte-ohne-strom/403216996"
+      },
+      {
+        "id": "src4",
+        "name": "Kleine Zeitung: „Sturm in Frankreich: 400.000 Haushalte ohne Strom“",
+        "type": "media",
+        "url": "https://www.kleinezeitung.at/artikel/41589688/sturm-in-frankreich-400000-haushalte-ohne-strom"
+      }
+    ],
+    "claims": [
+      {
+        "id": "claim1",
+        "text": "Der Sturm „Eric“ traf in der Nacht auf den 2. Jänner 2027 Westösterreich, die Schweiz, Frankreich und Süddeutschland und sorgte für zahlreiche Feuerwehr- und Polizeieinsätze.",
+        "status": "supported",
+        "note": "Von ORF mit Datum/Uhrzeit berichtet, durch Kurier-Berichterstattung zu denselben Ländern am Vortag bestätigt.",
+        "sourceIds": [
+          "src1",
+          "src3"
+        ]
+      },
+      {
+        "id": "claim2",
+        "text": "In Frankreich waren laut Netzbetreiber Enedis am 1. Jänner gegen 19.00 Uhr rund 550.000 Haushalte ohne Strom, bis Mittag des 2. Jänner waren es noch rund 290.000.",
+        "status": "supported",
+        "note": "Beide Zahlen stammen aus Enedis-Angaben, wiedergegeben von zwei unabhängigen Medien zu unterschiedlichen Zeitpunkten.",
+        "sourceIds": [
+          "src1",
+          "src3",
+          "src2"
+        ]
+      },
+      {
+        "id": "claim3",
+        "text": "Zwischenzeitlich wurde auch eine Zahl von rund 400.000 betroffenen Haushalten in Frankreich gemeldet.",
+        "status": "partial",
+        "note": "Nur Schlagzeile ohne Volltext verfügbar, genauer Meldezeitpunkt unklar; könnte eine weitere Momentaufnahme der als „sehr dynamisch“ beschriebenen Lage sein.",
+        "sourceIds": [
+          "src4"
+        ]
+      },
+      {
+        "id": "claim4",
+        "text": "In Langoiran an der französischen Atlantikküste wurde ein Mensch tot aufgefunden; ob der Tod mit den Überschwemmungen infolge des Sturms zusammenhängt, ist laut Staatsanwaltschaft noch nicht geklärt.",
+        "status": "partial",
+        "note": "Kausalität von der Staatsanwaltschaft laut Quelle selbst ausdrücklich offengelassen.",
+        "sourceIds": [
+          "src1"
+        ]
+      },
+      {
+        "id": "claim5",
+        "text": "Der Eiffelturm in Paris wurde wegen der starken Winde geschlossen, und die SNCF unterbrach den kompletten Bahnverkehr in den Regionalnetzen der Bretagne und der Normandie.",
+        "status": "supported",
+        "note": "Laut Kurier-Fulltext unter Berufung auf Eiffelturm-Webseite sowie SNCF/Verkehrsminister.",
+        "sourceIds": [
+          "src3"
+        ]
+      },
+      {
+        "id": "claim6",
+        "text": "Bei Ansbach in Bayern stürzte ein Baum auf eine Oberleitung; ein Zug mit rund 100 Fahrgästen konnte laut Bundespolizei rechtzeitig bremsen, verletzt wurde niemand.",
+        "status": "supported",
+        "note": "Von der Bundespolizei mitgeteilt und von ORF wiedergegeben.",
+        "sourceIds": [
+          "src1"
+        ]
+      }
+    ],
+    "body": [
+      {
+        "heading": "Was passiert ist",
+        "markdown": "Ein schwerer Sturm mit dem Namen „Eric“ hat in der Nacht auf den 2. Jänner 2027 Westösterreich, die Schweiz, Frankreich und den Süden Deutschlands getroffen. Umgestürzte Bäume, blockierte Straßen und gestörter Bahnverkehr sorgten in mehreren Ländern für zahlreiche Einsätze von Feuerwehr und Polizei. Am stärksten betroffen war Frankreich, wo der Sturm massive Stromausfälle sowie Einschränkungen im Bahn- und Flugverkehr verursachte."
+      },
+      {
+        "heading": "Stromausfälle und Schäden in Frankreich",
+        "markdown": "Laut dem Netzbetreiber Enedis waren am Silvesterabend, dem 1. Jänner, gegen 19.00 Uhr rund 550.000 Haushalte ohne Strom, besonders betroffen war die Nordhälfte des Landes mit der Region Bourgogne-Franche-Comté. Bis Mittag des 2. Jänner war die Zahl laut Enedis auf rund 290.000 Haushalte gesunken, wobei Techniker die Reparaturarbeiten unter Hochdruck fortsetzten. Erschwert wurden die Einsätze durch umgestürzte Bäume sowie Schneefall und starken Regen in einzelnen Regionen. Zwischenzeitlich kursierte auch eine Zahl von rund 400.000 betroffenen Haushalten, was angesichts der von Medien als „sehr dynamisch“ beschriebenen Lage auf unterschiedliche Meldezeitpunkte zurückgehen dürfte.\n\nDer Eiffelturm in Paris wurde wegen der starken Winde geschlossen. Der Wetterdienst Météo-France rief für die südwestfranzösischen Départements Gironde und Landes wegen Regens und drohender Überschwemmungen die höchste Warnstufe Rot aus, für 25 weitere Départements galt die zweithöchste Warnstufe Orange. Die Bahngesellschaft SNCF unterbrach den kompletten Regionalverkehr in der Bretagne und der Normandie, in anderen Netzen gab es Geschwindigkeitsbegrenzungen und Ausfälle. In Langoiran an der Atlantikküste, das in der Nacht von einer Flutwelle des Flusses Garonne getroffen wurde, fand man einen Menschen tot in seinem Haus. Laut Staatsanwaltschaft ist bislang unklar, ob der Todesfall mit den Überschwemmungen in der Region zusammenhängt."
+      },
+      {
+        "heading": "Folgen in der Schweiz und in Süddeutschland",
+        "markdown": "Auch die Schweiz bekam den Sturm deutlich zu spüren. Laut Wetterdienst Meteonews wurde die stärkste Windböe mit 166 km/h über dem Bantiger bei Bern gemessen, laut MeteoSchweiz wurden am Chasseral im Berner Jura Böen bis 150 km/h registriert – unterschiedliche Messstationen lieferten somit unterschiedliche Spitzenwerte. In Zürich brachen große Äste von Bäumen ab, der Flugverkehr musste kurzzeitig unterbrochen werden. Die Fluggesellschaft Swiss strich laut eigenen Angaben zehn Flüge zwischen Zürich und Amsterdam, Berlin, Florenz, Hamburg sowie Paris.\n\nIn Bayern stürzte bei Ansbach ein Baum auf eine Oberleitung; ein Zug mit rund 100 Fahrgästen konnte laut Bundespolizei gerade noch rechtzeitig bremsen, verletzt wurde niemand. Im Norden Bayerns kam es nach heftigem Regen stellenweise zu Überflutungen, auch der Deutsche Wetterdienst warnte vor orkanartigen Böen in Süddeutschland."
+      },
+      {
+        "heading": "Was unklar bleibt",
+        "markdown": "Offen ist, wie lange die Reparaturarbeiten am französischen Stromnetz noch dauern und wie hoch der wirtschaftliche Gesamtschaden des Sturms ausfällt. Auch die Kausalität des Todesfalls in Langoiran ist laut Staatsanwaltschaft nicht geklärt. Zu den konkreten Einsätzen und Schäden in Westösterreich liegen in den ausgewerteten Quellen keine Details vor, ebenso wenig zu einer Gesamtzahl an Verletzten über alle betroffenen Länder hinweg. Unklar ist zudem, ob auf „Eric“ weitere Stürme folgen."
+      },
+      {
+        "heading": "Einordnung",
+        "markdown": "Stromausfälle in sechsstelliger Größenordnung durch umgestürzte Bäume sind bei schweren Winterstürmen in Europa kein Einzelfall: Erst im August 2026 hatte ein Sturm, wie berichtet, in Litauen und Lettland ähnliche Ausfälle und Todesopfer verursacht. „Eric“ zeigt erneut, wie verwundbar Stromnetze und Bahnverkehr in mehreren Ländern gleichzeitig durch ein einzelnes Wetterereignis werden können."
+      }
+    ],
+    "bodyKompakt": "Ein schwerer Sturm namens „Eric“ hat in der Nacht auf den 2. Jänner 2027 Westösterreich, die Schweiz, Frankreich und Süddeutschland getroffen und zahlreiche Feuerwehr- und Polizeieinsätze ausgelöst. Am stärksten betroffen war Frankreich: Laut Netzbetreiber Enedis waren am Abend des 1. Jänner rund 550.000 Haushalte ohne Strom, bis Mittag des 2. Jänner noch rund 290.000. Der Eiffelturm wurde wegen der Windstärke geschlossen, die Bahngesellschaft SNCF unterbrach den kompletten Regionalverkehr in der Bretagne und der Normandie. In Langoiran an der Atlantikküste wurde ein Mensch tot aufgefunden, ein Zusammenhang mit den Überschwemmungen der Region ist laut Staatsanwaltschaft noch nicht geklärt.\n\nAuch die Schweiz und Süddeutschland waren betroffen: Windböen erreichten je nach Messstation bis zu 166 km/h, in Zürich brachen Äste von Bäumen, die Fluggesellschaft Swiss strich zehn Flüge. Bei Ansbach in Bayern stürzte ein Baum auf eine Oberleitung, ein Zug mit rund 100 Fahrgästen bremste rechtzeitig, verletzt wurde niemand.\n\nOffen bleiben unter anderem der Zeitrahmen für die vollständige Stromversorgung in Frankreich, der Gesamtschaden sowie die genauen Einsätze in Westösterreich.",
+    "updateNote": null,
+    "pendingOutcome": "Ob die Stromversorgung in Frankreich vollständig wiederhergestellt wird und ob die Staatsanwaltschaft einen Zusammenhang zwischen dem Todesfall in Langoiran und den Überschwemmungen bestätigt.",
+    "imageHint": {
+      "entity": "Eiffelturm",
+      "scene": "fallen tree branches"
+    }
+  },
+  "webSearchUsed": 1,
+  "createdAt": "2027-01-02T15:16:20.651Z"
+}
