@@ -1,0 +1,207 @@
+{
+  "cluster": {
+    "id": "cluster-20270101-51c2a7b6",
+    "title": "Fünf Männer nach Einbruchserie in Wettlokale festgenommen",
+    "items": [
+      {
+        "itemId": "8dbb7b14bdd6e76f31e1253550f3cba9274c8d68baf860727ee36d49088962d4",
+        "sourceId": "derstandard_panorama",
+        "sourceType": "media",
+        "title": "Fünf Männer nach Einbruchserie in Wettlokale festgenommen",
+        "url": "https://www.derstandard.at/story/3000000356524/f252nf-m228nner-nach-einbruchserie-in-wettlokale-festgenommen",
+        "summary": "Die Täter erbeuteten rund 220.000 Euro Beute und verursachten etwa 50.000 Euro an Sachschaden in NÖ und im Burgenland",
+        "publishedAt": "2027-01-01T09:54:16.000Z",
+        "isNew": true
+      },
+      {
+        "itemId": "6c46defe386d3438c7bb7e6a8e2dc21be31571d3f4dbdec95e16c939024fac5b",
+        "sourceId": "orf_oesterreich",
+        "sourceType": "media",
+        "title": "Einbrüche in Wettlokale: Fünf Männer festgenommen",
+        "url": "https://noe.orf.at/stories/3385751",
+        "isNew": false
+      },
+      {
+        "itemId": "ed5cdc432d4e6a2c4f9cbefa6c3f4f0410b307c68b711cb2b0c8909eaab87e29",
+        "sourceId": "orf_noe",
+        "sourceType": "media",
+        "title": "Einbrüche in Wettlokale: Fünf Männer festgenommen",
+        "url": "https://noe.orf.at/stories/3385751",
+        "isNew": false
+      }
+    ]
+  },
+  "clusterScore": 0.85,
+  "triage": {
+    "action": "draft_article",
+    "reason": "Substanzielle Erststory über eine regionale Einbruchserie in Österreich mit detaillierter Quellendeckung (derStandard + ORF NÖ). Täter wurden festgenommen, breite Fakten: mindestens 5 Einbrüche, ca. 220.000 € Beute, professionelle Vorgehensweise (hydraulische Spreizer, Funkgeräte, Mietfahrzeuge), Polizeierfolg mit Cobra-Einsatz am 19. Dezember 2026. Öffentlich relevant für Niederösterreich und Burgenland. Keine verwandte publizierte Story, Erststory rechtfertigt eigenständigen Artikel.",
+    "sensitivity": "high",
+    "newsworthiness": 3,
+    "resonance": null,
+    "relatedSlug": null,
+    "possibleClaims": [
+      "Eine Tätergruppe führte zwischen 15. November und 19. Dezember 2026 mindestens fünf Einbrüche in Wettlokale durch (Bruck an der Leitha, Schwechat, Ebreichsdorf, Ternitz; Versuch Siegendorf).",
+      "Die Täter erbeuteten insgesamt etwa 220.000 Euro Bargeld.",
+      "Der Sachschaden betrug etwa 50.000 Euro.",
+      "Die Täter verwendeten hydraulische Spreizer zur Öffnung von Geldautomaten.",
+      "Die Vorgehensweise war professionell organisiert: Mietautos als Fluchtfahrzeuge, weitere Fahrzeuge als Späher, gestohlene Kennzeichen, Funkgeräte-Kommunikation.",
+      "Fünf Männer kosovarischer Staatsbürgerschaft wurden festgenommen (Alter: 61, 55, 41, 32, 22 Jahre).",
+      "Das Einsatzkommando Cobra stoppte zwei Mietautos am 19. Dezember 2026 um ca. 8:00 Uhr in Wien, 14. Bezirk.",
+      "Ein 41-jähriger Beschuldigter legte ein umfassendes Geständnis ab.",
+      "Alle fünf Festgenommenen wurden zur Justizanstalt Korneuburg gebracht."
+    ],
+    "missingSources": [
+      "Originalaussage von Polizeisprecher oder LPD-Pressestelle (nur Paraphrasing)",
+      "Stellungnahme der Staatsanwaltschaft Korneuburg",
+      "Aussagen von Betreibern betroffener Wettlokale",
+      "Motiv oder Herkunftskontext der Täter",
+      "Status von Untersuchungs- oder Gerichtsverfahren"
+    ]
+  },
+  "draft": {
+    "slugSuggestion": "einbruchserie-wettlokale-noe-burgenland-dezember-2026",
+    "title": "Polizei nimmt fünf Männer nach Einbruchserie in Wettlokale fest",
+    "description": "Nach mindestens fünf Einbrüchen in Wettlokale in Niederösterreich und im Burgenland mit rund 220.000 Euro Beute hat die Polizei fünf Männer festgenommen – zwei davon durch einen Cobra-Einsatz in Wien.",
+    "topic": "gesellschaft",
+    "country": "at",
+    "confidence": "high",
+    "confidenceNote": "Die Festnahmen sowie die Grundzahlen zu Beute und Sachschaden werden von der Landespolizeidirektion bzw. dem Landeskriminalamt Niederösterreich selbst mitgeteilt und von zwei voneinander unabhängigen Medien (derStandard, ORF Niederösterreich) übereinstimmend wiedergegeben; zu diesem Kern gibt es keine widersprüchlichen Angaben.",
+    "primarySourceStrength": "weak",
+    "sourceStrengthNote": "Es wurde keine Original-Presseaussendung der Polizei oder ein Gerichtsdokument eingesehen, sondern nur deren Wiedergabe durch zwei Medien.",
+    "framingRisk": "high",
+    "framingRiskNote": "Die gesamte Darstellung stützt sich ausschließlich auf die Schilderung der Polizei; eine Stellungnahme der Beschuldigten, einer Verteidigung oder der Staatsanwaltschaft Korneuburg liegt nicht vor.",
+    "sensitivity": "high",
+    "summary": [
+      {
+        "text": "Die Polizei hat fünf Männer nach einer Einbruchserie in Wettlokale in Niederösterreich und im Burgenland festgenommen.",
+        "kind": "fact"
+      },
+      {
+        "text": "Die Gruppe soll zwischen Mitte November und 19. Dezember 2026 mindestens fünf Einbrüche verübt haben, dabei rund 220.000 Euro erbeutet und rund 50.000 Euro Sachschaden verursacht haben.",
+        "kind": "fact"
+      },
+      {
+        "text": "Zwei Verdächtige wurden von der Cobra in Wien gestoppt, drei weitere bei einem Fluchtversuch zu Fuß festgenommen.",
+        "kind": "fact"
+      },
+      {
+        "text": "Offen ist, ob und wann die Staatsanwaltschaft Korneuburg Anklage erhebt und wie sich das geschilderte Geständnis eines Beschuldigten im weiteren Verfahren hält.",
+        "kind": "open"
+      },
+      {
+        "text": "Motiv sowie mögliche weitere, bislang nicht zugeordnete Taten der Gruppe sind unklar.",
+        "kind": "open"
+      }
+    ],
+    "openQuestions": [
+      "Welches Motiv verfolgte die Tätergruppe, und gibt es Verbindungen zu weiteren, bislang nicht aufgeklärten Einbrüchen in Wettlokale?",
+      "Wie weit sind die Ermittlungen der Staatsanwaltschaft Korneuburg fortgeschritten, und wann ist mit einer Anklage zu rechnen?",
+      "Bestätigt sich das laut Polizei umfassende Geständnis des 41-jährigen Beschuldigten auch im weiteren gerichtlichen Verfahren?",
+      "Wie äußern sich die übrigen vier Beschuldigten bzw. ihre Verteidigung zu den Vorwürfen?"
+    ],
+    "sources": [
+      {
+        "id": "src1",
+        "name": "DER STANDARD",
+        "type": "media",
+        "url": "https://www.derstandard.at/story/3000000356524/f252nf-m228nner-nach-einbruchserie-in-wettlokale-festgenommen"
+      },
+      {
+        "id": "src2",
+        "name": "ORF Niederösterreich",
+        "type": "media",
+        "url": "https://noe.orf.at/stories/3385751"
+      }
+    ],
+    "claims": [
+      {
+        "id": "claim1",
+        "text": "Eine Tätergruppe beging zwischen Mitte November und 19. Dezember 2026 mindestens fünf Einbrüche in Wettlokale in Bruck an der Leitha, Schwechat, Ebreichsdorf und Ternitz sowie einen versuchten Einbruch in Siegendorf.",
+        "status": "supported",
+        "note": "Von der Polizei Niederösterreich mitgeteilt und von zwei unabhängigen Medien übereinstimmend berichtet.",
+        "sourceIds": [
+          "src1",
+          "src2"
+        ]
+      },
+      {
+        "id": "claim2",
+        "text": "Die Täter erbeuteten bei den Einbrüchen insgesamt rund 220.000 Euro Bargeld.",
+        "status": "supported",
+        "note": "derStandard nennt 'rund 220.000 Euro', ORF 'mehr als 220.000 Euro' – die Angaben widersprechen sich nicht wesentlich.",
+        "sourceIds": [
+          "src1",
+          "src2"
+        ]
+      },
+      {
+        "id": "claim3",
+        "text": "Der durch die Einbrüche verursachte Sachschaden wird von der Polizei auf rund 50.000 Euro beziffert.",
+        "status": "supported",
+        "note": null,
+        "sourceIds": [
+          "src1",
+          "src2"
+        ]
+      },
+      {
+        "id": "claim4",
+        "text": "Die Gruppe ging laut Polizei professionell vor: Mietautos dienten als Fluchtfahrzeuge und als Späherfahrzeuge, ein Wagen trug gestohlene Kennzeichen, die Beteiligten kommunizierten über Funkgeräte und öffneten Geldautomaten mit einem akkubetriebenen hydraulischen Spreizer.",
+        "status": "partial",
+        "note": "ORF verweist zusätzlich auf eine übereinstimmende Berichterstattung des 'Kurier', dessen Artikel selbst nicht eingesehen wurde; eine zweite, direkt geprüfte Quelle liegt damit nicht vor.",
+        "sourceIds": [
+          "src2"
+        ]
+      },
+      {
+        "id": "claim5",
+        "text": "Fünf Männer – laut Polizei kosovarische Staatsbürger im Alter zwischen 22 und 61 Jahren – wurden festgenommen, zwei davon am 19. Dezember 2026 durch das Einsatzkommando Cobra in Wien-Penzing, drei weitere nach einem kurzen Fluchtversuch zu Fuß.",
+        "status": "partial",
+        "note": "Angaben zu Staatsangehörigkeit, Alter und Festnahmeablauf stammen ausschließlich aus dem ORF-Bericht unter Berufung auf die Polizei und sind nicht durch eine zweite Quelle bestätigt.",
+        "sourceIds": [
+          "src2"
+        ]
+      },
+      {
+        "id": "claim6",
+        "text": "Ein 41-jähriger Beschuldigter soll sich bei seiner Einvernahme laut Polizei umfassend geständig gezeigt haben, die übrigen vier Beschuldigten machten keine sachdienlichen Angaben; alle fünf wurden auf Anordnung der Staatsanwaltschaft Korneuburg in die Justizanstalt Korneuburg eingeliefert.",
+        "status": "partial",
+        "note": "Beruht auf einer einzigen Quelle und der Wiedergabe einer Polizeiaussage vor rechtskräftigem Verfahrensabschluss; es gilt die Unschuldsvermutung.",
+        "sourceIds": [
+          "src2"
+        ]
+      }
+    ],
+    "body": [
+      {
+        "heading": "Was passiert ist",
+        "markdown": "Die Polizei hat nach eigenen Angaben fünf Männer festgenommen, die für eine Serie von Einbrüchen in Wettlokale in Niederösterreich und im Burgenland verantwortlich sein sollen. Laut Landeskriminalamt Niederösterreich soll die Gruppe zwischen Mitte November und 19. Dezember 2026 in Bruck an der Leitha, Schwechat, Ebreichsdorf und Ternitz zugeschlagen haben; in Siegendorf im Burgenland blieb es bei einem Einbruchsversuch. Insgesamt soll die Gruppe dabei rund 220.000 Euro Bargeld erbeutet und einen Sachschaden von rund 50.000 Euro verursacht haben."
+      },
+      {
+        "heading": "Vorgehensweise der Gruppe",
+        "markdown": "Nach Darstellung der Polizei ging die Gruppe arbeitsteilig und planvoll vor. Mindestens zwei Mietautos dienten als Fluchtfahrzeuge, weitere Fahrzeuge sollen als Späher eingesetzt worden sein, eines davon mit gestohlenen Kennzeichen. Die Beteiligten sollen sich über Funkgeräte verständigt und Geldautomaten in den Wettlokalen mit einem akkubetriebenen hydraulischen Spreizer geöffnet haben. ORF Niederösterreich verweist darauf, dass auch der 'Kurier' diese Schilderung unabhängig wiedergegeben habe; ein eigener Abgleich mit jenem Artikel liegt nicht vor."
+      },
+      {
+        "heading": "Festnahmen in Wien",
+        "markdown": "Nach einem Einbruch in ein Wettlokal in Ternitz in der Nacht auf den 19. Dezember stoppten Kräfte des Einsatzkommandos Cobra am Vormittag zwei Mietautos im 14. Wiener Gemeindebezirk. Dabei wurden ein 61- und ein 55-Jähriger festgenommen; drei weitere Verdächtige im Alter von 41, 32 und 22 Jahren versuchten laut Polizei zu Fuß zu flüchten, wurden aber kurz darauf angehalten. Alle fünf Festgenommenen sind der Polizei zufolge kosovarische Staatsbürger. In den sichergestellten Fahrzeugen fanden die Ermittler einen hydraulischen Spreizer, weiteres mutmaßliches Tatwerkzeug sowie eine größere Menge Bargeld, die aus dem Einbruch in Ternitz stammen dürfte. Ein 41-jähriger Beschuldigter habe sich bei der Einvernahme umfassend geständig gezeigt, die übrigen vier hätten keine sachdienlichen Angaben gemacht. Auf Anordnung der Staatsanwaltschaft Korneuburg wurden alle fünf in die Justizanstalt Korneuburg eingeliefert."
+      },
+      {
+        "heading": "Was unklar bleibt",
+        "markdown": "Die Angaben zu Alter, Staatsangehörigkeit, Festnahmeablauf und angeblichem Geständnis stammen bislang aus einer einzigen, der Polizei zugeschriebenen Darstellung und sind nicht unabhängig bestätigt. Unklar ist zudem, welches Motiv hinter der Einbruchserie steht, ob die Gruppe für weitere, bislang nicht zugeordnete Taten verantwortlich sein könnte und wie weit das Ermittlungsverfahren der Staatsanwaltschaft Korneuburg fortgeschritten ist. Bis zu einer rechtskräftigen gerichtlichen Entscheidung gilt für alle fünf Beschuldigten die Unschuldsvermutung."
+      },
+      {
+        "heading": "Einordnung",
+        "markdown": "ORF Niederösterreich berichtete bereits Mitte Dezember 2026 über den Verdacht eines Serientäters hinter mehreren Einbrüchen in Wettbüros der Region – die nun bekanntgegebenen Festnahmen reihen sich in diesen zuvor vermuteten Zusammenhang ein. Eine Stellungnahme der Beschuldigten, einer Verteidigung oder der Staatsanwaltschaft Korneuburg liegt bislang nicht vor, sodass die öffentlich verfügbare Darstellung derzeit allein auf der Polizeidarstellung beruht."
+      }
+    ],
+    "bodyKompakt": "Die Polizei hat fünf Männer festgenommen, die für eine Serie von Einbrüchen in Wettlokale in Niederösterreich und im Burgenland verantwortlich sein sollen. Laut Landeskriminalamt Niederösterreich schlug die Gruppe zwischen Mitte November und 19. Dezember 2026 in Bruck an der Leitha, Schwechat, Ebreichsdorf und Ternitz zu, in Siegendorf blieb es bei einem Versuch. Insgesamt soll dabei rund 220.000 Euro Bargeld erbeutet und ein Sachschaden von rund 50.000 Euro verursacht worden sein.\n\nNach einem Einbruch in Ternitz stoppte das Einsatzkommando Cobra am 19. Dezember zwei Mietautos in Wien. Zwei Männer wurden dabei festgenommen, drei weitere nach einem kurzen Fluchtversuch zu Fuß. Laut Polizei sind alle fünf Festgenommenen kosovarische Staatsbürger im Alter zwischen 22 und 61 Jahren; in den Fahrzeugen wurden ein hydraulischer Spreizer, weiteres Tatwerkzeug und mutmaßliche Beute sichergestellt. Ein 41-Jähriger soll sich umfassend geständig gezeigt haben, die übrigen vier machten keine Angaben. Alle fünf wurden in die Justizanstalt Korneuburg gebracht.\n\nDiese Details stammen bislang ausschließlich aus der Polizeidarstellung; eine Stellungnahme der Beschuldigten liegt nicht vor, bis zu einem rechtskräftigen Urteil gilt die Unschuldsvermutung. Offen bleiben Motiv und der Stand des Verfahrens bei der Staatsanwaltschaft Korneuburg.",
+    "updateNote": null,
+    "pendingOutcome": null,
+    "imageHint": {
+      "entity": "Landespolizeidirektion Niederösterreich",
+      "scene": "police car night"
+    }
+  },
+  "webSearchUsed": 1,
+  "createdAt": "2027-01-02T05:55:43.606Z"
+}
